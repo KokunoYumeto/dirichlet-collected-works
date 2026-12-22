@@ -1,0 +1,440 @@
+\DWItemTitle{13_binary_pos_det}{XIII}{139}{Vereinfachung der Theorie der binären quadratischen Formen von positiver Determinante.}{Von G.~Lejeune Dirichlet.\\ Abhandlungen der Königlich Preussischen Akademie der Wissenschaften von 1854, S.~99--115.}{Vereinfachung der Theorie der binären quadratischen Formen}
+\DWCrossNote{Zeitgenössische französische Übersetzung von J.~Hoüel mit Zusatz Dirichlets: \DWHistTo{14_binary_pos_det_fr}{XIV, S.~159}.}
+
+\begin{center}
+\DWPage{II}{141}{\large\bfseries Vereinfachung der Theorie der binären quadratischen Formen von positiver Determinante.\par}\vspace{0.35em}
+{\small [Gelesen in der Akademie der Wissenschaften am 13.~Juli 1854.\footnotemark]}
+\end{center}
+\footnotetext{Die darauf bezügliche Mittheilung im Akademie-Bericht von 1854, S.~384 lautet: \quotedblbase Hr.~Dirichlet las: \emph{Ueber eine Eigenschaft der Kettenbrüche und deren Gebrauch zur Vereinfachung der Theorie der quadratischen Formen von positiver Determinante}.\textquotedblleft\hfill K.}
+\DWRule[0.18\linewidth]
+
+Je grösser der Umfang ist, welchen die höhere Arithmetik durch das Epoche machende Werk von \scn{Gauss} und andere spätere Arbeiten gewonnen hat, um so wünschenswerther erscheint es, dass der Zugang zu diesem schönen Zweige der Analysis durch Vereinfachung des elementaren Theiles desselben so viel als möglich erleichtert werde. In solcher Absicht habe ich schon in mehreren früheren Abhandlungen meinen Untersuchungen die dazu erforderlichen bekannten Sätze mit neuer Begründung vorausgeschickt: eine ähnliche Vereinfachung bezweckt der gegenwärtige Aufsatz, welcher der Theorie der quadratischen Formen von positiver Determinante gewidmet ist. Bekanntlich erfordert diese Lehre in ihrer bisherigen Gestalt sehr ins Einzelne gehende Betrachtungen, die sich, wie die folgende Darstellung zeigen wird, daraus entfernen lassen.
+
+Ich beginne mit einigen Bemerkungen über Kettenbrüche, die, obgleich ihrem wesentlichen Inhalte nach nicht neu, in der für die hier davon zu machende Anwendung geeigneten Form vorauszuschicken sind.
+
+\par\Needspace{7\baselineskip}%
+\DWSection{\S.~1.}
+
+Ein endlicher oder unendlicher Kettenbruch wie:
+\[
+  \alpha + \cfrac[l]{1}{\beta + \cfrac[l]{1}{\gamma + \ddots}}
+\]
+soll im Folgenden durch:
+\[
+  (\alpha, \beta, \gamma, \ldots)
+\]
+bezeichnet werden, und wir bemerken sogleich, dass wir nur Kettenbrüche zu \DWPage{II}{142}betrachten haben, deren sämmtliche Glieder ganze Zahlen sind, natürlich mit Ausnahme des letzten für den Fall, wo die Entwickelung nicht zu Ende geführt ist, und wo dieses Glied als ein sogenannter vollständiger Quotient jeden anderen Werth haben kann. Von besonderer Wichtigkeit für arithmetische Untersuchungen sind diejenigen Kettenbrüche, deren Glieder bis auf das erste, für welches auch der Werth Null zulässig ist, positiv sind. Durch einen solchen Kettenbruch lässt sich eine positive Irrationalgrösse $\omega$ nur auf eine Weise ausdrücken, und wir wollen die Darstellung von $\omega$ in dieser Form, oder, wenn $\omega$ negativ ist, die Darstellung ihres absoluten Werthes mit vorgesetztem negativen Zeichen die normale Kettenbruch-Entwickelung von $\omega$ nennen.
+
+Wir haben nun zunächst die Aufgabe zu behandeln, aus einem Kettenbruche wie:
+\[
+  \omega = (\alpha, \beta, \ldots, \mu, \nu, p, q, r, \ldots, u, v, \ldots),
+\]
+in welchem die Glieder erst von $p$ ab, und zwar $p$ eingeschlossen, sämmtlich positiv sind, die normale Entwickelung der Irrationalgrösse $\omega$ abzuleiten. Es wird sich leicht zeigen lassen, dass dies durch eine Reihe von Umformungen bewerkstelligt werden kann, bei welchen die Glieder, die auf ein hinlänglich entferntes $u$ folgen, unberührt bleiben, und dass die Anzahl der neuen Glieder, welche schliesslich an die Stelle von $\alpha, \beta, \ldots, u$ getreten sind, von der Anzahl der letzteren um eine gerade oder ungerade Zahl verschieden sein wird, je nachdem $\omega$ positiv oder negativ ist.
+
+Um sich hiervon zu überzeugen, betrachte man zunächst den Fall, wo $\nu$ nicht das erste Glied ist. Unter dieser Voraussetzung kann man $\mu, \nu$ und einige der unmittelbar folgenden Glieder, während alle übrigen ungeändert bleiben, durch neue Glieder ersetzen, deren Anzahl von der Anzahl jener um eine gerade Zahl verschieden ist, und welche mit Ausnahme des ersten, welches Null oder negativ sein kann, sämmtlich positiv sind, so dass die Unregelmässigkeit in der gegebenen Entwickelung wenigstens um eine Stelle zurücktritt. Bei dieser partiellen Umformung hat man zu unterscheiden, ob $\nu$ Null ist oder einen negativen Werth $-n$ hat. Im ersteren Falle sind die drei Glieder $\mu, 0, p$ durch das einzige Glied $\mu + p$ zu ersetzen, wogegen der andere Fall in die drei Unterabtheilungen zerfällt:
+\[
+  n > 1;\qquad n = 1,\quad p > 1;\qquad n = 1,\quad p = 1;
+\]
+denen entsprechend eine der folgenden Gleichungen, welche sich leicht verificiren \DWPage{II}{143}lassen, in Anwendung zu bringen ist:
+\begin{align*}
+  (\mu, -n, p, q, \ldots\ldots) &= (\mu-1, 1, n-2, 1, p-1, q, \ldots),\footnotemark \\
+  (\mu, -1, p, q, \ldots\ldots) &= (\mu-2, 1, p-2, q, \ldots), \\
+  (\mu, -1, 1, q, r, s, \ldots) &= (\mu-q-2, 1, r-1, s, \ldots).
+\end{align*}
+\footnotetext{Dass sich die negativen Glieder aus einem Kettenbruche entfernen lassen, hat schon \scn{Lagrange} bemerkt (Mém.\ de l'Acad.\ de Berlin, année 1768, p.~152)\textsuperscript{1)}; aber die von ihm zu diesem Zwecke gegebene Gleichung, welche mit der ersten der obigen zusammenfällt, reicht nicht aus, da sie für den Fall $n = 1$ ein neues negatives Glied einführt. Will man dieses durch abermalige Anwendung derselben Gleichung beseitigen, so wird man zu dem ursprünglichen Kettenbruche zurückgeführt.\par\noindent\hspace*{1.2em}\textsuperscript{1)}\,Oeuvres de \scn{Lagrange}, t.~2 p.~624.\hfill F.}
+
+Wie man sieht, beträgt die durch eine solche partielle Umformung hervorgebrachte Änderung in der Gliederzahl beziehungsweise $2, 0, -2$ Einheiten, und es bedarf kaum der Erwähnung, dass, wenn eine der Differenzen:
+\[
+  n-2,\quad p-1,\quad p-2,\quad r-1,
+\]
+die nach unseren Voraussetzungen nicht negativ werden können, sich auf Null reducirt, für die Null und die beiden benachbarten positiven Glieder ein einziges der Summe der letzteren gleiches Glied zu setzen ist.
+
+Durch wiederholte Anwendung desselben Verfahrens lässt es sich bewirken, dass alle Glieder, vom zweiten (einschliesslich) ab, positiv werden. Ist dann zugleich das erste nicht negativ, so ist die Operation geschlossen und das Resultat dem oben Gesagten gemäss, indem alle nach und nach in der Gliederzahl eingetretenen Änderungen durch gerade Zahlen ausgedrückt sind. Hat hingegen das erste Glied einen negativen Werth $-a$, und folglich der Kettenbruch die Form:
+\[
+  \omega = (-a, b, c, d, \ldots),
+\]
+so hat man für denselben, je nachdem $b > 1$ oder $b = 1$ ist:
+\[
+  \omega = -(a-1, 1, b-1, c, \ldots) \quad \text{oder} \quad \omega = -(a-1, c+1, d, \ldots)
+\]
+zu setzen, so dass das Resultat wieder mit dem früher Behaupteten übereinstimmt.
+
+\par\Needspace{7\baselineskip}%
+\DWSection{\S.~2.}
+
+I. Finden zwischen zwei Grössen $\omega, \Omega$ und den ganzen Zahlen $\alpha, \beta, \gamma, \delta$, deren erste nicht Null ist, die Relationen statt:
+\[
+  \omega = \frac{\gamma + \delta\Omega}{\alpha + \beta\Omega},\qquad \alpha\delta - \beta\gamma = 1,
+\]
+so lässt sich immer eine Gleichung der Form:
+\[
+  \omega = (\lambda, m, \ldots, r, \sigma, \Omega)
+\]
+\DWPage{II}{144}bilden, in welcher von den ganzen Zahlen $\lambda, m, \ldots, r, \sigma$ nur die erste und letzte Null oder negativ sein können, die Zwischenglieder aber, wenn sie nicht ganz fehlen, positiv und in gerader Anzahl sind.
+
+Da man nach der Form der vorausgesetzten Gleichungen die Zeichen von $\alpha, \beta, \gamma, \delta$ gleichzeitig ändern kann, so darf $\alpha$ positiv angenommen werden. Ist nun $\alpha = 1$, so hat man sogleich:
+\[
+  \omega = \frac{\gamma + (\beta\gamma + 1)\Omega}{1 + \beta\Omega} = (\gamma, \beta, \Omega).
+\]
+Ist hingegen $\alpha > 1$, so verwandle man $\frac{\gamma}{\alpha}$ auf die gewöhnliche Weise in einen Kettenbruch, indem man alle Divisionsreste positiv wählt. Man erhält so den Kettenbruch:
+\[
+  \frac{\gamma}{\alpha} = (\lambda, m, \ldots, r),
+\]
+in welchem nur $\lambda$ Null oder negativ sein kann, und die Anzahl der Glieder $m, \ldots, r$ gerade vorausgesetzt werden kann, da sich das Glied $r$, für welches man zunächst einen Werth, der grösser als Eins ist, erhält, nöthigen Falles in $(r-1, 1)$ auflösen lässt. Da die zu diesem Kettenbruche gehörigen Näherungsbrüche:
+\[
+  \frac{\lambda}{1},\quad \frac{\lambda m + 1}{m},\quad \ldots,\quad \frac{\varphi}{f},\quad \frac{\gamma}{\alpha}
+\]
+irreductibel sind und positive Nenner haben, so wird der letzte derselben, wie im Werthe, so auch in der Form mit $\frac{\gamma}{\alpha}$ zusammenfallen. Da ferner nach einem bekannten Satze:
+\[
+  \alpha\varphi - \gamma f = 1
+\]
+ist, so ergiebt die Vergleichung mit der zwischen $\alpha, \beta, \gamma, \delta$ stattfindenden Relation:
+\[
+  \beta = \alpha\sigma + f,\qquad \delta = \gamma\sigma + \varphi,
+\]
+wo $\sigma$ eine ganze Zahl ist. Der Bruch $\frac{\delta}{\beta}$ lässt sich also vermittelst des neuen Gliedes $\sigma$ der Reihe der Näherungsbrüche anschliessen, und man hat:
+\[
+  \omega = (\lambda, m, \ldots, r, \sigma, \Omega).
+\]
+
+II. Für das Folgende ist noch der besondere Fall näher zu betrachten, wo $\alpha, \beta, \gamma, \delta$ sämmtlich positiv sind und zugleich die Bedingungen:
+\[
+  \gamma \geqq \alpha,\qquad \delta > \gamma
+\]
+\DWPage{II}{145}erfüllen. Wie leicht zu sehen, sind alsdann $\lambda$ und $\sigma$ positiv. Ist $\alpha = 1$, so liegt dies schon in unserer Voraussetzung; denn für diesen Fall ist:
+\[
+  \lambda = \gamma,\qquad \sigma = \beta.
+\]
+Ist dagegen $\alpha > 1$, so ist wenigstens sogleich klar, dass $\lambda$, welches nach Obigem der unmittelbar unter $\frac{\gamma}{\alpha}$ liegenden ganzen Zahl gleich ist, positiv sein wird. Dass aber auch $\sigma$ positiv ist, erhellt wie folgt. Da $\lambda$ positiv ist, so sind auch die Zähler der oben gebildeten Näherungsbrüche positiv und bilden vom ersten incl.\ ab eine wachsende Reihe, so dass also $\gamma > \varphi$ ist. Da nun:
+\[
+  \delta = \gamma\sigma + \varphi,
+\]
+so wäre, wenn $\sigma = 0$ angenommen würde, $\delta = \varphi < \gamma$, und wenn man $\sigma$ negativ voraussetzte, $\delta$ ebenfalls negativ entgegen unserer Annahme.
+
+Bezeichnen wir zu grösserer Gleichförmigkeit die positiven Zahlen $\lambda, \sigma$ mit $l, s$, so ist also in unserem besonderen Falle:
+\[
+  \frac{\gamma}{\alpha} = (l, m, \ldots, r),\qquad \frac{\delta}{\beta} = (l, m, \ldots, r, s),\qquad \omega = (l, m, \ldots, r, s, \Omega),
+\]
+wo die Glieder $l, m, \ldots, r, s$ sämmtlich positiv und in gerader Anzahl sind.
+
+\par\Needspace{7\baselineskip}%
+\DWSection{\S.~3.}
+
+Indem wir jetzt zu dem eigentlichen Gegenstande dieser Abhandlung übergehen, bemerken wir, dass alle quadratischen Formen:
+\[
+  ax^2 + 2bxy + cy^2 = (a, b, c),
+\]
+die hier zu betrachten sind, dieselbe positive Determinante:
+\[
+  D = b^2 - ac
+\]
+haben, was daher nicht weiter zu erwähnen sein wird. Die positive ganze Zahl $D$ ist beliebig bis auf die Beschränkung, dass sie keinem Quadrate gleich sein darf. Da hiernach die äusseren Coefficienten $a, c$ immer von Null verschieden sind, so erhellt, dass, sobald ausser $D$ noch der mittlere und einer der äusseren Coefficienten gegeben sind, auch der andere, und folglich die Form selbst völlig bestimmt sein wird.
+
+Jeder Form $(a, b, c)$ lassen wir eine aus denselben Coefficienten gebildete Gleichung:
+\[
+  a + 2b\omega + c\omega^2 = 0
+\]
+\DWPage{II}{146}entsprechen, deren Wurzeln:
+\[
+  \omega = \frac{-b \mp \sqrt{D}}{c}
+\]
+immer auf dieselbe Weise, wie es hier geschieht, nämlich so dargestellt werden sollen, dass der unveränderte dritte Coefficient $c$ den Nenner bildet. Unter dieser Voraussetzung können die beiden Werthe von $\omega$, dem oberen und unteren Zeichen entsprechend, als die erste und zweite der zur Form $(a, b, c)$ gehörigen Wurzeln unterschieden werden. Wie leicht zu sehen, ist eine Form durch ihre Determinante und eine der zu ihr gehörigen Wurzeln völlig bestimmt. Gehört nämlich derselbe Werth zu beiden Formen $(a, b, c), (A, B, C)$ als erste Wurzel oder zu beiden als zweite, so hat man die Gleichung:
+\[
+  \frac{-b \mp \sqrt{D}}{c} = \frac{-B \mp \sqrt{D}}{C},
+\]
+in welcher entweder die oberen oder die unteren Zeichen gelten, und aus der wegen der Irrationalität von $\sqrt{D}$ sogleich:
+\[
+  B = b,\qquad C = c,
+\]
+d.\,h.\ die Identität der beiden Formen folgt.
+
+Wenn im Folgenden zwei Formen:
+\begin{equation}\tag{1}
+  ax^2 + 2bxy + cy^2,\qquad AX^2 + 2BXY + CY^2
+\end{equation}
+äquivalent genannt werden, so ist darunter immer die eigentliche Äquivalenz zu verstehen, so dass also dieser Ausdruck die Existenz einer Substitution:
+\begin{equation}\tag{2}
+  x = \alpha X + \beta Y,\qquad y = \gamma X + \delta Y,\qquad \begin{pmatrix}\alpha, & \beta \\ \gamma, & \delta\end{pmatrix}
+\end{equation}
+einschliesst, deren Coefficienten die Bedingung:
+\begin{equation}\tag{3}
+  \alpha\delta - \beta\gamma = 1
+\end{equation}
+erfüllen, und durch welche die erste Form in die zweite übergeht. Aus jeder solchen Substitution folgt dann durch Auflösung der Gleichung (2) nach $X$ und $Y$ eine ähnliche, welche die zweite Form in die erste verwandelt.
+
+In gewissen singulären Fällen giebt es bekanntlich ausser den eben besprochenen Substitutionen andere, durch welche äquivalente Formen in einander übergehen und die statt der Bedingung (3) die entgegengesetzte $\alpha\delta - \beta\gamma = -1$ erfüllen. Wir bemerken hier ausdrücklich, dass Substitutionen dieser letzteren Art im Folgenden überall auszuschliessen sind.
+
+\DWPage{II}{147}Nach diesen vorläufigen Feststellungen ist es nun leicht, die folgenden Sätze zu beweisen.
+
+I. \quotedblbase Zwischen den gleichnamigen zu den äquivalenten Formen (1) gehörigen Wurzeln $\omega$ und $\Omega$, und den Coefficienten der Substitution (2) besteht immer die Gleichung:
+\begin{equation}\tag{4}
+  \omega = \frac{\gamma + \delta\Omega}{\alpha + \beta\Omega}\text{.\textquotedblleft}
+\end{equation}
+
+Bringt man die zu beweisende Gleichung in die Form:
+\[
+  \Omega = \frac{\gamma - \alpha\omega}{\beta\omega - \delta},
+\]
+setzt für $\omega$ seinen Werth und befreit den Nenner von der Irrationalität, so wird die rechte Seite mit Berücksichtigung der Gleichungen $\alpha\delta - \beta\gamma = 1$, $D = b^2 - ac$:
+\[
+  \frac{-M \mp \sqrt{D}}{N},
+\]
+wo:
+\begin{align*}
+  M &= a\alpha\beta + b(\alpha\delta + \beta\gamma) + c\gamma\delta, \\
+  N &= a\beta^2 + 2b\beta\delta + c\delta^2
+\end{align*}
+gesetzt ist. Da nun die Ausdrücke $M$ und $N$ mit denjenigen zusammenfallen, welche man für $B$ und $C$ erhält, wenn man die Substitution (2) auf die erste der Formen (1) anwendet, so ist die Behauptung bewiesen.
+
+II. \quotedblbase Findet die Gleichung (4) für ein Paar gleichnamiger zu den Formen (1) gehöriger Wurzeln $\omega$ und $\Omega$ statt, und erfüllen zugleich die ganzen Zahlen $\alpha, \beta, \gamma, \delta$ die Bedingung (3), so sind die Formen äquivalent und die erste geht durch die Substitution (2) in die zweite über.\textquotedblleft
+
+In Folge der Voraussetzung hat man ohne neue Rechnung:
+\[
+  \frac{-B \mp \sqrt{D}}{C} = \frac{-M \mp \sqrt{D}}{N},
+\]
+wo entweder die oberen oder die unteren Zeichen gelten. Es ist folglich:
+\[
+  B = M,\qquad C = N,
+\]
+d.\,h.\ die Form, in welche $(a, b, c)$ durch die Substitution (2) übergeht, fällt mit der Form $(A, B, C)$ zusammen.
+
+Es versteht sich übrigens von selbst, dass die Gleichung (4), sobald sie für ein Wurzelpaar gültig ist, auch für das andere stattfindet.
+
+\DWPage{II}{148}III. Es werden später häufig sogenannte benachbarte Formen, d.\,h.\ Formen zu betrachten sein, die sich wie:
+\[
+  (a, b, a'),\qquad (a', b', a'')
+\]
+so an einander schliessen, dass der letzte Coefficient der ersten mit dem ersten der zweiten zusammenfällt, und deren mittlere Coefficienten $b, b'$ zugleich die Bedingung erfüllen:
+\[
+  b + b' \equiv 0 \Dmod{a'}.
+\]
+Solche Formen sind immer äquivalent. Wendet man nämlich auf die erste die Substitution $\begin{pmatrix}0, & 1 \\ -1, & \delta\end{pmatrix}$ an, welche die Bedingung (3) erfüllt, ohne dass $\delta$ bestimmt wird, so erhält man eine neue Form, deren erster Coefficient $a'$ ist, während der zweite gleich $-b - a'\delta$, also dem gegebenen $b'$ gleich wird, wenn man $\delta = -\frac{b+b'}{a'}$ setzt. Für unsere Formen wird die Gleichung (4) zwischen den gleichnamigen zu denselben gehörigen Wurzeln $\omega, \omega'$:
+\[
+  \omega = \delta - \frac{1}{\omega'},\qquad \text{oder}\qquad \omega' = -\frac{1}{\omega - \delta}.
+\]
+
+\par\Needspace{7\baselineskip}%
+\DWSection{\S.~4.}
+
+Wenn von den beiden zur Form $(a, b, c)$ gehörigen Wurzeln:
+\[
+  \frac{-b - \sqrt{D}}{c},\qquad \frac{-b + \sqrt{D}}{c}
+\]
+die erste ihrem absoluten Werthe nach über, die zweite unter der Einheit liegt, und diese Wurzeln überdies entgegengesetzte Zeichen haben, so heisst die Form eine reducirte. In Folge der ersten Bedingung ist $b > 0$, in Folge der zweiten $b < \sqrt{D}$. Das Product $-ac = D - b^2$ ist demnach positiv, d.\,h.\ die äusseren Coefficienten $a, c$ haben entgegengesetzte Zeichen, und es leuchtet zugleich ein, dass das Zeichen der ersten Wurzel mit dem von $a$ übereinstimmt und dem Zeichen von $c$ entgegengesetzt ist.
+
+Ist die Form $(a, b, c)$ eine reducirte, so ist es auch die Form $(c, b, a)$, wie dies daraus folgt, dass offenbar jede zu der einen gehörige Wurzel dem reciproken Werthe der zur andern gehörigen ungleichnamigen Wurzel gleich ist.
+
+Für jede Determinante $D$ giebt es nur eine endliche Anzahl von reducirten Formen, die man sämmtlich erhält, wenn man für jedes positive $b < \sqrt{D}$ alle positiven und negativen Factoren $c$ von $D - b^2$ aufsucht, welche ihrem ab\DWPage{II}{149}soluten Werthe nach zwischen $\sqrt{D} + b$ und $\sqrt{D} - b$ liegen, und dann für jede so erhaltene Combination $b, c$ den ersten Coefficienten $a$ durch die Formel:
+\[
+  a = -\frac{D - b^2}{c}
+\]
+bestimmt.
+
+Es soll jetzt mit Beibehaltung der in \S.~3, III gebrauchten Zeichen und unter der Voraussetzung, dass $(a, b, a')$ eine gegebene reducirte Form sei, untersucht werden, ob unter den dieser nach der rechten Seite benachbarten Formen $(a', b', a'')$, deren mittlere Coefficienten durch die Gleichung:
+\[
+  b' = -b - a'\delta
+\]
+bestimmt werden, es eine oder mehrere reducirte giebt. Hierzu bemerke man zunächst, dass, wenn $(a', b', a'')$ eine reducirte Form sein soll, die zu ihr gehörige erste Wurzel $\omega'$ in ihrem Zeichen der ersten zu $(a, b, a')$ gehörigen Wurzel $\omega$ entgegengesetzt sein muss, da dieselbe Zahl $a'$ in der einen Form als erster, in der andern als dritter Coefficient vorkommt. Hiernach ist also in der Gleichung $\omega' = -\frac{1}{\omega - \delta}$, wenn darin $\omega$ den ersten Werth von $\omega$ bedeutet, die willkürliche ganze Zahl $\delta$ so zu wählen, dass $\omega'$ ein unechter Bruch werde und $\omega$ im Zeichen entgegengesetzt sei. Diese Forderung, ganz gleichbedeutend mit der, dass $\omega - \delta$ ein echter Bruch werde und im Zeichen mit $\omega$ übereinstimme, lässt sich offenbar immer und zwar nur auf eine Art erfüllen, indem man für $\delta$ diejenige der beiden $\omega$ unmittelbar benachbarten ganzen Zahlen zu wählen hat, welche auf derselben Seite von $\omega$ liegt, wo sich die Null befindet. Da $\omega$ numerisch grösser als die Einheit ist, so kann diese völlig bestimmte ganze Zahl $\delta$ nie Null sein, stimmt im Zeichen mit $\omega$ überein, und liegt ihrem absoluten Werthe nach unmittelbar unter dem von $\omega$. Es ist hierdurch schon dargethan, dass es unter den Formen $(a', b', a'')$ nicht mehr als eine reducirte geben kann. Dass aber die dem eben definirten Werthe von $\delta$ entsprechende Form wirklich eine reducirte ist, erhellt wie folgt. Lässt man in unserer Gleichung:
+\[
+  \omega' = -\frac{1}{\omega - \delta}
+\]
+$\omega$ die zweite Wurzel bedeuten, so hat $\omega$ dasselbe Zeichen wie $-\delta$, da $\delta$ im Zeichen mit dem ersten Werthe von $\omega$ übereinstimmt. Der Nenner $\omega - \delta$, dessen zweiter Bestandtheil wenigstens der Einheit gleich ist, ist also ein un\DWPage{II}{150}echter Bruch und folglich $\omega'$ ein echter Bruch, dessen Zeichen mit dem von $\delta$ und also auch mit dem der ersten Wurzel $\omega$ übereinstimmt, d.\,h.\ dem Zeichen der ersten Wurzel $\omega'$ entgegengesetzt ist, wie es sein muss.
+
+Um den mittleren Coefficienten $b'$ der völlig bestimmten reducirten Form $(a', b', a'')$, welche der gegebenen $(a, b, a')$ nach der rechten Seite benachbart ist, bequem darzustellen, bemerke man, dass nach Obigem, wenn $\omega - \delta = \sigma$ gesetzt wird, wo $\omega$ die erste Wurzel bezeichnet, $\sigma$ ein echter Bruch von demselben Zeichen wie $\omega$ sein wird. Setzt man nun $\omega - \sigma$ statt $\delta$ in die Gleichung:
+\[
+  b' = -b - a'\delta,
+\]
+und führt zugleich für $\omega$ seinen Werth ein, so erhält man:
+\[
+  b' = \sqrt{D} + a'\sigma.
+\]
+Hiernach und da der echte Bruch $\sigma$ hinsichtlich seines Zeichens mit $\omega$ übereinstimmt und folglich $a'$ entgegengesetzt ist, liegt also $b'$ zwischen $\sqrt{D}$ und $\sqrt{D} \mp a'$, wo das obere oder das untere Zeichen gilt, je nachdem $a'$ positiv oder negativ ist. Durch diese Bedingung, verbunden mit der Congruenz:
+\[
+  b' \equiv -b \Dmod{a'},
+\]
+wird $b'$ leicht und ohne Zweideutigkeit erhalten.
+
+Auf dieselbe Weise oder noch einfacher, indem man vermittelst der oben gemachten Bemerkung die Frage auf die eben behandelte zurückführt, überzeugt man sich, dass es eine und nur eine reducirte Form $({}'a, {}'b, a)$ giebt, welche der gegebenen nach links benachbart ist.
+
+\par\Needspace{7\baselineskip}%
+\DWSection{\S.~5.}
+
+Bildet man aus einer reducirten Form $\varphi_0$ die ihr nach rechts benachbarte $\varphi_1$, aus dieser auf dieselbe Weise die Form $\varphi_2$, u.\,s.\,w., und verfährt ähnlich nach der entgegengesetzten Seite, so dass die reducirte Form $\varphi_{-1}$ der gegebenen nach der linken Seite benachbart ist, u.\,s.\,w., so erhält man die nach beiden Seiten unendliche Reihe äquivalenter Formen:
+\[
+  \ldots,\quad \varphi_{-2},\quad \varphi_{-1},\quad \varphi_0,\quad \varphi_1,\quad \varphi_2,\quad \ldots,
+\]
+von welcher wegen der Endlichkeit der Anzahl der zu einer gegebenen Determinante gehörigen reducirten Formen zunächst klar ist, dass die in ihr enthaltenen Formen nicht alle von einander verschieden sind, so wie auch, dass zwei dieser Formen, deren erste Coefficienten abwechselnd positiv und negativ sind, \DWPage{II}{151}nur dann identisch sein können, wenn die Differenz ihrer Indices gerade ist. Andererseits folgt aus der Bildungsweise unserer Reihe, nach welcher jedes Glied das vorhergehende und folgende völlig bestimmt, dass, wenn zwei Formen identisch sind, je zwei andere, welche von diesen nach derselben Seite gleich weit abstehen, d.\,h.\ je zwei andere, deren Indices denselben Unterschied wie die Indices jener haben, ebenfalls identisch sein werden. Da sich hiernach jede Form nach beiden Seiten wiederholt, so sei unter den auf $\varphi_0$ folgenden Formen $\varphi_{2n}$ die erste mit dieser identische. Alsdann sind die Formen:
+\[
+  \varphi_0,\quad \varphi_1,\quad \varphi_2,\quad \ldots,\quad \varphi_m,\quad \ldots,\quad \varphi_{2n-1}
+\]
+alle von einander verschieden. Dass die erste mit keiner der übrigen identisch sein kann, liegt schon in unserer Voraussetzung, und wären von den letzteren zwei, deren Indices um $2h$ verschieden seien, identisch, so wäre nach der vorhin gemachten Bemerkung auch $\varphi_0$ mit $\varphi_{2h}$ identisch, was offenbar unserer Voraussetzung widerstreitet, da $2h < 2n$ ist. Die eben betrachteten $2n$ Formen bilden eine Periode, die sich nach beiden Seiten ins Unendliche wiederholt, so dass also zwei Formen $\varphi_\mu, \varphi_\nu$ identisch oder nicht identisch sind, je nachdem ihre Indices der Congruenz:
+\[
+  \mu \equiv \nu \Dmod{2n}
+\]
+genügen oder nicht genügen. Übrigens versteht sich von selbst, dass man die Periode bei irgend einem ihrer Glieder beginnen kann, und dass unsere Reihe auch durch Wiederholung der aus denselben Formen gebildeten Periode:
+\[
+  \varphi_m,\quad \varphi_{m+1},\quad \ldots,\quad \varphi_{2n-1},\quad \varphi_0,\quad \varphi_1,\quad \ldots,\quad \varphi_{m-1}
+\]
+erzeugt werden kann.
+
+Da nach \S.~3 eine Form $\varphi_\nu$ und die zu ihr gehörigen Wurzeln $\omega_\nu$ sich gegenseitig bestimmen, so ist auch für die Gleichheit von zwei gleichnamigen Wurzeln $\omega_\mu, \omega_\nu$ die erforderliche und ausreichende Bedingung in der Congruenz:
+\[
+  \mu \equiv \nu \Dmod{2n}
+\]
+gegeben.
+
+Bezeichnet ferner $\delta_\nu$ die in dem absoluten Werthe der ersten Wurzel $\omega_\nu$ enthaltene grösste ganze Zahl, mit dem Zeichen von $\omega_\nu$ genommen, so findet nach \S.~4 zwischen den gleichnamigen Wurzeln $\omega_\nu, \omega_{\nu+1}$ die Gleichung statt:
+\[
+  \omega_\nu = \delta_\nu - \frac{1}{\omega_{\nu+1}}.
+\]
+\DWPage{II}{152}Da $\delta_\nu$ durch die erste Wurzel $\omega_\nu$ völlig bestimmt wird, so hat die Congruenz:
+\[
+  \mu \equiv \nu \Dmod{2n}
+\]
+die Gleichung:
+\[
+  \delta_\mu = \delta_\nu
+\]
+zur Folge, aber natürlich nicht umgekehrt.
+
+Da es gleichgültig ist, welchem Gliede der Reihe wir den Index Null beilegen, so soll zur Vermeidung unnützer Unterscheidungen angenommen werden, dass die ersten Coefficienten der Formen mit geradem Index positiv sind. Unter dieser Voraussetzung stimmt also das Zeichen jeder ersten Wurzel $\omega_\nu$ und des entsprechenden Werthes $\delta_\nu$ mit dem von $(-1)^\nu$ überein, wogegen die zweite Wurzel $\omega_\nu$ das entgegengesetzte Zeichen hat.
+
+Wir bezeichnen endlich noch den absoluten Werth von $\delta_\nu$ mit $k_\nu$, so dass also:
+\[
+  \delta_\nu = (-1)^\nu k_\nu
+\]
+und wieder $k_\mu = k_\nu$ sein wird, wenn $\mu$ und $\nu$ nach dem Modul $2n$ congruent sind.
+
+Multiplicirt man obige Gleichung:
+\[
+  \omega_\nu = \delta_\nu - \frac{1}{\omega_{\nu+1}} = (-1)^\nu k_\nu - \frac{1}{\omega_{\nu+1}}
+\]
+und alle ähnlichen folgenden, je nachdem $\nu$ gerade oder ungerade ist, abwechselnd mit $\pm 1, \mp 1$, so erhält man:
+\[
+  \pm\omega_\nu = k_\nu + \frac{1}{\mp\omega_{\nu+1}},\qquad \mp\omega_{\nu+1} = k_{\nu+1} + \frac{1}{\pm\omega_{\nu+2}},\quad \ldots.
+\]
+Versteht man nun unter den gleichnamigen Wurzeln $\omega_\nu, \omega_{\nu+1}, \omega_{\nu+2}, \ldots$ erste Wurzeln, so sind $\pm\omega_\nu, \mp\omega_{\nu+1}, \ldots$ positive unechte Brüche. Man hat also die normale rein periodische Kettenbruchentwickelung:
+\[
+  \pm\omega_\nu = (k_\nu, k_{\nu+1}, k_{\nu+2}, \ldots)
+\]
+oder:
+\[
+  \omega_\nu = (-1)^\nu(k_\nu, k_{\nu+1}, \ldots, k_{2n+\nu-1};\; k_\nu, k_{\nu+1}, \ldots).
+\]
+
+Auf dieselbe Weise erhält man aus der Gleichung:
+\[
+  \omega_{\nu-1} = \delta_{\nu-1} - \frac{1}{\omega_\nu},
+\]
+der man die Form:
+\[
+  \frac{1}{\omega_\nu} = \delta_{\nu-1} - \frac{1}{\dfrac{1}{\omega_{\nu-1}}}
+\]
+\DWPage{II}{153}geben kann, und den ähnlichen dieser vorhergehenden, für den reciproken Werth der zweiten Wurzel:
+\[
+  \frac{1}{\omega_\nu} = (-1)^{\nu-1}(k_{\nu-1}, k_{\nu-2}, \ldots, k_{\nu-2n};\; k_{\nu-1}, k_{\nu-2}, \ldots),
+\]
+und man sieht, dass die hier vorkommende Periode, deren Glieder sich auch wie folgt schreiben lassen:
+\[
+  k_{2n+\nu-1},\quad k_{2n+\nu-2},\quad \ldots,\quad k_{\nu+1},\quad k_\nu,
+\]
+durch Umkehrung der in der Entwickelung der ersten Wurzel enthaltenen Periode entsteht.
+
+Es ist noch zu bemerken, dass für die Zahlenreihe, deren allgemeines Glied $k_\mu$ ist, eine $2n$-gliedrige Periode die kürzeste Periode von gerader Gliederzahl ist, durch deren Wiederholung sie erzeugt werden kann. Gäbe es nämlich eine kürzere mit der Gliederzahl $2m$, so würden nach der oben für die erste Wurzel $\omega_\nu$ gefundenen Entwickelung $\omega_0$ und $\omega_{2m}$, und folglich auch $\varphi_0$ und $\varphi_{2m}$ zusammenfallen, entgegen unserer Voraussetzung, dass $2n$ der kleinste Index ist, für den $\varphi_{2n}$ mit $\varphi_0$ identisch wird.
+
+Endlich werde noch erwähnt, dass man die Gesammtheit der zu einer gegebenen Determinante gehörigen reducirten Formen immer in Perioden vertheilen kann, wie wir sie in diesem Paragraphen betrachtet haben. Nachdem man aus einer reducirten Form die Periode, der sie angehört, gebildet hat, verfährt man, falls nicht schon alle reducirten Formen in dieser ersten Periode enthalten sind, auf dieselbe Weise mit einer der noch übrigen Formen. Die so gebildete zweite Periode besteht aus Formen, die wie sie von einander, so auch offenbar von denen der ersten verschieden sind. Auf diese Weise fährt man fort neue Perioden zu bilden, bis alle reducirten Formen erschöpft sind.
+
+\par\Needspace{7\baselineskip}%
+\DWSection{\S.~6.}
+
+Wir kommen nun zu der Frage, welche die Entscheidung betrifft, ob zwei gegebene Formen äquivalent sind oder nicht. Da man aus jeder Form leicht eine mit ihr äquivalente reducirte ableiten kann, andererseits aber Formen, welche derselben Periode angehören, immer äquivalent sind, so bleibt nur zu untersuchen, ob Formen aus verschiedenen Perioden äquivalent sein können. Da offenbar bei dieser Untersuchung jede der beiden mit einander zu vergleichenden Formen beliebig in ihrer Periode gewählt werden kann, so wollen wir \DWPage{II}{154}die ersten Coefficienten beider Formen:
+\[
+  \varphi_0 = (a, b, c),\qquad \Phi_0 = (A, B, C)
+\]
+positiv voraussetzen, jeder in ihrer Periode den Index Null beilegen, für die Periode der ersten alle in \S.~5 gebrauchten Zeichen beibehalten und uns für die der zweiten der entsprechenden grossen Buchstaben bedienen, so dass also die zu unseren Formen gehörigen ersten Wurzeln durch die normalen Kettenbrüche:
+\[
+  \omega_0 = (k_0, k_1, k_2, \ldots),\qquad \Omega_0 = (K_0, K_1, K_2, \ldots)
+\]
+dargestellt werden. Werden nun die Formen äquivalent vorausgesetzt, und geht die erste in die zweite durch die Substitution $\begin{pmatrix}\alpha, & \beta \\ \gamma, & \delta\end{pmatrix}$ über, so ist nach \S.~3, I:
+\[
+  \alpha\delta - \beta\gamma = 1,\qquad \omega_0 = \frac{\gamma + \delta\Omega_0}{\alpha + \beta\Omega_0}.
+\]
+Wie leicht zu sehen, kann $\alpha$ nicht Null sein. Alsdann wäre nämlich $\gamma = \pm 1$, und folglich $A = c$, was der hinsichtlich der Zeichen der Coefficienten gemachten Voraussetzung widerspricht. Wir haben also nach \S.~2, I eine Gleichung der Form:
+\[
+  \omega_0 = (\lambda, m, \ldots, r, \sigma, \Omega_0) = (\lambda, m, \ldots, r, \sigma, K_0, K_1, \ldots, K_\nu, \ldots),
+\]
+wo die Glieder $\lambda, m, \ldots, r, \sigma$ in gerader Anzahl $2g$ sind. Wird nun der Kettenbruch nach \S.~1 in einen normalen umgeformt, so wird, da $\omega_0$ positiv ist, die Anzahl der Glieder, bis zu einem hinlänglich entfernten, unberührt bleibenden Gliede $K_\nu$ gezählt, sich um eine gerade Zahl $2h$ ändern, wo $h$ positiv oder negativ sein soll, je nachdem die Anzahl wächst oder abnimmt, und $h = 0$ auch den Fall in sich begreift, wo der ursprüngliche Kettenbruch schon ein normaler ist. Nach der Umformung muss der Kettenbruch mit dem oben für $\omega_0$ angenommenen zusammenfallen. Es ist daher, wenn der Index $\nu$ eine gewisse Grenze überschreitet:
+\[
+  K_\nu = k_{2g+2h+\nu}.
+\]
+Schreibt man $2Ni + \nu$ statt $\nu$, wo $2Ni$ ein hinlänglich grosses Multiplum von $2N$ bedeutet, so kann das neue $\nu$ jeden positiven Werth mit Einschluss der Null annehmen, und man erhält, wenn man $2Ni$ im Index von $K$ weglässt und $2g + 2h + 2Ni$ im Index von $k$ auf seinen nach dem Modul $2n$ genommenen Rest $2m$ reducirt:
+\[
+  K_\nu = k_{2m+\nu}.
+\]
+\DWPage{II}{155}Es ist mithin $\Omega_0 = \omega_{2m}$ und folglich $\Phi_0 = \varphi_{2m}$, d.\,h.\ die zweite Form ist in der zur ersten gehörigen Periode enthalten und entspricht in dieser dem Index $2m$. Formen aus verschiedenen Perioden können demnach nicht äquivalent sein.
+
+\par\Needspace{7\baselineskip}%
+\DWSection{\S.~7.}
+
+Nachdem wir den schwierigsten Satz der Theorie der quadratischen Formen von positiver Determinante auf eine einfache Weise bewiesen haben, bleibt uns noch mit wenigen Worten anzudeuten, wie die übrige Lehre in denjenigen Punkten, die nicht sowohl auf diesem Satze als vielmehr auf der Begründung desselben beruhen, unserem Beweise gemäss zu modificiren ist.
+
+Da die Operationen, durch welche man die Äquivalenz zweier Formen erkennt, immer eine erste Substitution ergeben, durch welche die eine Form in die andere übergeht, so bleibt hinsichtlich der Äquivalenz nur noch die Aufgabe, aus einer gegebenen Transformation einer Form in eine andere alle übrigen abzuleiten. Diese Aufgabe wird leicht auf die einfachere zurückgeführt, alle Transformationen einer Form in sich selbst darzustellen, und man kann dabei voraussetzen, dass die Coefficienten der Form ohne gemeinschaftlichen Theiler sind, da jede Substitution, durch welche eine Form in sich selbst übergeht, bei der durch Entfernung des gemeinschaftlichen Theilers entstandenen neuen Form denselben Erfolg hervorbringt und umgekehrt. Ist nun $(a, b, c)$ eine Form, deren Coefficienten $a, b, c$ keinen gemeinschaftlichen Theiler haben, so wird der grösste gemeinschaftliche Theiler von $a, 2b, c$, den wir, positiv genommen, $\sigma$ nennen wollen, $1$ oder $2$ sein, von welchen beiden Fällen der letztere übrigens nur stattfinden kann, wenn die Determinante $D = b^2 - ac$ die Form $4h + 1$ hat. Dies vorausgesetzt, beweist man\footnote{Disq.\ arith.\ pag.~181 oder \scn{Crelle}'s Journal Band 24 S.~328\textsuperscript{1)}. Der am letzteren Orte gegebene Beweis gilt für complexe Zahlen, bleibt aber wörtlich für reelle anwendbar, wenn man unter dem dort gebrauchten Zeichen $\omega$ dasselbe versteht, was hier mit $\sigma$ bezeichnet ist.\par\noindent\hspace*{1.2em}\textsuperscript{1)}\,Bd.~I, S.~573 dieser Ausgabe von G.~Lejeune Dirichlet's Werken.\hfill K.}, dass alle Substitutionen $\begin{pmatrix}\alpha, & \beta \\ \gamma, & \delta\end{pmatrix}$, welche die Form in sich selbst verwandeln, durch die Gleichungen:
+\[
+  \alpha = \frac{t - bu}{\sigma},\qquad \beta = -\frac{cu}{\sigma},\qquad \gamma = \frac{au}{\sigma},\qquad \delta = \frac{t + bu}{\sigma}
+\]
+erhalten werden, wenn man in diese alle ganzen Zahlen $t, u$ einsetzt, welche \DWPage{II}{156}der Gleichung:
+\[
+  t^2 - Du^2 = \sigma^2
+\]
+genügen, und zeigt zugleich, dass die vollständige Auflösung dieser unbestimmten Gleichung leicht aus der in den kleinsten positiven Zahlen ausgedrückten Auflösung abzuleiten ist.
+
+Man kann nun den Zusammenhang zwischen beiden Problemen zur Auflösung der unbestimmten Gleichung benutzen, da sich das Transformationsproblem für den Fall einer reducirten Form direct lösen lässt. Wir können hierbei $a$ in der reducirten Form positiv voraussetzen und uns auf die Betrachtung derjenigen Substitutionen beschränken, deren Coefficienten $\alpha, \beta, \gamma, \delta$ sämmtlich positiv sind. Ist:
+\[
+  \omega = (k_0, k_1, k_2, \ldots, k_{2n-1};\; k_0, k_1, \ldots)
+\]
+der normale periodische Kettenbruch, welcher die erste der zur Form $(a, b, c)$ gehörigen Wurzeln darstellt, und bezeichnen $\frac{\gamma}{\alpha}, \frac{\delta}{\beta}$ zwei auf einander folgende Näherungswerthe desselben, deren zweiter dem Endgliede $k_{2n-1}$ irgend einer Periode entspricht, so hat man:
+\[
+  \alpha\delta - \beta\gamma = 1,\qquad \omega = \frac{\gamma + \delta\omega}{\alpha + \beta\omega},
+\]
+aus welchen Gleichungen nach \S.~3, II, wenn man die dort vorkommenden Formen identisch voraussetzt, folgt, dass unsere Form durch die aus vier positiven Coefficienten gebildete Substitution $\alpha, \beta, \gamma, \delta$ in sich selbst übergeht. Umgekehrt ist leicht zu zeigen, dass man alle Substitutionen der bezeichneten Art auf diese Weise erhält. Sind nämlich $\alpha, \beta, \gamma, \delta$ die Coefficienten einer solchen, so schliesst man aus \S.~3, I, dass obige zwei Gleichungen stattfinden. Giebt man nun der zweiten, welche für beide Wurzeln $\omega$ gilt, die Form:
+\[
+  \beta\omega^2 + (\alpha - \delta)\omega - \gamma = 0,
+\]
+und bemerkt, dass von diesen Wurzeln die erste zwischen $1$ und $\infty$, die zweite zwischen $-1$ und $0$ liegt, so folgt, dass die linke Seite für $\omega = 1$ negativ, für $\omega = -1$ positiv sein muss. Man erhält so die beiden Ungleichheiten:
+\[
+  \gamma - \alpha > \beta - \delta,\qquad \delta - \gamma > \alpha - \beta,
+\]
+aus welchen leicht diese neuen:
+\[
+  \delta > \gamma,\qquad \gamma \geqq \alpha
+\]
+\DWPage{II}{157}abgeleitet werden.\footnote{Die beiden ersteren Ungleichheiten können, da $\gamma$ positiv und $\alpha\delta - \beta\gamma = 1$ ist, in folgende transformirt werden:
+\[
+  (\gamma - \alpha)(\gamma + \delta) > -1,\qquad (\delta - \gamma)(\alpha + \gamma) > 1,
+\]
+aus welchen, da $\gamma + \delta$ und $\alpha + \gamma$ positiv sind, direct zu ersehen ist, dass die beiden Ungleichheiten:
+\[
+  \gamma - \alpha \geqq 0,\qquad \delta - \gamma > 0
+\]
+bestehen müssen.\hfill K} Die Richtigkeit der ersten ergiebt sich, indem man von der entgegengesetzten Annahme $\delta \leqq \gamma$ ausgeht, aus welcher, wegen $\alpha\delta > \beta\gamma$, $\alpha > \beta$ oder $\alpha - \beta > 0$, und dann, nach der zweiten der obigen Ungleichheiten, $\delta > \gamma$ folgt. Setzt man zweitens $\alpha > \gamma$, so kann nicht zugleich $\delta > \beta$ sein, da dann $\alpha\delta$ um wenigstens $3$ Einheiten grösser als $\beta\gamma$ sein würde. Aus $\beta - \delta \geqq 0$ folgt aber nach der ersten der obigen Ungleichheiten: $\gamma > \alpha$. Da so die Annahme $\alpha > \gamma$ auf einen Widerspruch führt, so ist nothwendig $\gamma \geqq \alpha$.
+
+Es finden hiernach alle in \S.~2, II gemachten Voraussetzungen statt, und man hat:
+\[
+  \frac{\gamma}{\alpha} = (l, m, \ldots, r),\qquad \frac{\delta}{\beta} = (l, m, \ldots, r, s),\qquad \omega = (l, m, \ldots, r, s, \omega).
+\]
+
+Setzt man für die erste Wurzel $\omega$ obige Entwickelung ein, so erhält man zwei gleiche und folglich identische normale Kettenbrüche, so dass die Reihe $l, m, \ldots, r, s$ nothwendig aus einer oder mehreren Perioden $k_0, k_1, \ldots, k_{2n-1}$ besteht und $\frac{\gamma}{\alpha}, \frac{\delta}{\beta}$, wie vorhin behauptet wurde, zwei auf einander folgende dem Ende einer Periode entsprechende Näherungswerthe sind. Da nun $\alpha, \beta, \gamma, \delta$ offenbar wachsen, wenn man von einer Periode zur folgenden übergeht, so werden die kleinsten positiven Substitutionscoefficienten dem Ende der ersten Periode entsprechen, und man überzeugt sich auch leicht, dass sie in den oben angeführten Gleichungen aus den kleinsten positiven Werthen von $t$ und $u$ erhalten werden. Nach der ersten und vierten jener Gleichungen ist nämlich:
+\[
+  \alpha\delta = \frac{t^2 - b^2 u^2}{\sigma^2} = \frac{t^2 - Du^2}{\sigma^2} - \frac{acu^2}{\sigma^2} = 1 - \frac{acu^2}{\sigma^2}.
+\]
+Da nun $-ac$ positiv ist, so haben $\alpha$ und $\delta$ immer dasselbe Zeichen, welches wegen:
+\[
+  \alpha + \delta = \frac{2t}{\sigma}
+\]
+das Zeichen von $t$ ist. Ebenso sieht man aus den Ausdrücken für $\beta$ und $\gamma$, \DWPage{II}{158}dass auch diese, wenn sie nicht beide Null sind, was $u = 0$ voraussetzt, im Zeichen mit $u$ übereinstimmen. Die oben untersuchten positiven Substitutionen $\alpha, \beta, \gamma, \delta$ werden also aus positiven $t, u$ erhalten, und da $\beta, \gamma$ mit $u$ wachsen, so entspricht die in den kleinsten Zahlen ausgedrückte Substitution den kleinsten positiven Werthen von $t, u$, die folglich, sobald jene aus dem Kettenbruche bestimmt ist, durch die Gleichungen:
+\[
+  t = \frac{\sigma}{2}(\delta + \alpha),\qquad u = \frac{\sigma}{2b}(\delta - \alpha)
+\]
+gefunden werden.
+
+\DWRule

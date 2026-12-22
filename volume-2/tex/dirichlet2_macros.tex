@@ -1,0 +1,227 @@
+% Dirichlet, Werke, Band II (Berlin, Georg Reimer, 1897).
+% Unified pdfLaTeX edition macros aligned with Volume I (1889) into one matched family.
+% Globally unique per-work, per-volume, per-language destination namespacing.
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsfonts,mathtools}
+\usepackage{array,booktabs,longtable}
+\usepackage{graphicx}
+\usepackage[expansion=false,protrusion=true]{microtype}
+\usepackage{xcolor}
+\usepackage{xurl}
+
+% Exact Volume I (Dirichlet-I-Bilingual.pdf) color palette
+\definecolor{Ink}{HTML}{182D3E}
+\definecolor{Slate}{HTML}{335767}
+\definecolor{Bronze}{HTML}{84542B}
+\definecolor{DWInk}{HTML}{182D3E}
+\definecolor{DWSlate}{HTML}{335767}
+\definecolor{DWBronze}{HTML}{84542B}
+\definecolor{DWRuleGray}{HTML}{A8BBC0}
+
+% Exact Volume I Editorial Appendix palette
+\definecolor{AppInk}{HTML}{1E3546}
+\definecolor{AppTeal}{HTML}{185964}
+\definecolor{AppRed}{HTML}{88471F}
+\definecolor{AppLine}{HTML}{A8BBC0}
+
+\setlength{\emergencystretch}{3em}
+\allowdisplaybreaks
+
+\makeatletter
+\providecommand{\DWDocNS}{dirichlet-werke-II-bi}
+\providecommand{\DWLang}{o}
+\providecommand{\DWOtherLang}{e}
+\providecommand{\DWCurrentItem}{front}
+\providecommand{\DWHeadLabel}{Volume II}
+\providecommand{\DWContentsTarget}{contents-a}
+\providecommand{\DWSidePrefix}{\DWDocNS-o-}
+\newif\ifDWBilingual
+\DWBilingualfalse
+
+% Safe once-only hypertarget
+\newcommand{\dw@safe@target}[1]{%
+  \@ifundefined{dw@tgt@#1}{\global\@namedef{dw@tgt@#1}{1}\hypertarget{#1}{}}{}%
+}
+
+% Short printable margin label for non-numeric page slugs
+\newcommand{\dw@disp@page}[1]{%
+  \ifnum\pdfstrcmp{#1}{general-title}=0 Tit.\else
+  \ifnum\pdfstrcmp{#1}{volume-title}=0 Vol.\,II\else
+  \ifnum\pdfstrcmp{#1}{errata}=0 Err.\else
+  #1\fi\fi\fi
+}
+
+% Printed page marker: \DWPage{II}{263} -> Band I flow.tex left-margin clickable folio switch
+\newcommand{\DWPage}[2]{%
+  \Folio{p#2}{\DWHeadLabel}{\DWContentsTarget}{\PrintNumber{p#2}{\dw@disp@page{#2}}}%
+}
+
+% Explicit cross-reference labels/refs (namespaced)
+\newcommand{\DWLabel}[1]{\label{\DWSidePrefix\DWCurrentItem-#1}}
+\newcommand{\DWRef}[1]{\ref{\DWSidePrefix\DWCurrentItem-#1}}
+\newcommand{\DWEqRef}[1]{\eqref{\DWSidePrefix\DWCurrentItem-#1}}
+
+% Historical contents / cross-paper link in current language
+\newcommand{\DWHistTo}[2]{\hyperlink{\DWSidePrefix item-#1}{\textcolor{Slate}{#2}}}
+
+% Unobtrusive editorial cross-link note (XIII<->XIV, XV<->XVI)
+\newcommand{\DWCrossNote}[1]{%
+  \par\vspace{-0.45em}\begin{center}{\footnotesize\sffamily\color{Ink!85}[#1]}\end{center}\vspace{0.45em}\noindent\ignorespaces
+}
+
+% Division / Appendix half-title leaf: \DWDivTitle{div1}{1}{Erste Abtheilung.}{subtitle}
+\newcommand{\DWDivTitle}[4]{%
+  \par\Needspace{25\baselineskip}\addvspace{16pt}\nobreak
+  \setcounter{footnote}{0}%
+  \gdef\DWCurrentItem{#1}%
+  \gdef\DWHeadLabel{Volume II}%
+  \ifnum\pdfstrcmp{#1}{div1}=0 \gdef\DWContentsTarget{contents-a}\else \gdef\DWContentsTarget{contents-b}\fi
+  \dw@safe@target{\DWSidePrefix#1}%
+  \RecordPage{\DWSidePrefix#1}%
+  \bookmark[dest=\DWSidePrefix#1,level=1]{#3}%
+  \DWPage{II}{#2}%
+  \nobreak
+  \begin{center}
+    {\Large\scshape\color{Bronze} #3\par}
+    \if\relax\detokenize{#4}\relax\else
+      \vspace{0.8em}{\large #4\par}
+    \fi
+  \end{center}
+  \par\nobreak
+}
+
+% Item opening: \DWItemTitle{slug}{RomanNum}{FirstPrintedPage}{Title}{CitationSubtitle}{RunningShortTitle}
+\newcommand{\DWItemTitle}[6]{%
+  \par\Needspace{16\baselineskip}\addvspace{16pt}\nobreak
+  \setcounter{footnote}{0}%
+  \gdef\DWCurrentItem{#1}%
+  \if\relax\detokenize{#2}\relax
+    \gdef\DWHeadLabel{Volume II\enspace / \enspace Errata}%
+    \gdef\DWContentsTarget{contents-b}%
+  \else
+    \gdef\DWHeadLabel{Volume II\enspace / \enspace #2}%
+    \ifnum\pdfstrcmp{#1}{23_monatsberichte}<0 \gdef\DWContentsTarget{contents-a}\else \gdef\DWContentsTarget{contents-b}\fi
+  \fi
+  \dw@safe@target{\DWSidePrefix item-#1}%
+  \RecordPage{\DWSidePrefix item-#1}%
+  \if\relax\detokenize{#2}\relax
+    \bookmark[dest=\DWSidePrefix item-#1,level=1]{#6}%
+  \else
+    \bookmark[dest=\DWSidePrefix item-#1,level=1]{#2. #6}%
+  \fi
+  \DWPage{II}{#3}%
+  \begin{center}
+    \if\relax\detokenize{#2}\relax\else
+      {\large\bfseries\color{Bronze} #2.\par}\vspace{0.45em}
+    \fi
+    {\Large\bfseries #4\par}
+    \if\relax\detokenize{#5}\relax\else
+      \vspace{0.55em}{\small\itshape #5\par}
+    \fi
+  \end{center}
+  \nobreak\vspace{0.9em}\nobreak
+  \noindent\ignorespaces
+}
+
+% Inline item header (for XXXX Weber starting mid-page on p. 420 right under XXXIX Dedekind)
+\newcommand{\DWItemInline}[6]{%
+  \par\Needspace{13\baselineskip}\vspace{1.8em}
+  \setcounter{footnote}{0}%
+  \gdef\DWCurrentItem{#1}%
+  \gdef\DWHeadLabel{Volume II\enspace / \enspace #2}%
+  \gdef\DWContentsTarget{contents-b}%
+  \dw@safe@target{\DWSidePrefix item-#1}%
+  \RecordPage{\DWSidePrefix item-#1}%
+  \bookmark[dest=\DWSidePrefix item-#1,level=1]{#2. #6}%
+  \begin{center}
+    {\large\bfseries\color{Bronze} #2.\par}\vspace{0.35em}
+    {\large\bfseries #4\par}
+    \if\relax\detokenize{#5}\relax\else
+      \vspace{0.45em}{\small\itshape #5\par}
+    \fi
+  \end{center}
+  \vspace{0.7em}
+  \noindent\ignorespaces
+}
+
+% Section / § / letter heading inside an item
+\newcommand{\DWSection}[1]{%
+  \par\addvspace{1.1em}\noindent
+  \begin{center}\textbf{#1}\end{center}
+  \nopagebreak\vspace{0.35em}\noindent\ignorespaces
+}
+
+% Small centered closing rule
+\newcommand{\DWRule}[1][0.24\linewidth]{%
+  \par\nopagebreak\medskip
+  \begin{center}\rule{#1}{0.45pt}\end{center}
+  \medskip
+}
+
+% Exact Volume I editorial typography & navigation helpers
+\newcommand{\DTitle}[2]{\noindent{\sffamily\small\color{Bronze}\textls[125]{#1}\par}\vspace{6pt}{\huge\color{Ink}#2\par}\vspace{9pt}{\color{Bronze}\hrule height .55pt}\vspace{11pt}}
+\newcommand{\DSub}[1]{\par\addvspace{11pt}\noindent{\sffamily\bfseries\color{Slate}#1\par}\nobreak}
+\newcommand{\Link}[2]{\hyperlink{#1}{\textcolor{Slate}{#2}}}
+\newcommand{\Ext}[2]{\href{#1}{\textcolor{Slate}{#2}}}
+\newcommand{\DReturn}{{\small\sffamily\Link{\DWDocNS-opening}{Title}\quad\Link{\DWDocNS-contents-a}{Papers I--XXII}\quad\Link{\DWDocNS-contents-b}{Papers XXIII--XXXXI}}}
+
+% Exact Volume I Editorial Appendix sheet helpers (with auto-fit \AppSheet box)
+\newcommand{\ApGo}[2]{\hyperlink{#1}{\textcolor{AppTeal}{#2}}}
+\newcommand{\ApRule}{{\color{AppLine}\hrule height .48pt}}
+\newbox\AppSheet
+\newcommand{\ApBegin}[4]{\clearpage\thispagestyle{empty}\setlength{\parindent}{0pt}\dw@safe@target{#1}%
+  \bookmark[dest=#1,level=#2]{#3}\noindent{\small\sffamily\bfseries\color{AppRed}EDITORIAL APPENDIX\hfill #4}\par
+  \vspace{7pt}{\LARGE\color{AppInk}#3\par}\vspace{9pt}\ApRule\vspace{9pt}}
+\newcommand{\ApStart}{\setbox\AppSheet=\vbox\bgroup\hsize=\linewidth\setlength{\parindent}{0pt}\raggedright}
+\newcommand{\ApFinish}[1]{\par\egroup
+  \ifdim\dimexpr\ht\AppSheet+\dp\AppSheet\relax>\dimexpr\textheight-116pt\relax
+    \noindent\hbox to\linewidth{\hfil\resizebox*{!}{\dimexpr\textheight-116pt\relax}{\box\AppSheet}\hfil}%
+  \else\unvbox\AppSheet\fi\par\vfill\ApRule\medskip\noindent{\small\sffamily
+    \ApGo{\DWDocNS-opening}{Title}\quad
+    \ApGo{\DWDocNS-notation}{Notation}\quad
+    \ApGo{\DWDocNS-glossary}{Glossary}\quad
+    \ApGo{\DWDocNS-symbols}{Symbols}\quad
+    \ApGo{\DWDocNS-bib}{English references}\hfill\thepage\par}\clearpage}
+\newcommand{\ApCol}[2]{\parbox[t]{#1\linewidth}{\raggedright\strut#2\strut}}
+\newcommand{\ApCols}[4]{\noindent\ApCol{.345}{#1}\hfill\ApCol{.348}{#2}\hfill\ApCol{.172}{#3}\hfill\ApCol{.081}{\raggedleft#4}\par}
+\newcommand{\ApLabel}{\ApStart\fontsize{10.2}{12.4}\selectfont
+  {\sffamily\bfseries\footnotesize\color{AppInk}\ApCols{Source expression}{English rendering}{Print}{Ref.}}\vspace{4pt}\ApRule\medskip}
+\newcommand{\ApItem}[8]{\noindent\ApCols{\dw@safe@target{\DWDocNS-term-#1}\ApGo{#2}{#3}}{\ApGo{#4}{#5}}{\footnotesize #6}{\sffamily\small\ApGo{\DWDocNS-ref-#7}{[#7]}}%
+  \if\relax\detokenize{#8}\relax\else\nobreak\noindent{\footnotesize\color{AppInk}\itshape #8\par}\fi\vspace{5.5pt}}
+\newcommand{\ApSymCols}[4]{\noindent\ApCol{.095}{#1}\hfill\ApCol{.115}{#2}\hfill\ApCol{.260}{#3}\hfill\ApCol{.470}{#4}\par}
+\newcommand{\ApSymLabel}{\ApStart\fontsize{9.6}{11.8}\selectfont
+  {\sffamily\bfseries\footnotesize\color{AppInk}\ApSymCols{Paper}{Pages}{Symbol}{Local mathematical meaning}}\vspace{4pt}\ApRule\medskip}
+\newcommand{\ApSym}[5]{\noindent\ApSymCols{\footnotesize\ApGo{#1}{#2}}{\footnotesize#3}{\footnotesize #4}{\footnotesize\color{AppInk} #5}\vspace{4.5pt}}
+\newcommand{\ApBib}[4]{\par\noindent\ApCol{.082}{\dw@safe@target{\DWDocNS-ref-#1}{\sffamily\small\ApGo{\DWDocNS-term-#4}{[#1]}}}\hfill
+  \ApCol{.91}{#2\enspace\href{#3}{\textcolor{AppTeal}{\footnotesize\sffamily Source}}}\par\vspace{8.5pt}}
+\makeatother
+
+% Historical mathematical conventions matching Band I
+\newcommand{\Dmod}[1]{\;(\mathrm{mod.}\,#1)}
+\newcommand{\Dimod}[1]{\;(\mathit{mod}\,#1)}
+\newcommand{\Dleg}[2]{\left(\frac{#1}{#2}\right)}
+\newcommand{\Dsqleg}[2]{\left[\frac{#1}{#2}\right]}
+\newcommand{\Dsum}{\mathop{\varSigma}}
+\newcommand{\Dprod}{\mathop{\varPi}}
+\providecommand{\pdot}{\mathbin{.}}
+\providecommand{\arctg}{\operatorname{arctg}}
+\providecommand{\tg}{\operatorname{tg}}
+\providecommand{\cotg}{\operatorname{cotg}}
+\providecommand{\floor}[1]{\left[#1\right]}
+\providecommand{\scn}[1]{\textsc{#1}}
+\newcommand{\SourceUncertain}[2]{%
+  \ifmmode{#1}^{\dagger}\else#1\textsuperscript{\ensuremath{\dagger}}\fi
+}
+
+% Native planetary astronomical glyphs (Paper XXXVIII & Symbol Register; wasysym U/wasy/m/n)
+\providecommand{\DWWasy}[1]{\mbox{\fontencoding{U}\fontfamily{wasy}\selectfont\char#1}}
+\providecommand{\DWSaturn}{\DWWasy{89}}
+\providecommand{\DWJupiter}{\DWWasy{88}}
+\providecommand{\DWMars}{\mbox{\lower0.2ex\hbox{\fontencoding{U}\fontfamily{wasy}\selectfont\char26}}}
+\providecommand{\DWSun}{\mbox{$\odot$}}
+\providecommand{\DWVenus}{\mbox{\raise0.2ex\hbox{\fontencoding{U}\fontfamily{wasy}\selectfont\char25}}}
+\providecommand{\DWMercury}{\DWWasy{39}}
+\providecommand{\DWMoon}{\DWWasy{36}}

@@ -1,0 +1,158 @@
+\documentclass[11pt,leqno]{article}
+\usepackage[a4paper,left=23mm,right=23mm,top=23mm,bottom=22mm]{geometry}
+\input{dirichlet2_macros.tex}
+\usepackage[unicode,bookmarksopen=true,bookmarksnumbered=false,hidelinks,plainpages=false,pdfpagelabels,hypertexnames=false,hyperfootnotes=false,pageanchor=false,pdfpagemode=UseOutlines,bookmarksopenlevel=0]{hyperref}
+\usepackage{bookmark}
+\renewcommand{\DWDocNS}{dirichlet-werke-II-bi}
+\ExplSyntaxOn
+\makeatletter
+\hook_gput_code:nnn {__hyp/target/setname} {dw}
+  {
+    \exp_args:Nee \tl_if_in:nnF { \@currentHref } { \DWDocNS- }
+      { \tl_gset:Ne \@currentHref { \DWDocNS-\@currentHref } }
+  }
+\makeatother
+\ExplSyntaxOff
+\hypersetup{pdftitle={G. Lejeune Dirichlet, Works, Volume II (1897). AI-transcribed original German, French and Latin texts with an English AI translation},
+pdfsubject={Papers I to XXXXI, Correspondence and Errata. Originally edited by Leopold Kronecker and continued by Lazarus Fuchs. Generated under the coordination of Floris Alderliefste.},
+pdfauthor={G. Lejeune Dirichlet},pdfcreator={pdfLaTeX},pdfdisplaydoctitle=true,pdfstartview=FitH}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\input{glyphtounicode}
+\pdfgentounicode=1
+\pagestyle{empty}
+\setlength{\parindent}{1.55em}
+\setlength{\parskip}{1.3pt plus .2pt}
+\setlength{\abovedisplayskip}{6pt plus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 1pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\setlength{\emergencystretch}{2.6em}
+\raggedbottom
+\colorlet{FlowBlue}{Slate}\colorlet{FlowInk}{Ink}\colorlet{FlowRule}{Slate!42}
+\input{flow.tex}
+\DWBilingualtrue
+\renewcommand*{\HyperDestNameFilter}[1]{\ifnum\pdfmatch{^Doc-Start}{#1}>0 \DWDocNS-\fi#1}
+\begin{document}
+
+\input{edition.tex}
+\ReadBegin{23}%
+\def\ThisPrefix{dirichlet-werke-II-bi-o-}%
+\def\Twin{dirichlet-werke-II-bi-e-}%
+\def\DWSidePrefix{dirichlet-werke-II-bi-o-}%
+\def\BookName{DIRICHLET}%
+\def\LangName{Original}%
+\def\TwinName{English}%
+\def\FrontKey{dirichlet-werke-II-bi-opening}%
+\gdef\DWHeadLabel{Volume II}%
+\gdef\DWContentsTarget{contents-a}%
+\bookmark[dest=dirichlet-werke-II-bi-o-pgeneral-title,level=0]{Part I. AI-transcribed original texts}
+\input{orig/00_prelim.tex}
+\input{orig/00a_div1.tex}
+\input{orig/01_stability.tex}
+\input{orig/02_potential.tex}
+\input{orig/03_surface_potential.tex}
+\input{orig/04_ternary_report.tex}
+\input{orig/05_ternary_crelle.tex}
+\input{orig/06_mean_values.tex}
+\input{orig/07_spherical_shell.tex}
+\input{orig/08_three_squares.tex}
+\input{orig/09_division.tex}
+\input{orig/10_binary_forms.tex}
+\input{orig/11_rigid_body.tex}
+\input{orig/12_gauss_recip.tex}
+\input{orig/13_binary_pos_det.tex}
+\input{orig/14_binary_pos_det_fr.tex}
+\input{orig/15_pos_det_property_de.tex}
+\input{orig/16_pos_det_property_fr.tex}
+\input{orig/17_series.tex}
+\input{orig/18_four_squares.tex}
+\input{orig/19_quad_forms_proof.tex}
+\input{orig/20_hydrodyn_1857.tex}
+\input{orig/21_jacobi_estate.tex}
+\input{orig/22_jacobi_memorial.tex}
+\input{orig/23_monatsberichte.tex}
+\input{orig/23a_div2.tex}
+\input{orig/24_biquad_zwei.tex}
+\input{orig/25_hydro.tex}
+\input{orig/26_abel.tex}
+\input{orig/26a_anhang.tex}
+\input{orig/27_kummer.tex}
+\input{orig/28_hindous.tex}
+\input{orig/29_observations.tex}
+\input{orig/30_indet.tex}
+\input{orig/31_bernoulli.tex}
+\input{orig/32_preisfrage.tex}
+\input{orig/33_quadratur.tex}
+\input{orig/34_akadem_rede.tex}
+\input{orig/35_probability.tex}
+\input{orig/36_gauss.tex}
+\input{orig/37_kronecker.tex}
+\input{orig/38_humboldt.tex}
+\input{orig/39_dedekind_note.tex}
+\input{orig/40_weber.tex}
+\input{orig/41_translations.tex}
+\input{orig/42_errata_b1.tex}
+\ReadEnd
+\ReadBegin{23}%
+\def\ThisPrefix{dirichlet-werke-II-bi-e-}%
+\def\Twin{dirichlet-werke-II-bi-o-}%
+\def\DWSidePrefix{dirichlet-werke-II-bi-e-}%
+\def\BookName{DIRICHLET}%
+\def\LangName{English}%
+\def\TwinName{Original}%
+\def\FrontKey{dirichlet-werke-II-bi-opening}%
+\gdef\DWHeadLabel{Volume II}%
+\gdef\DWContentsTarget{contents-a}%
+\bookmark[dest=dirichlet-werke-II-bi-e-pgeneral-title,level=0]{Part II. English AI translation}
+\input{en/00_prelim.tex}
+\input{en/00a_div1.tex}
+\input{en/01_stability.tex}
+\input{en/02_potential.tex}
+\input{en/03_surface_potential.tex}
+\input{en/04_ternary_report.tex}
+\input{en/05_ternary_crelle.tex}
+\input{en/06_mean_values.tex}
+\input{en/07_spherical_shell.tex}
+\input{en/08_three_squares.tex}
+\input{en/09_division.tex}
+\input{en/10_binary_forms.tex}
+\input{en/11_rigid_body.tex}
+\input{en/12_gauss_recip.tex}
+\input{en/13_binary_pos_det.tex}
+\input{en/14_binary_pos_det_fr.tex}
+\input{en/15_pos_det_property_de.tex}
+\input{en/16_pos_det_property_fr.tex}
+\input{en/17_series.tex}
+\input{en/18_four_squares.tex}
+\input{en/19_quad_forms_proof.tex}
+\input{en/20_hydrodyn_1857.tex}
+\input{en/21_jacobi_estate.tex}
+\input{en/22_jacobi_memorial.tex}
+\input{en/23_monatsberichte.tex}
+\input{en/23a_div2.tex}
+\input{en/24_biquad_zwei.tex}
+\input{en/25_hydro.tex}
+\input{en/26_abel.tex}
+\input{en/26a_anhang.tex}
+\input{en/27_kummer.tex}
+\input{en/28_hindous.tex}
+\input{en/29_observations.tex}
+\input{en/30_indet.tex}
+\input{en/31_bernoulli.tex}
+\input{en/32_preisfrage.tex}
+\input{en/33_quadratur.tex}
+\input{en/34_akadem_rede.tex}
+\input{en/35_probability.tex}
+\input{en/36_gauss.tex}
+\input{en/37_kronecker.tex}
+\input{en/38_humboldt.tex}
+\input{en/39_dedekind_note.tex}
+\input{en/40_weber.tex}
+\input{en/41_translations.tex}
+\input{en/42_errata_b1.tex}
+\ReadEnd
+
+\input{appendix.tex}
+\end{document}

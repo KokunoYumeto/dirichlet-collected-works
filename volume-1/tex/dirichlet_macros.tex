@@ -1,0 +1,56 @@
+% Dirichlet, Werke I (Berlin, 1889). Typesetting conventions for the Toronto copy.
+% AI-created LaTeX. One document-level input, after \documentclass[leqno]{article}.
+% Uses the counted points and low multiplication point convention of the
+% Gauss and Eisenstein editions. See the appendix.
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsfonts,array}
+\usepackage[expansion=false,protrusion=true]{microtype}
+\makeatletter
+% Metadata only. The leaf is the decimal suffix of the JP2 (no octal).
+\newcommand{\DPage}[3]{\par\def\DLeaf{#1}\def\DPaper{#2}\def\DFolio{#3}\ignorespaces}
+\newcommand{\DHead}[2]{%
+  \if\relax\detokenize{#1#2}\relax\else
+    \par\begingroup\small\noindent
+    \hbox to\linewidth{%
+      \ifodd\DLeaf\relax\else\rlap{#1}\fi
+      \hfil{#2}\hfil
+      \ifodd\DLeaf\relax\llap{#1}\fi}%
+    \par\endgroup\nobreak\smallskip
+  \fi\ignorespaces}
+\newcommand{\DSig}[2]{\par\nobreak\smallskip\noindent
+  {\scriptsize #1\hfill #2\hspace*{.14\linewidth}}\par}
+\newcommand{\DRule}[1][.22\linewidth]{\par\nobreak\smallskip
+  \noindent\makebox[\linewidth]{\rule{#1}{.4pt}}\par\nobreak\smallskip}
+\newcommand{\DBand}[1]{\DRule[.74\linewidth]
+  \begingroup\centering\small #1\par\endgroup\DRule[.74\linewidth]}
+% The star is high in a text font. Keep the parentheses on the baseline.
+\newcommand{\DMark}[1]{\ifmmode\text{\normalfont #1}\else\mbox{\normalfont #1}\fi}
+\newcommand{\DNote}[2]{\par\begingroup\footnotesize\noindent
+  \if\relax\detokenize{#1}\relax\else\DMark{#1}\,\fi#2\par\endgroup}
+\newcommand{\DNoteCont}[1]{\DNote{}{#1}}
+% Right-adjacent labels are part of the mathematical line.
+\newcommand{\DRight}[1]{\quad\text{#1}}
+% Moduli. Each macro includes the space before the parenthesis.
+\newcommand{\Dmod}[1]{\;(\mathrm{mod.}\,#1)}
+\newcommand{\Dimod}[1]{\;(\mathit{mod}\,#1)}
+% The horizontal bar is intentional in BOTH signs.
+\newcommand{\Dleg}[2]{\left(\frac{#1}{#2}\right)}
+\newcommand{\Dsqleg}[2]{\left[\frac{#1}{#2}\right]}
+\newcommand{\Dsum}{\mathop{\varSigma}}
+\newcommand{\Dprod}{\mathop{\varPi}}
+\providecommand{\pdot}{\mathbin{.}}
+% Counted low or central points with no trailing point or automatic punctuation.
+\newcommand{\D@repeat}[2]{\begingroup\count@=#1\relax
+  \ifnum\count@>0 #2\advance\count@ by -1\relax
+  \loop\ifnum\count@>0\kern.16em#2\advance\count@ by -1\relax\repeat\fi
+  \endgroup}
+\newcommand{\Ddots}[1]{\ifmmode\mathinner{\D@repeat{#1}{{.}}}\else\D@repeat{#1}{.}\fi}
+\newcommand{\Dcdots}[1]{\ifmmode\mathinner{\D@repeat{#1}{{\cdot}}}\else
+  \ensuremath{\Dcdots{#1}}\fi}
+\newcommand{\Drowdots}[2]{\leavevmode\hbox to #2{\count@=#1\relax
+  \hfil\loop\ifnum\count@>0 .\hfil\advance\count@ by -1\relax\repeat}}
+\newcommand{\SourceUncertain}[1]{%
+  \ifmmode{#1}^{\dagger}\else#1\textsuperscript{\ensuremath{\dagger}}\fi}
+\makeatother

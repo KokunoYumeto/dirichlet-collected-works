@@ -1,0 +1,77 @@
+\DWItemTitle{17_series}{XVII}{195}{On a Theorem Concerning Series.}{By M.~G.~Lejeune Dirichlet.\\ Liouville, Journal de Mathématiques pures et appliquées, Series~II, Volume~I, 1856, pp.~80--81.}{On a Theorem Concerning Series}
+
+\DWRule[0.18\linewidth]
+
+\DWPage{II}{197}The theorem which I am about to establish in a new manner is the same one that has served me as a lemma in several preceding memoirs. The proof which I gave of it in the first of those memoirs\footnote{Journal de Crelle, vol.~XIX.\textsuperscript{1)}\par\noindent\hspace*{1.2em}\textsuperscript{1)}\,Vol.~I, pp.~414--417 of this edition of G.~Lejeune Dirichlet's \emph{Werke}.\hfill K.} presupposes a certain condition which, although it is satisfied in most of the applications that can be made of the lemma, is not indispensable, as I have already remarked elsewhere, and as will moreover be seen in what follows.
+
+I begin with a very simple special case, which consists in the fact that, $a$ and $b$ denoting positive constants and $\varrho$ a likewise positive variable, one has
+\[
+  \lim \varrho \sum_{n=0}^{n=\infty} \frac{1}{(b+na)^{1+\varrho}} = \frac{1}{a},
+\]
+the limit referring to the indefinite decrease of $\varrho$. To prove this special case, let us consider the integral
+\[
+  \int_b^\infty \frac{dx}{x^{1+\varrho}} = \frac{1}{\varrho b^\varrho}
+\]
+as the area of a curve having $x$ for abscissa; since this curve approaches \DWPage{II}{198}closer and closer to the $x$-axis, if one draws parallels to that axis through the endpoints of the ordinates corresponding to $x = b$, $b+a$, etc., one will obtain rectangles exterior and interior to our area, and one will conclude immediately that the sum whose limit is sought lies between the two quantities
+\[
+  \frac{1}{ab^\varrho} \quad\text{and}\quad \frac{1}{ab^\varrho} + \frac{\varrho}{b^{1+\varrho}},
+\]
+whose common limit is $\frac{1}{a}$.
+
+To pass now to the general theorem, let
+\[
+  k_1,\quad k_2,\quad k_3,\quad \ldots,\quad k_n,\quad \ldots
+\]
+be positive constants arranged in increasing order of magnitude, so that $k_n \leqq k_{n+1}$, and suppose that these constants are such that, denoting by $t$ a continuous positive variable and by $T$ the number of terms of our sequence that do not exceed $t$, the ratio
+\[
+  \frac{T}{t}
+\]
+converges toward the finite limit $\alpha$ as $t$ increases indefinitely. Under this supposition, I say that this same quantity $\alpha$ will also be the limit of the sum
+\begin{equation*}\tag{1}
+  \varrho \sum_{n=1}^{n=\infty} \frac{1}{k_n^{1+\varrho}}
+\end{equation*}
+for an infinitely small value of $\varrho$.
+
+According to the assumed condition, if $\delta$ denotes a number as small as one wishes, one can choose another number $\tau$ large enough that, whenever $t$ exceeds $\tau$, one constantly has
+\[
+  \alpha - \delta < \frac{T}{t} < \alpha + \delta.
+\]
+This done, let $N$ be the value of $T$ corresponding to $t = \tau$, and let us first consider only those terms of our series having an index $n > N$. Such a term $k_n$ can present two cases, according as one has
+\[
+  k_n < k_{n+1} \quad\text{or}\quad k_n = k_{n+1}.
+\]
+\DWPage{II}{199}In the first case, the value of $T$ corresponding to $t = k_n$ will be $n$, and one will have
+\[
+  \alpha - \delta < \frac{n}{k_n} < \alpha + \delta.
+\]
+In the second case, let $k_{m'}$ be the last among the terms following $k_n$ that is still equal to $k_n$; let moreover $k_m$ be the first among the preceding terms whose value is less than that of $k_n$. If now we make $t$ increase starting from $t = k_m$, $T$ will remain invariably equal to $m$ as long as $t$ does not reach the value $k_{m'}$, and since our ratio $\frac{T}{t}$ thus approaches $\frac{m}{k_{m'}}$ indefinitely while always remaining greater than $\alpha - \delta$, we shall have
+\[
+  \frac{m}{k_{m'}} > \alpha - \delta.
+\]
+But since by the first case we also have
+\[
+  \frac{m'}{k_{m'}} < \alpha + \delta,
+\]
+and moreover
+\[
+  m < n < m',\qquad k_n = k_{m'},
+\]
+we conclude, as before, that
+\[
+  \alpha - \delta < \frac{n}{k_n} < \alpha + \delta.
+\]
+This double inequality being put in the form
+\[
+  (\alpha - \delta)^{1+\varrho} \frac{\varrho}{n^{1+\varrho}} < \frac{\varrho}{k_n^{1+\varrho}} < (\alpha + \delta)^{1+\varrho} \frac{\varrho}{n^{1+\varrho}},
+\]
+if we sum from $n = N+1$ to $n = \infty$, there will come
+\[
+  (\alpha - \delta)^{1+\varrho}\pdot \varrho \Dsum \frac{1}{n^{1+\varrho}} < \varrho \Dsum \frac{1}{k_n^{1+\varrho}} < (\alpha + \delta)^{1+\varrho}\pdot \varrho \Dsum \frac{1}{n^{1+\varrho}}.
+\]
+Now, since the expression $\varrho \Dsum \frac{1}{n^{1+\varrho}}$ falls under the special case examined above upon \DWPage{II}{200}supposing
+\[
+  b = N+1,\qquad a = 1,
+\]
+and consequently has unity for its limit, one sees that the part of our sum (1) extending from $n = N+1$ to $n = \infty$ will eventually remain between $\alpha - \varepsilon$ and $\alpha + \varepsilon$, the number $\varepsilon$ being ever so slightly greater than $\delta$ and consequently, like the latter, arbitrarily small; and since at the same time the first part, which has only a finite number $N$ of terms, evidently converges to zero, it follows that the limit of the expression (1) is indeed $\alpha$; Q.~E.~D.
+
+\DWRule

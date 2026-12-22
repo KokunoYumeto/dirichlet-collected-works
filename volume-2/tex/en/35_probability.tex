@@ -1,0 +1,131 @@
+\DWItemTitle{35_probability}{XXXV}{368}{On a Proof from the Calculus of Probability Due to Lejeune Dirichlet.}{(After a communication by J.~F.~Encke.)\footnotemark}{On a Proof from the Calculus of Probability Due to Lejeune Dirichlet}%
+\footnotetext{Apart from the first paragraph added for orientation, the following is a verbatim reprint from the \emph{Astronomisches Jahrbuch für 1834}, pp.~295--298; cf.\ Encke, \emph{Gesammelte Abhandlungen}, vol.~II, pp.~49--53.\hfill F.}%
+{\small If the errors of observation are arranged according to their absolute magnitudes, without regard to their sign, then for $m$ observations the error belonging to the index $\frac{1}{2}(m+1)$, when $m$ is odd, or, when $m$ is even, the arithmetic mean between the errors with the index $\frac{1}{2}m$ and $\frac{1}{2}m+1$, will yield an approximate value for the probable error $r$.\par}\medskip
+
+If, however, even with sums of powers the larger number of observational errors makes the accuracy with respect to the probable limits increase so much, then with this mode of counting it must occur all the more. Since \scn{Gauss}, in the \emph{Zeitschrift für Astronomie}, vol.~I, p.~195, stated the formula needed for this without proof, the following elegant proof, which I owe to the communication of my esteemed colleague, Professor \scn{Dirichlet}, will be all the more valuable here, as the theorem itself has not yet been proved elsewhere.
+
+We seek the probability that, among $(2n+1)$ observations, the distribution of the errors is such that one error lies between $t$ and $t+dt$, $n$ errors between $0$ and $t$, and $n$ errors between $t+dt$ and $\infty$. Let the probability that an error is smaller than $t$ again be, quite generally,
+\[
+  = \int_0^t \psi(\Delta)\,d\Delta = u.
+\]
+The probability of an error $> t+dt$ will then become
+\[
+  1 - \psi(t)\,dt - \int_0^t \psi(\Delta)\,d\Delta = 1 - u - \psi(t)\,dt,
+\]
+since the probability of an error between $t$ and $t+dt$ is $= \psi(t)\,dt$.
+
+\DWPage{II}{369}Accordingly, the compound probability of an arrangement of the errors when $n$ errors $< t$, one error lies between $t$ and $t+dt$, and $n$ errors $> t+dt$, is
+\[
+  = u^n(1-u)^n\psi(t)\,dt,
+\]
+if one neglects the terms of the second order, since the result is of the first order. Now such cases or arrangements can occur in as many ways as permutations of $2n+1$ elements are possible when among them there occur $n$ equal elements of one kind (whose probability $= u$) and $n$ equal elements of another kind (whose probability $= (1-u)$). Consequently, the probability of all possible arrangements of this kind is
+\[
+  = \frac{1\pdot 2\pdot 3\ldots(2n+1)}{(1\pdot 2\pdot 3\ldots n)^2}u^n(1-u)^n\psi(t)\,dt = U.
+\]
+If one regards the size $dt$ of the interval between $t$ and $t+dt$ as constant, there is a value of $t$ for which $U$ is a maximum. The equation obtained by differentiation for determining it is:
+\[
+  \frac{n\psi(t)}{u} - \frac{n\psi(t)}{1-u} + \psi'(t) = 0,
+\]
+where $\psi'(t)$ has the same meaning as $\varphi'(\Delta)$ above. Namely, $du$, or the increment of $\int_0^t\psi(\Delta)\,d\Delta$ with respect to an infinitely small change of the limit $t$, is equal to $\psi(t)\,dt$. One can give the last equation the form
+\[
+  \frac{1}{u} - \frac{1}{1-u} + \frac{\psi'(t)}{n\psi(t)} = 0.
+\]
+The last term will become the smaller the larger $n$ is, or the more observations are given. For a sufficiently large number one will be able to neglect it. Or, the value of $t$ for which the maximum takes place approaches ever closer, as $n$ grows, to the value which follows from the equation:
+\[
+  \frac{1}{u} - \frac{1}{1-u} = 0,
+\]
+i.e.,
+\[
+  u = \int_0^t \psi(\Delta)\,d\Delta = \tfrac{1}{2}
+\]
+or, according to the definition given above, to the value $r$.
+
+If one takes the integral of $U$ between definite limits, \DWPage{II}{370}one obtains from it the probability that the error lying in the middle is contained within these limits. For the limits $r-\delta$ and $r+\delta$, this therefore becomes
+\[
+  = \frac{1\pdot 2\pdot 3\ldots(2n+1)}{(1\pdot 2\pdot 3\ldots n)^2}\int_{r-\delta}^{r+\delta} u^n(1-u)^n\psi(t)\,dt;
+\]
+or, since $\psi(t)\,dt = du$, if on account of the limits with respect to $t$ one sets
+\[
+  \int_0^{r-\delta}\psi(t)\,dt = u',\qquad \int_0^{r+\delta}\psi(t)\,dt = u'',
+\]
+then the probability that the middle value lies between $r-\delta$ and $r+\delta$ becomes
+\[
+  = \frac{1\pdot 2\pdot 3\ldots(2n+1)}{(1\pdot 2\pdot 3\ldots n)^2}\int_{u'}^{u''} u^n(1-u)^n\,du.
+\]
+The larger the number of observations is, the narrower become the limits between which $t$ will lie with equal probability. Therefore, if the observations are numerous enough, then when one expands $u'$ and $u''$ by \scn{Taylor}'s theorem it will be permissible to take into account only the first power of $\delta$. Thereby we obtain:
+\[
+  u' = \int_0^r \psi(t)\,dt - \delta\pdot\psi(r)\cdots\cdots = \tfrac{1}{2} - \delta\pdot\psi(r)
+\]
+and likewise
+\[
+  u'' = \tfrac{1}{2} + \delta\psi(r).
+\]
+
+Both this form and the combination of $u$ and $1-u$ in the integral indicate that one will obtain an even more convenient form if one introduces another variable for $u$; best of all by the equation
+\[
+  u = \tfrac{1}{2} + \frac{s}{2\sqrt{n}} = \tfrac{1}{2}\left(1+\frac{s}{\sqrt{n}}\right),
+\]
+consequently
+\[
+  1 - u = \tfrac{1}{2} - \frac{s}{2\sqrt{n}} = \tfrac{1}{2}\left(1-\frac{s}{\sqrt{n}}\right),
+\]
+where the limits with respect to $s$ are found by
+\[
+  \delta\psi(r) = \frac{s}{2\sqrt{n}}.
+\]
+Accordingly, the integral becomes
+\[
+  \frac{1\pdot 2\pdot 3\ldots(2n+1)}{(1\pdot 2\pdot 3\ldots n)^2}\cdot\frac{1}{2^{2n+1}\sqrt{n}}\int_{-2\delta\sqrt{n}\,\psi(r)}^{+2\delta\sqrt{n}\,\psi(r)}\left(1-\frac{s^2}{n}\right)^n ds,
+\]
+\DWPage{II}{371}or, since $s$ contains only even powers in the differential,
+\[
+  \frac{1\pdot 2\pdot 3\ldots(2n+1)}{(1\pdot 2\pdot 3\ldots n)^2}\frac{1}{2^{2n}\sqrt{n}}\int_0^{2\delta\sqrt{n}\,\psi(r)}\left(1-\frac{s^2}{n}\right)^n ds.
+\]
+Let now $\delta\sqrt{n}$ be a finite quantity $= \gamma$, so that the limit $\delta$ decreases in the very same measure as $\sqrt{n}$ increases; then $s$ remains finite within the assumed limit, however much $n$ increases. For a large $n$, however, one will also be able to set, by the expansion of logarithms in \scn{Euler}'s \emph{Introductio}:
+\[
+  \left(1-\frac{s^2}{n}\right)^n = e^{-s^2}
+\]
+and
+\[
+  \frac{1\pdot 2\pdot 3\ldots 2n}{(1\pdot 2\pdot 3\ldots n)^2} = \frac{2^{2n}}{\sqrt{n\pi}}
+\]
+according to \scn{Euler}, \emph{Calc.\ Diff.\ P.~II.\ Cap.~VI.} \S\,160--162, as the limiting value which it continually approaches with growing $n$, so that the expression becomes
+\[
+  \frac{2n+1}{n\sqrt{\pi}}\cdot\int_0^{2\delta\sqrt{n}\,\psi(r)} e^{-s^2}\,ds,
+\]
+for which one may without hesitation write
+\[
+  \frac{2}{\sqrt{\pi}}\int_0^{2\delta\sqrt{n}\,\psi(r)} e^{-s^2}\,ds
+\]
+as the expression for the probability that, in numerous observations, when all are arranged according to magnitude, the middle error $r$ lies
+\begin{center}
+between $r-\delta$ and $r+\delta$.
+\end{center}
+This probability consequently becomes $\frac{1}{2}$, or the probable limits are given by
+\[
+  2\delta\sqrt{n}\,\psi(r) = \varrho,
+\]
+i.e.,
+\[
+  \delta = \frac{\varrho}{2\sqrt{n}}\cdot\frac{1}{\psi(r)}.
+\]
+For the law of errors assumed above,
+\[
+  \psi(\Delta) = 2\varphi(\Delta) = \frac{2h}{\sqrt{\pi}}e^{-hh\Delta\Delta}
+\]
+the probable limits of $r$ therefore become
+\[
+  r \pm \frac{\varrho\,e^{h\pdot h\pdot r\pdot r}\sqrt{\pi}}{4\sqrt{n}\pdot h},
+\]
+\DWPage{II}{372}or, if instead of $2n+1$ one calls the number of observations $m$ and uses the equation
+\[
+  hr = \varrho,
+\]
+\[
+  r\cdot\left\{1 \pm \frac{e^{\varrho\varrho}\sqrt{\pi}}{\sqrt{(8m)}}\right\}.
+\]
+The numerical value of $e^{\varrho\varrho}$ is $1.2554176$, with which the expression becomes:
+\[
+  r\cdot\left\{1 \pm \frac{0.786716}{\sqrt{m}}\right\}.
+\]
+\DWRule

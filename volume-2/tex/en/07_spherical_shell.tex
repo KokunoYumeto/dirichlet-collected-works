@@ -1,0 +1,462 @@
+\DWItemTitle{07_spherical_shell}{VII}{67}{On a New Expression for Determining the Density of an Infinitely Thin Spherical Shell, when the Value of Its Potential is Given at Every Point of Its Surface.}{By G.~Lejeune Dirichlet.\\ Abhandlungen der Königlich Preussischen Akademie der Wissenschaften, 1850, pp.~99--116.}{On a New Expression for Determining the Density of an Infinitely Thin Spherical Shell}
+
+\begin{center}
+\DWPage{II}{69}{\large\bfseries On a New Expression for Determining the Density of an Infinitely Thin Spherical Shell, when the Value of Its Potential is Given at Every Point of Its Surface.\par}
+\vspace{0.35em}
+{\small [Read in the Academy of Sciences on 28~November 1850.\footnotemark]\par}
+\end{center}
+\footnotetext{In the Academy Report for 1850, on p.~464, it is reported concerning this: ``Mr.~Dirichlet delivered a lecture on a new expression for the mass distribution on a spherical surface when the potential is to receive an arbitrarily prescribed value at every point of the surface.''\hfill K.}
+
+According to a beautiful theorem first stated and proved by \scn{Gauss}\footnote{General theorems concerning the attractive and repulsive forces acting in inverse ratio to the square of the distance, by C.~F.~\scn{Gauss}.\footnotemark}\footnotetext{Gauss's Works, Vol.~V, p.~195.\hfill K.}, every surface can be covered with an infinitely thin mass layer whose potential at every point of the surface assumes an arbitrarily prescribed value, provided that this value varies continuously over the whole extent of the surface. The actual determination, however, of the mass distribution which effects this is, in the present state of science, practicable only for a few special surfaces, among which, as \scn{Gauss} already observed, belongs the entire spherical surface.
+
+If $R$ denotes the radius of the sphere, $r$ the distance of any point in space from the centre, $\theta$ the angle between $r$ and a fixed straight line, and $\varphi$ the dihedral angle between the plane laid through this line and $r$ and a fixed plane, then the potential value $V$, given on the entire surface and expressed by $\theta$ and $\varphi$, can be expanded in the known spherical functions. Let
+\[
+V = \Dsum X_n
+\]
+be this expansion, where the summation sign \DWPage{II}{70}extends from $n = 0$ to $n = \infty$, and let
+\[
+\varrho = \Dsum Y_n
+\]
+be the analogous expansion of the density $\varrho$ to be determined. With the aid of the latter, the potential $v$ can be represented for every point in space\footnote{Mécanique céleste. Book III, No.~13.}. Of the two expressions for it, one of which holds in the interior space and the other in the exterior space, and either of which suffices for our purpose, the former is:
+\[
+v = 4\pi R\Dsum \frac{1}{2n+1}\left(\frac{r}{R}\right)^n Y_n.
+\]
+Since this expression remains valid up to $r = R$, in which case $v$ passes into $V$, and the same function is capable of only one expansion in spherical functions, comparison with the first series gives $Y_n = \frac{2n+1}{4\pi R} X_n$, and hence:
+\[
+\varrho = \frac{1}{4\pi R}\Dsum (2n+1) X_n.
+\]
+
+In an earlier memoir\footnote{Sur les séries dont le terme général dépend de deux angles, et qui servent à exprimer des fonctions arbitraires entre des limites données. \scn{Crelle}'s Journal, Vol.~XVII.\footnotemark}\footnotetext{Vol.~I, p.~283 of this edition of G.~Lejeune Dirichlet's Works.\hfill K.} it was shown that every function arbitrarily given for the entire spherical surface, i.e.\ from $\theta = 0$, $\varphi = 0$ to $\theta = \pi$, $\varphi = 2\pi$, can be expanded convergently in spherical functions, provided only that it nowhere becomes infinite. The convergence of the series for $V$, which forms the starting point of the solution just developed, is therefore beyond doubt. It is otherwise, however, with the series $\Dsum Y_n$ assumed for the density $\varrho$ and then determined by comparison with the former. Since it is compatible with the existence of a completely determined mass distribution corresponding to the prescribed potential value $V$ that the density becomes infinite at individual points or lines, it remains wholly uncertain for all such cases whether the series retains its convergence at all places where the density remains finite and actually represents the density. It seemed to me not uninteresting to subject this question to a closer investigation, for which my earlier memoir provided the necessary means, all the more as a simplification of the expression just found for $\varrho$ could be expected from this investigation. This expression involves a fourfold infinite operation, a double summation and likewise a double integration. That the \DWPage{II}{71}latter cannot be removed from the expression is evident, since the density at each point must depend on all the potential values over the entire extent of the surface, which are to be assumed arbitrary except for continuity. On the other hand, it has turned out that the density can always be represented without series by a double integral, which in many cases is even reducible to a single one.
+
+\par\Needspace{7\baselineskip}%
+\DWSection{1.}
+
+If one puts:
+\[
+V = f(\theta, \varphi),
+\]
+then one has, as is known, for the general term $X_n$:
+\[
+\frac{2n+1}{4\pi}\iint f(\theta', \varphi') P_n(\cos\omega)\sin\theta'\,d\theta'\,d\varphi',
+\]
+where:
+\[
+\cos\omega = \cos\theta\cos\theta' + \sin\theta\sin\theta'\cos(\varphi - \varphi')
+\]
+is set, $P_n(\cos\omega)$ denotes the coefficient of $\alpha^n$ in the expanded radical:
+\[
+\frac{1}{\sqrt{1 - 2\alpha\cos\omega + \alpha^2}},
+\]
+and the double integration extends from:
+\[
+\theta' = 0, \qquad \varphi' = 0
+\]
+to:
+\[
+\theta' = \pi, \qquad \varphi' = 2\pi.
+\]
+If one omits the divisor $R$ or, what is the same thing, sets the radius of the sphere equal to unity, then the general term of the series representing $\varrho$ becomes:
+\[
+\frac{(2n+1)^2}{(4\pi)^2}\iint f(\theta', \varphi') P_n(\cos\omega)\sin\theta'\,d\theta'\,d\varphi'.
+\]
+
+It will plainly suffice to examine this series for the case where $\theta = 0$ is set, i.e.\ for the pole $p$ of the spherical polar coordinates $\theta$, $\varphi$, since, as in the earlier memoir, the result found for the point $p$ can be transferred immediately to any other point $m$ of the surface. One then has:
+\[
+\cos\omega = \cos\theta',
+\]
+and $P_n(\cos\omega)$ becomes independent of $\varphi'$. If one sets:
+\[
+\frac{1}{2\pi}\int_0^{2\pi} f(\theta', \varphi')\,d\varphi' = F(\theta'),
+\]
+\DWPage{II}{72}so that $F(\theta')$ thus signifies the mean value of the potential $V$ on the circle described with $p$ as centre and with spherical radius $\theta'$, and writes $\gamma$ instead of $\theta'$ in agreement with the notation in the earlier memoir, to which we shall frequently have to refer, then the general term becomes:
+\[
+\frac{(2n+1)^2}{8\pi}\int_0^\pi F(\gamma) P_n(\cos\gamma)\sin\gamma\,d\gamma.
+\]
+
+If one decomposes $(2n+1)^2$ into its constituents $4n^2$, $4n$, $1$, then the general term splits into three others and consequently the series itself into three partial series. Since the convergence of the second and third of these series has already been shown in the earlier memoir, we have to deal only with the first, whose general term is:
+\[
+\frac{1}{2\pi} n^2 \int_0^\pi F(\gamma) P_n(\cos\gamma)\sin\gamma\,d\gamma.
+\]
+
+If one takes the sum of the first $n+1$ terms, expresses $P_n(\cos\gamma)$ by a definite integral according to equation (3) of the earlier memoir\footnote{Vol.~I, p.~291 of this edition of G.~Lejeune Dirichlet's Works.\hfill K.}, and reverses the order of the two integrations, one obtains:
+\[
+\frac{1}{\pi^2}\int_0^\pi (\cos\psi + 4\cos 2\psi + \cdots + n^2\cos n\psi)\,\Pi(\psi)\,d\psi,
+\]
+where, as before:
+\begin{gather*}
+\Pi(\psi) = \sin\frac{1}{2}\psi \int_0^\psi F(\gamma)\sin\gamma\,\frac{d\gamma}{\Delta} + \cos\frac{1}{2}\psi \int_\psi^\pi F(\gamma)\sin\gamma\,\frac{d\gamma}{E},\\
+\Delta = \sqrt{2(\cos\gamma - \cos\psi)}, \qquad E = \sqrt{2(\cos\psi - \cos\gamma)}
+\end{gather*}
+is set. Since the integrals contained in $\Pi(\psi)$ are (by \S.~3 of the earlier memoir) functions of $\psi$ which remain continuous from $\psi = 0$ to $\psi = \pi$, the same property belongs also to the function $\Pi(\psi)$.
+
+Our present investigation moreover requires the discussion of the derivative $\Pi'(\psi)$, for the formation of which, because of the denominators $\Delta$ and $E$ contained in the integrals, a preliminary transformation by integration by parts is necessary. Bearing in mind that $F(\gamma)$, from its origin in the continuous potential value $f(\theta, \varphi)$, is itself continuous, this double operation yields:\DWPage{II}{73}
+\begin{align*}
+\Pi'(\psi) &= (F(0) - F(\pi))\sin\psi + \frac{1}{2}\cos\frac{1}{2}\psi \int_0^\psi F'(\gamma)\Delta\,d\gamma + \frac{1}{2}\sin\frac{1}{2}\psi \int_\psi^\pi F'(\gamma) E\,d\gamma \\
+&\quad + \sin\frac{1}{2}\psi \sin\psi \int_0^\psi F'(\gamma)\frac{d\gamma}{\Delta} + \cos\frac{1}{2}\psi \sin\psi \int_\psi^\pi F'(\gamma)\frac{d\gamma}{E}.
+\end{align*}
+We now make the assumption that $F'(\gamma)$ remains everywhere finite from $\gamma = 0$ to $\gamma = \pi$. Then all constituents of $\Pi'(\psi)$, and therefore also $\Pi'(\psi)$ itself, will be finite and continuous from $\psi = 0$ to $\psi = \pi$. For the first three terms this is evident, and with regard to the last two one convinces oneself by considerations very similar to those cited above that the integrals contained in them preserve this twofold property as long as $\psi < \pi$ is assumed in the first and $\psi > 0$ in the second. For $\psi = \pi$ and $\psi = 0$ these integrals can indeed assume infinitely large values, which, however, as is easy to see, cannot exceed respectively the order:
+\[
+\log\left(\frac{1}{\cos\frac{1}{2}\psi}\right) \qquad\text{and}\qquad \log\left(\frac{1}{\sin\frac{1}{2}\psi}\right),
+\]
+so that the terms themselves become zero.
+
+For what follows, knowledge of the second derivative $\Pi''(\psi)$ for the special value $\psi = 0$ is also required. Observing that $\Pi'(0) = 0$, the desired value can be found most easily by letting $\psi$ become infinitely small in the quotient $\frac{1}{\psi}\Pi'(\psi)$. One thus obtains:
+\[
+\Pi''(0) = F(0) - F(\pi) + \frac{1}{2}\int_0^\pi F'(\gamma)\sin\frac{1}{2}\gamma\,d\gamma + \frac{1}{2}\int_0^\pi \frac{F'(\gamma)\,d\gamma}{\sin\frac{1}{2}\gamma},
+\]
+or, if one integrates the third term by parts:
+\[
+\Pi''(0) = F(0) - \frac{1}{2} F(\pi) - \frac{1}{4}\int_0^\pi F(\gamma)\cos\frac{1}{2}\gamma\,d\gamma + \frac{1}{2}\int_0^\pi \frac{F'(\gamma)\,d\gamma}{\sin\frac{1}{2}\gamma}.
+\]
+
+If now, in addition to the finiteness of $F'(\gamma)$ assumed above and the continuity of $\Pi'(\psi)$ following therefrom, a definite finite value also exists for $\Pi''(0)$, or, what is the same thing, the second integral has such a value, then our series will always converge and its sum will be easy to state. Indeed, if for brevity one puts:
+\[
+X(\psi) = \frac{\sin(2n+1)\frac{1}{2}\psi}{2\sin\frac{1}{2}\psi} = \frac{1}{2} + \cos\psi + \cos 2\psi + \cdots + \cos n\psi,
+\]
+\DWPage{II}{74}then the above expression for the sum of the first $n+1$ terms becomes:
+\[
+-\frac{1}{\pi^2}\int_0^\pi \Pi(\psi) X''(\psi)\,d\psi.
+\]
+Since the term emerging upon integrating twice by parts:
+\[
+\Pi(\psi) X'(\psi) - \Pi'(\psi) X(\psi)
+\]
+is continuous and vanishes at both limits, this operation gives:
+\[
+-\frac{1}{\pi^2}\int_0^\pi \Pi''(\psi)\frac{\sin(2n+1)\frac{1}{2}\psi}{2\sin\frac{1}{2}\psi}\,d\psi,
+\]
+and by a known theorem this expression approaches, even when $\Pi''(\psi)$ becomes infinite for one or more non-zero values of $\psi$, as $n$ increases, the limit:
+\begin{align*}
+-\frac{1}{2\pi}\Pi''(0) &= -\frac{1}{2\pi} F(0) + \frac{1}{4\pi} F(\pi) + \frac{1}{8\pi}\int_0^\pi F(\gamma)\cos\frac{1}{2}\gamma\,d\gamma \\
+&\quad - \frac{1}{4\pi}\int_0^\pi \frac{F'(\gamma)\,d\gamma}{\sin\frac{1}{2}\gamma}.
+\end{align*}
+If one adds to this value those of the other two series, as they were found in the earlier memoir, one obtains for the density at $p$:
+\[
+\varrho = \frac{1}{4\pi}\left[F(\pi) - \int_0^\pi \frac{F'(\gamma)}{\sin\frac{1}{2}\gamma}\,d\gamma\right].
+\]
+
+It would now still remain to examine how the series expressing the density behaves with respect to its convergence in the case where the integral:
+\[
+\int_0^\pi \frac{F'(\gamma)}{\sin\frac{1}{2}\gamma}\,d\gamma
+\]
+and consequently also the expression just found for $\varrho$ retains a definite finite value, while the function $F'(\gamma)$ becomes infinite for one or more non-zero values of $\gamma$. The condition for convergence then consists, according to the above, solely in this, that the function $\Pi'(\psi)$ derived from $F'(\gamma)$ remain finite and continuous from $\psi = 0$ to $\psi = \pi$. A closer consideration of the manner of formation of $\Pi'(\psi)$ now shows that if $F'(\gamma)$ becomes infinite in such a way that for every value $c$ at which $F'(\gamma)$ assumes an infinitely large value, $\sqrt{\varepsilon}\,F'(c \pm \varepsilon)$ itself becomes infinitely small for an infinitely small $\varepsilon$, then the continuity of $\Pi'(\psi)$ holds just as in the previously examined case of an everywhere finite function $F'(\gamma)$, and with it \DWPage{II}{75}the convergence of the series representing the density; whereas, in general, divergence occurs when the condition just stated is no longer fulfilled. Although the proof of the result mentioned presents no essential difficulties, on the other hand it requires too much space and affords too little interest to be carried out here. For the safe use of the series it suffices to know from the above the only cases in which the convergence of the series can cease. Moreover, an opportunity will present itself further below to demonstrate by a very simple example the divergence actually occurring in such a case.
+
+\par\Needspace{7\baselineskip}%
+\DWSection{2.}
+
+Since the preceding derivation of the finite expression found for $\varrho$ loses its validity when the series ceases to converge, a proof of this expression applicable to all cases is still required.
+
+According to a known theorem, the derivative $\frac{\partial v}{\partial r}$, when $\theta$ and $\varphi$ are regarded as constant therein while $r$ approaches unity, approaches two different limits according as $r < 1$ or $r > 1$ is continuously assumed. If these limiting values are called respectively $K$ and $L$, then the density at the corresponding point of the surface is determined by the equation:
+\[
+\varrho = \frac{1}{4\pi}(K - L).
+\]
+Between the limits $K$, $L$ and the potential value $V$ on the surface there holds a simple relation, so that one has to deal only with the determination of one of the limiting values. Namely, if $v$ and $v_1$ are the potential values for two points on the same radius vector whose distances from the centre, $r$ and $r_1$, satisfy the equation:
+\[
+r r_1 = 1,
+\]
+then, as is readily seen:
+\[
+v_1 = \frac{1}{r_1} v
+\]
+and consequently:
+\[
+\frac{\partial v_1}{\partial r_1} = -\frac{1}{r_1^2} v + \frac{1}{r_1}\cdot\frac{\partial v}{\partial r}\cdot\frac{\partial r}{\partial r_1} = -\frac{1}{r_1^2} v - \frac{1}{r_1^3}\cdot\frac{\partial v}{\partial r}.
+\]
+
+\DWPage{II}{76}One sees therefore that:
+\[
+L = -V - K
+\]
+and:
+\[
+\varrho = \frac{1}{4\pi}(V + 2K).
+\]
+For the determination of $K$, only the expression for $v$ valid in the interior space is needed:
+\[
+v = \frac{(1 - r^2)}{4\pi}\iint \frac{f(\theta', \varphi')\sin\theta'\,d\theta'\,d\varphi'}{(1 - 2r\cos\omega + r^2)^{\frac{3}{2}}},
+\]
+which is easily proved without series expansion. For this it suffices to remark that when $r$ approaches its upper limit $1$ in this expression, it passes by a known, frequently treated theorem into $f(\theta, \varphi) = V$, and that on the other hand it satisfies the partial differential equation first set up by \scn{Laplace} for $v$, since:
+\[
+\frac{(1 - r^2)}{(1 - 2r\cos\omega + r^2)^{\frac{3}{2}}},
+\]
+regarded as a function of the polar coordinates $r$, $\theta$, $\varphi$, represents a particular integral of this equation. For the case where $\theta = 0$, if $\gamma$ is again written instead of $\theta'$ and the earlier notation is retained, the expression assumes the simple form:
+\[
+v = \frac{1}{2}(1 - r^2)\int_0^\pi \frac{F(\gamma)\sin\gamma\,d\gamma}{(1 - 2r\cos\gamma + r^2)^{\frac{3}{2}}}.
+\]
+If one differentiated the expression in this form, the limiting value of $\frac{\partial v}{\partial r}$ would be difficult to determine, and it is expedient first to perform an integration by parts upon it. One thus obtains:
+\[
+2v = \left(\frac{1}{r} + 1\right) F(0) - \left(\frac{1}{r} - 1\right) F(\pi) + \left(\frac{1}{r} - r\right)\int_0^\pi \frac{F'(\gamma)\,d\gamma}{(1 - 2r\cos\gamma + r^2)^{\frac{1}{2}}},
+\]
+where passage to the limit after previously carrying out the differentiation now presents no further difficulties and yields the result:
+\[
+K = -\frac{1}{2} F(0) + \frac{1}{2} F(\pi) - \frac{1}{2}\int_0^\pi \frac{F'(\gamma)}{\sin\frac{1}{2}\gamma}\,d\gamma.
+\]
+From this, bearing in mind that for the point $p$:
+\[
+V = F(0)
+\]
+\DWPage{II}{77}holds, there follows the equation:
+\[
+\varrho = \frac{1}{4\pi}\left[F(\pi) - \int_0^\pi \frac{F'(\gamma)}{\sin\frac{1}{2}\gamma}\,d\gamma\right],
+\]
+which agrees with that derived from the series.
+
+\par\Needspace{7\baselineskip}%
+\DWSection{3.}
+
+If the result found for the point corresponding to $\theta = 0$ is transferred to an arbitrary point $m$, one obtains the following general rule for determining the density.
+
+One seeks by a first integration the mean value of the given potential $V$ on the circle described on the surface with $m$ as centre and with arbitrary spherical radius $\lambda$. If one denotes this by $\varphi(\lambda)$, then the sought density $\varrho$ is given by the equation:
+\[
+\varrho = \frac{1}{4\pi}\left[\varphi(\pi) - \int_0^\pi \frac{\varphi'(\lambda)}{\sin\frac{1}{2}\lambda}\,d\lambda\right].
+\]
+
+One may further observe that, according to the meaning of the function $\varphi(\lambda)$, the special value $\varphi(\pi)$ denotes the potential value at the antipodal point of the point $m$, and it hardly needs mentioning that the function $\varphi(\lambda)$ will be different for every point $m$, or, in other words, that besides $\lambda$, $\varphi(\lambda)$ will also contain the two quantities by which the position of $m$ on the surface is determined.
+
+On the other hand, it is perhaps not superfluous to guard against an error which can easily arise upon an inattentive inspection of the result just stated. At first glance, because of the divisor occurring under the integral sign which vanishes at the lower limit, one is tempted to conjecture that the integral remains finite only for special positions of the point $m$, whereas in general it becomes infinite, while precisely the opposite relation holds. First, in consequence of the continuity of $\varphi(\lambda)$, it is easy to see that the part of the integral extending from any positive value $\delta$, however small, to the upper limit $\pi$ always remains determinate and finite, however often $\varphi'(\lambda)$ itself may become infinite in this interval. That the same holds, singular cases excepted, also for the part \DWPage{II}{78}of the integral extending from $0$ to $\delta$ has its reason in the fact that for small values of $\lambda$, $\varphi'(\lambda)$ is in general, like the denominator, of the first order. If one represents the potential value $V$ as a function $\chi(\lambda, \psi)$ of the spherical polar coordinates $\lambda$, $\psi$ whose pole is the point $m$, so that:
+\[
+\varphi(\lambda) = \frac{1}{2\pi}\int_0^{2\pi} \chi(\lambda, \psi)\,d\psi,
+\]
+then the property mentioned does not come to light only because the function $\chi(\lambda, \psi)$ is not an arbitrary one, but must satisfy the special conditions of being periodic with respect to $\psi$ and becoming independent of $\psi$ for $\lambda = 0$. One convinces oneself immediately, however, of what was asserted above if one projects the spherical surface onto an arbitrary plane whose points are referred to two rectangular axes of $t$ and $u$, and then expresses $V$ for each point by the coordinates $t$, $u$ of its projection. This mode of representation indeed has the drawback that in order to embrace the entire surface one must consider two functions of $t$ and $u$; this drawback, however, drops out for our purpose, which requires considering only an arbitrarily small piece of the surface enclosing the point $m$. If one takes the tangent plane laid at $m$ as the plane of projection, $m$ as the origin of coordinates, and puts $V = \chi(t, u)$, then this new function has to satisfy no condition other than that of continuity. Since evidently:
+\[
+t = \sin\lambda\cos\psi, \qquad u = \sin\lambda\sin\psi
+\]
+can be assumed, $\varphi(\lambda)$ receives the form:
+\[
+\varphi(\lambda) = \frac{1}{2\pi}\int_0^{2\pi} \chi(\sin\lambda\cos\psi, \sin\lambda\sin\psi)\,d\psi,
+\]
+in which the validity of the property mentioned above is evident, provided that the derivatives of $\chi(t, u)$ up to the second order inclusive retain definite finite values for the case where simultaneously $t = 0$ and $u = 0$. Moreover, for the finiteness of $\varrho$ it is not even necessary that $\varphi'(\lambda)$ be of the first order for small values of the variable; it suffices that the order of $\varphi'(\lambda)$ agree with that of some positive power of $\lambda$.
+
+Similar to the case where $\varrho$ becomes infinite and the series consequently diverges is the case where the series ceases to converge while the density \DWPage{II}{79}remains finite. This case has even less extent than the one just discussed, as one will very easily convince oneself upon closer consideration of the conditions on which it depends.
+
+\par\Needspace{7\baselineskip}%
+\DWSection{4.}
+
+In order to illustrate by a simple example the actual occurrence of divergence of the series for $\varrho$ in the exceptional cases indicated above, we make the assumption that the potential value $V$ does not contain the angle $\varphi$ and is represented by $f(\theta)$. Then, as is known, a simpler form enters for the spherical-function series, and one has:
+\[
+V = \frac{1}{2}\Dsum (2n+1) A_n P_n(\cos\theta) \quad\text{and}\quad \varrho = \frac{1}{8\pi}\Dsum (2n+1)^2 A_n P_n(\cos\theta),
+\]
+where the general coefficient $A_n$ is given by the equation:
+\[
+A_n = \int_0^\pi f(\theta) P_n(\cos\theta)\sin\theta\,d\theta.
+\]
+If one puts:
+\[
+f(\theta) = \sqrt{\cos\theta},
+\]
+as long as $\theta < \frac{1}{2}\pi$, and:
+\[
+f(\theta) = 0,
+\]
+when $\theta$ lies between $\frac{1}{2}\pi$ and $\pi$, then the requirement of continuity is satisfied, and one has to determine the integral:
+\[
+A_n = \int_0^{\frac{1}{2}\pi} P_n(\cos\theta)\sqrt{\cos\theta}\sin\theta\,d\theta.
+\]
+Since its evaluation with the aid of the known expressions for $P_n(\cos\theta)$ does not immediately yield the result in the simplest form, the following method is to be preferred.
+
+In consequence of the equation:
+\[
+\Dsum P_n(\cos\theta)\alpha^n = \frac{1}{\sqrt{1 - 2\alpha\cos\theta + \alpha^2}},
+\]
+the sought integral is the coefficient of $\alpha^n$ in the expanded expression:
+\[
+\int_0^{\frac{1}{2}\pi} \frac{\sqrt{\cos\theta}\sin\theta\,d\theta}{\sqrt{1 - 2\alpha\cos\theta + \alpha^2}},
+\]
+in which the proper fraction $\alpha$ may be regarded as positive. By the \DWPage{II}{80}substitution $t = \sqrt{\cos\theta}$ and execution of the integration, one obtains:
+\[
+2\int_0^1 \frac{t^2\,dt}{\sqrt{1 - 2\alpha t^2 + \alpha^2}} = \sqrt{\frac{1}{8\alpha^3}}\left((1 + \alpha^2)\arcsin\sqrt{\frac{2\alpha}{1 + \alpha^2}} - (1 - \alpha)\sqrt{2\alpha}\right).
+\]
+If, to facilitate the expansion, one sets:
+\[
+z = \arcsin\sqrt{\frac{2\alpha}{1 + \alpha^2}}
+\]
+and differentiates, there comes:
+\[
+\frac{dz}{d\alpha} = \frac{1 + \alpha}{1 + \alpha^2}\sqrt{\frac{1}{2\alpha}} = \frac{1}{\sqrt{2}}\left(\alpha^{-\frac{1}{2}} + \alpha^{\frac{1}{2}} - \alpha^{\frac{3}{2}} - \alpha^{\frac{5}{2}} + \cdots\right),
+\]
+and upon integrating and observing that $z$ vanishes with $\alpha$:
+\[
+\arcsin\sqrt{\frac{2\alpha}{1 + \alpha^2}} = \sqrt{2}\left(\alpha^{\frac{1}{2}} + \frac{1}{3}\alpha^{\frac{3}{2}} - \frac{1}{5}\alpha^{\frac{5}{2}} - \frac{1}{7}\alpha^{\frac{7}{2}} + \cdots\right).
+\]
+Substituting, one obtains for the sought expansion:
+\[
+-\frac{1}{2}\left(\left(\frac{1}{-1} - \frac{1}{3}\right) - \left(\frac{1}{1} - \frac{1}{5}\right)\alpha - \left(\frac{1}{3} - \frac{1}{7}\right)\alpha^2 + \left(\frac{1}{5} - \frac{1}{9}\right)\alpha^3 + \cdots\right),
+\]
+where the signs inside the parentheses form the four-term period:
+\[
++\; -\; -\; +,
+\]
+which can be represented by $(-1)^{\frac{1}{2}n(n+1)}$. Hence:
+\[
+A_n = -(-1)^{\frac{1}{2}n(n+1)}\frac{2}{(2n - 1)(2n + 3)},
+\]
+and the above series take the form:
+\begin{align*}
+V &= -\Dsum (-1)^{\frac{1}{2}n(n+1)}\frac{2n + 1}{(2n - 1)(2n + 3)} P_n(\cos\theta),\\
+\varrho &= -\frac{1}{4\pi}\Dsum (-1)^{\frac{1}{2}n(n+1)}\frac{(2n + 1)^2}{(2n - 1)(2n + 3)} P_n(\cos\theta).
+\end{align*}
+
+According to what was remarked in the preceding article, one sees without difficulty in our case that the derivative $\varphi'(\lambda)$ becomes infinite in such a way that the condition stated at the end of Art.~1 is not fulfilled only---and specifically for $\lambda = \frac{1}{2}\pi$---when the point $m$ corresponds to the value $\theta = 0$ or $\theta = \pi$, in which cases, however, $\varphi'(\lambda)$ retains for small values of $\lambda$ the order $\lambda$ and hence $\varrho$ retains a definite finite value; as also that the density becomes infinite only at the equator, or for $\theta = \frac{1}{2}\pi$, since then $\varphi'(\lambda)$ for a small $\lambda$ is of the order $\lambda^{-\frac{1}{2}}$. In these three cases the series will therefore \DWPage{II}{81}cease to converge, of which one immediately convinces oneself upon bearing in mind that $P_n(\cos\theta)$ has for $\theta = 0$ and $\theta = \pi$ respectively the values $1$ and $(-1)^n$, whereas for $\theta = \frac{1}{2}\pi$ it vanishes when $n$ is odd and, when $n$ is even, equals the expression:
+\[
+\frac{1\cdot 3\cdot 5\cdots(n - 1)}{2\cdot 4\cdot 6\cdots n}(-1)^{\frac{1}{2}n},
+\]
+which, as is known, is of the order $n^{-\frac{1}{2}}$ for large values of $n$.
+
+In the first two cases, where $\varrho$ retains a definite finite value, the series has the character of an oscillating one, in that its terms, of which among every four consecutive ones two have the positive and two the negative sign, approach unity as a limit, whereas in the third case all terms receive the same sign and yield an infinitely large sum.
+
+\par\Needspace{7\baselineskip}%
+\DWSection{5.}
+
+Although the method by which we have just determined the coefficient $A_n$ is no longer applicable if, while retaining the assumption $f(\theta) = 0$ for the second part of the interval, one takes $f(\theta) = \cos^k\theta$ in the first, where $k$ denotes an arbitrary positive constant, the exceedingly simple form of the result found for the special value $k = \frac{1}{2}$ leads one to expect something similar for the more general case. Since, however, the simplest expression for $A_n$ is somewhat hidden, we wish to pause for a moment at its determination. \scn{Poisson}, who in one of his memoirs\footnote{Connaissance des temps pour l'an 1829.} chose the function just defined as an example of expansion in spherical functions, leaves the coefficient $A_n$ in the form:
+\begin{multline*}
+\frac{1\cdot 3\cdots(2n - 1)}{1\cdot 2\cdots n}\cdot\left(\frac{1}{k + n + 1} - \frac{n(n - 1)}{2(2n - 1)}\cdot\frac{1}{k + n - 1}\right.\\
+\left.{}+ \frac{n(n - 1)(n - 2)(n - 3)}{2\cdot 4\cdot(2n - 1)(2n - 3)}\cdot\frac{1}{k + n - 3} - \cdots\right),
+\end{multline*}
+in which it presents itself immediately when one bases the expansion on the usual expression for $P_n(\cos\theta)$, without noticing the great simplification of which this form is capable, and which one indeed does not easily suspect unless one's attention is drawn to it by a special case such as the one above. The following very short, albeit not elementary, path leads to the simplest expression for $A_n$.
+
+\DWPage{II}{82}Since by \S.~1 of the earlier memoir\footnote{Vol.~I, pp.~292--294 of this edition of G.~Lejeune Dirichlet's Works.\hfill K.} the two integrals:
+\[
+\frac{2}{\pi}\int_0^\gamma \frac{\cos n\psi\cos\frac{1}{2}\psi}{\sqrt{2(\cos\psi - \cos\gamma)}}\,d\psi, \qquad -\frac{2}{\pi}\int_0^\gamma \frac{\sin n\psi\sin\frac{1}{2}\psi}{\sqrt{2(\cos\psi - \cos\gamma)}}\,d\psi
+\]
+are respectively equal to the coefficients of $\alpha^n$ in the expansions of:
+\[
+\frac{1}{2} + \frac{1}{2}\frac{1 + \alpha}{\sqrt{1 - 2\alpha\cos\gamma + \alpha^2}}, \qquad -\frac{1}{2} + \frac{1}{2}\frac{1 - \alpha}{\sqrt{1 - 2\alpha\cos\gamma + \alpha^2}},
+\]
+one obtains by addition:
+\[
+P_n(\cos\gamma) = \frac{2}{\pi}\int_0^\gamma \frac{\cos\left(n + \frac{1}{2}\right)\psi}{\sqrt{2(\cos\psi - \cos\gamma)}}\,d\psi.
+\]
+If this equation is multiplied by $\cos^k\gamma\sin\gamma\,d\gamma$, then integrated from $\gamma = 0$ to $\gamma = \frac{1}{2}\pi$, and the order of integrations on the right-hand side is reversed, there results:
+\[
+A_n = \frac{2}{\pi}\int_0^{\frac{1}{2}\pi} d\psi\,\cos\left(n + \frac{1}{2}\right)\psi \int_\psi^{\frac{1}{2}\pi} \frac{\cos^k\gamma\sin\gamma}{\sqrt{2(\cos\psi - \cos\gamma)}}\,d\gamma,
+\]
+or, if one introduces for $\gamma$ a new variable $t$ by the equation $\cos\gamma = t\cos\psi$, whereby the two integrations separate from one another:
+\[
+A_n = \frac{\sqrt{2}}{\pi}\int_0^1 \frac{t^k}{\sqrt{1 - t}}\,dt \cdot \int_0^{\frac{1}{2}\pi} \cos^{k+\frac{1}{2}}\psi\cos\left(n + \frac{1}{2}\right)\psi\,d\psi.
+\]
+Now, by a known formula:
+\[
+\int_0^{\frac{1}{2}\pi} \cos^{p-1}\psi\cos q\psi\,d\psi = \frac{\Gamma(p)}{\Gamma\left(\frac{1}{2}(1 + p + q)\right)\Gamma\left(\frac{1}{2}(1 + p - q)\right)}\cdot\frac{\pi}{2^p},
+\]
+in which the constant $p$ must be positive and the transcendental function $\Gamma(l)$, when the argument $l$ becomes negative, is to be understood according to the relation $\Gamma(l + 1) = l\Gamma(l)$, or, what is the same thing, according to the definition given by \scn{Gauss}, which encompasses positive and negative arguments uniformly. By means of this formula and the known representation of an \scn{Eulerian} integral of the first kind \DWPage{II}{83}by three of the second, our equation becomes:
+\[
+A_n = \frac{\Gamma(k + 1)}{\Gamma\left(\frac{1}{2}(k + n - 3)\right)\Gamma\left(\frac{1}{2}(k - n + 2)\right)}\cdot\frac{\sqrt{\pi}}{2^{k+1}}
+\]
+or:
+\begin{multline*}
+A_n = \frac{k(k - 1)(k - 2)\cdots(k - n + 1)}{\frac{1}{2}(k + n + 1)\cdot\left(\frac{1}{2}(k + n + 1) - 1\right)\cdots\left(\frac{1}{2}(k + n + 1) - n\right)}\\
+{}\cdot\frac{\Gamma(k - n + 1)}{\Gamma\left(\frac{1}{2}(k - n + 1)\right)\Gamma\left(\frac{1}{2}(k - n + 2)\right)}\cdot\frac{\sqrt{\pi}}{2^{k+1}},
+\end{multline*}
+and if for the second factor one puts its known value $2^{k-n}\pi^{-\frac{1}{2}}$:
+\[
+A_n = \frac{k(k - 1)(k - 2)\cdots(k - n + 1)}{(k + n + 1)(k + n - 1)(k + n - 3)\cdots(k - n + 1)},
+\]
+where the factors in the denominator decrease by two units.
+
+It hardly needs mentioning that this simple expression can be verified with the greatest ease. One need only, for instance, decompose it into partial fractions in order to recognize its agreement with the one mentioned above. If one does not wish to use the latter for this verification, one may make use of the equation:
+\[
+(n + 1) A_{n+1, k} = (2n + 1) A_{n, k+1} - n A_{n-1, k},
+\]
+which follows immediately from the relation holding between any three consecutive expansion coefficients $P_n(\cos\gamma)$.
+
+In order to simplify the expression found still further, one has to distinguish whether $n$ is even or odd, and obtains respectively:
+\[
+A_n = \frac{k(k - 2)\cdots(k - n + 2)}{(k + 1)(k + 3)\cdots(k + n + 1)}, \qquad A_n = \frac{(k - 1)(k - 3)\cdots(k - n + 2)}{(k + 2)(k + 4)\cdots(k + n + 1)}.
+\]
+With the aid of these expressions and the known formulas which give the approximate values of factorials of very large numbers of factors, one can easily convince oneself that the case $k = \frac{1}{2}$ specially examined above is precisely the limiting case with respect to the divergence of the series occurring at $\theta = 0$ and $\theta = \pi$, and that the divergence ceases as soon as $k > \frac{1}{2}$. It is otherwise, however, with the value $\theta = \frac{1}{2}\pi$; at this place the divergence and the infinitely large value of the density persist as long as $k > 1$ is not assumed.
+
+\par\Needspace{7\baselineskip}%
+\DWPage{II}{84}\DWSection{6.}
+
+We shall now make an application of the finite expression found for the density to a special case. If $V$ is again regarded as a mere function of $\theta$, which we can bring into the form $f(\cos\theta)$, then $\varrho$ too will depend only on the spherical distance $\theta$ of the point $m$ from the pole $p$. On the circle described with $m$ as centre and with spherical radius $\lambda$, by the fundamental formula of trigonometry:
+\[
+V = f(\cos\theta\cos\lambda + \sin\theta\sin\lambda\cos\psi),
+\]
+where $\psi$ denotes the angle between an arbitrary radius $\lambda$ and the one directed from $m$ to $p$. Since this expression has the same value for $\psi$ and $-\psi$, one may take the integral expressing the mean value $\varphi(\lambda)$ from $\psi = 0$ to $\psi = \pi$ and then double it. One thus obtains:
+\[
+\varphi(\lambda) = \frac{1}{\pi}\int_0^\pi f(\cos\theta\cos\lambda + \sin\theta\sin\lambda\cos\psi)\,d\psi.
+\]
+Whenever $\varphi'(\lambda)$ can be represented without an integral sign---which is notably the case when $f(z)$, or still more generally $f'(z)$, is a rational function of $z$, whether the form of this function remains the same for the entire interval between $z = -1$ and $z = +1$ or changes in places in such a way that continuity is not violated---$\varrho$ will be reducible to a single integral or even expressible without an integral sign\footnote{In the general case, where $V$ contains both angles $\theta$, $\varphi$, the reduction of $\varrho$ to a single quadrature always takes place if, setting $x = \cos\theta$, $y = \sin\theta\cos\varphi$, $z = \sin\theta\sin\varphi$, one can represent $V$ by a function $f(x, y, z)$ of the quantities $x, y, z$ whose three first-order derivatives are rational, integral or fractional functions of $x, y, z$, where again the form of $f(x, y, z)$ may be different in different parts of the surface---a result remarkable for its great scope.}.
+
+Among the cases belonging here we treat only the one where:
+\[
+f(\cos\theta) = \cos\theta,
+\]
+as long as $\theta < \frac{1}{2}\pi$, and:
+\[
+f(\cos\theta) = 0,
+\]
+when $\theta > \frac{1}{2}\pi$ is assumed. The integral will then extend only over that \DWPage{II}{85}part of the interval between $\psi = 0$ and $\psi = \pi$ within which:
+\[
+\cos\theta\cos\lambda + \sin\theta\sin\lambda\cos\psi
+\]
+assumes positive values. If one presupposes $\theta < \frac{1}{2}\pi$, to which case the one where $\theta > \frac{1}{2}\pi$ is easily reduced, then a simple discussion of the preceding expression shows that, as long as $\lambda$ lies below $\frac{1}{2}\pi - \theta$, the integral is to be taken from $\psi = 0$ to $\psi = \pi$; that for the values of $\lambda$ lying between $\frac{1}{2}\pi - \theta$ and $\frac{1}{2}\pi + \theta$, the limits of the integral are $0$ and the angle $\psi_1$, lying between $0$ and $\pi$, determined by the equation:
+\[
+\cos\theta\cos\lambda + \sin\theta\sin\lambda\cos\psi_1 = 0;
+\]
+and that finally for $\lambda > \frac{1}{2}\pi + \theta$ the integral vanishes, since the above expression is continuously negative. The function $\varphi(\lambda)$ is therefore, according to the three intervals just distinguished:
+\[
+\cos\theta\cos\lambda, \qquad \frac{1}{\pi}\int_0^{\psi_1} (\cos\theta\cos\lambda + \sin\theta\sin\lambda\cos\psi)\,d\psi, \qquad 0,
+\]
+where in the second case the execution of the integration is deferred until after differentiation in order to shorten the calculation. Upon differentiating, the term arising from the variability of the upper limit $\psi_1$ vanishes in consequence of the equation determining $\psi_1$, and one obtains for $\varphi'(\lambda)$ the three expressions:
+\[
+-\cos\theta\sin\lambda, \qquad \frac{1}{\pi}(-\psi_1\cos\theta\sin\lambda + \sin\psi_1\sin\theta\cos\lambda), \qquad 0,
+\]
+from which one can convince oneself in passing that, at least as long as $m$ remains on the hemisphere for which they hold, $\varphi'(\lambda)$ does not become infinite and, for a small $\lambda$ for which the first formula holds, remains of the first order. In the latter respect there occurs an exception only for $\theta = \frac{1}{2}\pi$, in which case, since the two outer intervals disappear, $\varphi'(\lambda)$ receives everywhere the expression $\frac{1}{\pi}\cos\lambda$, which for small values of $\lambda$ is of order zero, so that an infinitely large density thus occurs at the equator.
+
+According to the expressions found for $\varphi'(\lambda)$, the integral contained in the general expression for $\varrho$ splits into two others, which extend respectively from $0$ to $\frac{1}{2}\pi - \theta$ and from $\frac{1}{2}\pi - \theta$ to $\frac{1}{2}\pi + \theta$, and the first of which \DWPage{II}{86}receives the simple value:
+\[
+-4\cos\theta\sin\left(\frac{1}{4}\pi - \frac{1}{2}\theta\right).
+\]
+The second, which consists of two parts, is, if one at first disregards the limits:
+\[
+\frac{\sin\theta}{\pi}\int \frac{\sin\psi_1\cos\lambda}{\sin\frac{1}{2}\lambda}\,d\lambda - \frac{2\cos\theta}{\pi}\int \psi_1\cos\frac{1}{2}\lambda\,d\lambda,
+\]
+and by integration by parts of the last part receives the form:
+\[
+\frac{\sin\theta}{\pi}\int \frac{\sin\psi_1\cos\lambda}{\sin\frac{1}{2}\lambda}\,d\lambda + \frac{4\cos\theta}{\pi}\int \frac{\partial\psi_1}{\partial\lambda}\sin\frac{1}{2}\lambda\,d\lambda - \frac{4}{\pi}\psi_1\cos\theta\sin\frac{1}{2}\lambda.
+\]
+Observing that, by the equation determining $\psi_1$, at the limits $\psi_1 = \pi$ and $\psi_1 = 0$ respectively, one obtains on passing to the limits from the term free of the integral sign a value opposite to that found above for the first integral. There therefore remain only the first two terms, which upon substituting the expressions resulting from the equation for $\psi_1$:
+\begin{gather*}
+\sin\psi_1 = \frac{\sqrt{\sin^2\theta - \cos^2\lambda}}{\sin\theta\sin\lambda},\\
+\frac{\partial\psi_1}{\partial\lambda} = -\frac{\cos\theta}{\sin\lambda}\frac{1}{\sqrt{\sin^2\theta - \cos^2\lambda}}
+\end{gather*}
+assume the form:
+\[
+\frac{1}{\pi}\int \frac{\cos\lambda}{\sin\lambda\sin\frac{1}{2}\lambda}\sqrt{\sin^2\theta - \cos^2\lambda}\,d\lambda - \frac{4\cos^2\theta}{\pi}\int \frac{\sin\frac{1}{2}\lambda}{\sin\lambda}\cdot\frac{d\lambda}{\sqrt{\sin^2\theta - \cos^2\lambda}},
+\]
+in which the integrals are to be taken from $\lambda = \frac{1}{2}\pi - \theta$ to $\lambda = \frac{1}{2}\pi + \theta$. If one introduces $z = \frac{\cos\lambda}{\sin\theta}$ as a new variable, the limits for it become $+1$ and $-1$, or, if one changes the sign, $-1$ and $+1$, and one obtains, upon substituting into the expression for $\varrho$ and at the same time taking into account that $\varphi(\pi)$ vanishes:
+\[
+\varrho = \frac{1}{2\sqrt{2}\,\pi^2}\int_{-1}^{+1}\left(\frac{2 - z\sin\theta}{1 - z^2\sin^2\theta}\cos^2\theta - z\sin\theta\right)\frac{dz}{\sqrt{(1 - z^2)(1 - z\sin\theta)}}.
+\]
+
+\DWPage{II}{87}This result only apparently contains a constituent depending on elliptic integrals of the third kind. For since the limits are two of the consecutive values for which the radical vanishes, the expression, when brought to the usual form, will contain only so-called complete elliptic integrals\footnote{Fundamenta nova theoriae functionum ellipticarum, auctore C.~G.~J.~\scn{Jacobi}, p.~14.\footnotemark}\footnotetext{C.~G.~J.~Jacobi's Collected Works, Vol.~I, p.~67.\hfill K.}, and can consequently, by a beautiful theorem due to \scn{Legendre}, be reduced to the first and second kinds.
+
+In conclusion, we wish also to remark how the case of the problem treated in the memoir mentioned above, for a surface which deviates only slightly from the spherical surface, can be reduced without series expansion to the case of the sphere.
+
+Let $r = 1 + \gamma z$ be the equation of the surface, wherein $\gamma$ denotes a small constant whose higher powers are to be neglected, and $z$ a function of $\theta$ and $\varphi$. If one agrees to denote by an added prime the value which a function of $\theta$, $\varphi$ receives when $\theta$, $\varphi$ are changed into $\theta'$, $\varphi'$, calls $ds'$ the element of the surface belonging to $\theta'$, $\varphi'$, and $p$ the distance between the points of the surface corresponding to the coordinate pairs $\theta$, $\varphi$ and $\theta'$, $\varphi'$, then the problem requires that the equation:
+\[
+V = \int \frac{\varrho'\,ds'}{p},
+\]
+in which the double integration extends over the whole surface, or from $\theta' = 0$, $\varphi' = 0$ to $\theta' = \pi$, $\varphi' = 2\pi$, be satisfied for all values of $\theta$, $\varphi$ in the same range. If $d\sigma'$ is the element of the spherical surface corresponding to the element $ds'$, cut off by the same radius vectors as the latter, and $q$ is the distance between the points on the spherical surface belonging to $\theta$, $\varphi$ and $\theta'$, $\varphi'$, then one has immediately by the simplest geometrical considerations:
+\[
+ds' = (1 + 2\gamma z')\,d\sigma'
+\]
+and
+\[
+p = q\left(1 + \frac{1}{2}\gamma(z + z')\right).
+\]
+\DWPage{II}{88}If one substitutes these expressions, our equation becomes:
+\[
+V = \int \varrho'\left(1 + \gamma\left(\frac{3}{2}z' - \frac{1}{2}z\right)\right)\frac{d\sigma'}{q}
+\]
+or:
+\[
+V + \frac{1}{2}\gamma z\int \frac{\varrho'\,d\sigma'}{q} = \int \varrho'\left(1 + \frac{3}{2}\gamma z'\right)\frac{d\sigma'}{q}.
+\]
+Since, in consequence of the penultimate equation, the integral multiplied by $\gamma$ in the last equation differs from $V$ only by a quantity of order $\gamma$, $V$ may be put for it, and one obtains the equation:
+\[
+\left(1 + \frac{1}{2}\gamma z\right) V = \int \varrho'\left(1 + \frac{3}{2}\gamma z'\right)\frac{d\sigma'}{q},
+\]
+by which the problem is reduced to the case of the spherical surface. One sees that one has to regard the given potential value, multiplied by $1 + \frac{1}{2}\gamma z$, as holding for the spherical surface, and then to divide the density determined on this assumption by $1 + \frac{3}{2}\gamma z$.
+\DWRule

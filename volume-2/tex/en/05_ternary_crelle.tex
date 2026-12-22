@@ -1,0 +1,336 @@
+\DWItemTitle{05_ternary_crelle}{V}{27}{On the Reduction of Positive Quadratic Forms with Three Undetermined Integers.}{By G.~Lejeune Dirichlet.\\ Crelle, Journal für die reine und angewandte Mathematik, Vol.~40, pp.~209--227.}{Reduction of Positive Ternary Quadratic Forms (Crelle)}
+
+\begin{center}
+\DWPage{II}{29}{\small [Presented in the session of the physical-mathematical Class of the Academy\\
+on 31~July 1848\footnotemark.]\par}
+\end{center}
+\footnotetext{An extract from this memoir has already been given in the Monthly Report of the Academy, in which the principle of this new treatment of the reduction of positive ternary forms---the consideration of successive minima---is indicated, and the proof of the first of \scn{Seeber}'s two results is carried out completely according to this principle.\footnotemark}%
+\footnotetext{P.~21 of Vol.~II of this edition of G.~Lejeune Dirichlet's Works.\quad K.}
+\DWRule[0.18\linewidth]
+
+As is well known, \scn{Lagrange} first showed that every binary quadratic form can be reduced, that is, transformed into another equivalent one whose coefficients satisfy certain inequality conditions, and at the same time proved that in every class of positive forms there always exists only a single such form, so that for this case the various reduced forms corresponding to a given determinant can serve as the representatives of the various classes. After the ternary forms had later been considered from a general point of view in the ``\emph{Disquisitiones arithmeticae},'' it became necessary for the further development of this theory to extend the investigation carried out by \scn{Lagrange} for positive binary forms to ternary forms of the same kind, that is, to find such inequality conditions among the coefficients that in every class they are satisfied by one and only one form.
+
+This extension, attended with great difficulties, has been accomplished by \scn{Seeber} in a work specially devoted to positive ternary forms, of which it constitutes the principal content and which \scn{Gauss}, in a most \DWPage{II}{30}interesting review\footnote{\scn{Crelle}'s Journal, vol.~20, p.~312.\footnotemark}\footnotetext{Gauss's Works, vol.~II, p.~191.\quad K.}, characterizes as follows:
+
+\begin{quote}
+``To the spirit of thoroughness with which these subjects\footnote{Namely, the solution of the problem of finding a reduced form in every class, and the proof that there is only one in each.} are carried through we must do full justice, and if we must at the same time regret that a great prolixity, perhaps daunting to some, has been connected with it---since the solution of the problem occupies 41 pages and the proof of the theorem 91 pages---yet we by no means wish this to be regarded as a censure. Whenever a difficult problem or theorem is to be solved or proved, the first step, to be acknowledged with due gratitude, is always that a solution or a proof be found at all; and the question whether this could not have been done in an easier and simpler manner remains an idle one so long as the possibility is not at the same time decided by the deed. We therefore consider it premature to dwell upon this question here.''
+\end{quote}
+
+The great complication of \scn{Seeber}'s method long ago incited me to the attempt to establish the theory of reduced ternary forms in a simpler way. In now permitting myself to communicate to the Class the result of my efforts directed to that end, I believe that, in the interest of brevity and, if I may so say, of transparency of exposition, I must retain the geometrical form in which I conducted the investigation, at the foundation of which I have placed the remarkable relations that hold between quadratic forms with two or three elements and certain spatial configurations. I begin with the development of the indications concerning these relations already given by \scn{Gauss} in the review mentioned above.
+
+\par\Needspace{7\baselineskip}%
+\DWSection{\S.~1.}
+
+The ternary form:
+\begin{equation*}
+\tag{1}
+ax^2 + by^2 + cz^2 + 2a'yz + 2b'xz + 2c'xy = \varphi,
+\end{equation*}
+in which we regard $x, y, z$ as first, second, and third element, is called \DWPage{II}{31}positive when $\varphi$ never becomes negative for real values of these elements; in such a form the coefficients:
+\[
+a, \quad b, \quad c
+\]
+are always positive, while the combinations of coefficients:
+\begin{equation*}
+\tag{2}
+a'^2 - bc, \quad b'^2 - ac, \quad c'^2 - ab, \quad aa'^2 + bb'^2 + cc'^2 - abc - 2a'b'c' = -D,
+\end{equation*}
+the last of which, $-D$, is called the determinant of the form, are negative\footnote{Disquisitiones arithmeticae, art.~271.}. By virtue of these conditions there are always three acute or obtuse angles $\lambda, \mu, \nu$, completely determined by the equations:
+\[
+\cos\lambda = \frac{a'}{\sqrt{bc}}, \qquad \cos\mu = \frac{b'}{\sqrt{ac}}, \qquad \cos\nu = \frac{c'}{\sqrt{ab}}
+\]
+out of which a trihedral angle can be formed, since the condition required for this:
+\[
+\cos^2\lambda + \cos^2\mu + \cos^2\nu - 2\cos\lambda\cos\mu\cos\nu < 1
+\]
+coincides with $D > 0$. Since, however, two mutually symmetric trihedral angles can be formed with the same angles $\lambda, \mu, \nu$, we shall agree always to choose that one of these two trihedral angles in which the edges, as they lie opposite these angles in order, follow one another from right to left with respect to a straight line directed from the vertex $0$ into the interior of the trihedral angle and conceived of as going upward. If we now regard the three edges as the positive axes of a coordinate system, we can refer the whole infinite space to our form by viewing the products $x\sqrt{a}$, $y\sqrt{b}$, $z\sqrt{c}$ as the coordinates of an arbitrary point of it, and $\varphi$ then expresses the square of the distance of this point from the vertex, or still more generally the square of the distance between two points whose like-named coordinates have those products as differences.
+
+If one now forms, with three new undetermined elements $x', y', z'$, the linear expressions:
+\begin{equation*}
+\tag{3}
+x = \alpha x' + \beta y' + \gamma z', \quad y = \alpha' x' + \beta' y' + \gamma' z', \quad z = \alpha'' x' + \beta'' y' + \gamma'' z',
+\end{equation*}
+where only the one restriction is to hold that the determinant formed from the 9 coefficients $\alpha,\allowbreak \beta,\allowbreak \gamma,\allowbreak \alpha',\allowbreak \beta',\allowbreak \gamma',\allowbreak \alpha'',\allowbreak \beta'',\allowbreak \gamma''$:
+\begin{equation*}
+\tag{4}
+\alpha\beta'\gamma'' + \beta\gamma'\alpha'' + \gamma\alpha'\beta'' - \gamma\beta'\alpha'' - \alpha\gamma'\beta'' - \beta\alpha'\gamma'' = E
+\end{equation*}
+is not zero, then $\varphi$ passes over into a new form $\varphi'$, with respect to which everything \DWPage{II}{32}corresponding shall be denoted by the accented letters\footnote{It is in the meaning determined here that the accented letters $a', b', c'$ are subsequently used; it is therefore in this second paragraph of \S.~1 an essentially different one from that in the first.\quad K.}. If one again lets an infinite space correspond to the new form, then two infinite spaces are thereby related to one another point by point, in that any two points correspond to each other when in the expressions for their coordinates:
+\[
+x\sqrt{a},\quad y\sqrt{b},\quad z\sqrt{c}; \qquad x'\sqrt{a'},\quad y'\sqrt{b'},\quad z'\sqrt{c'}
+\]
+the elements $x, y, z$ and $x', y', z'$ are connected with one another by equations (3). If the expressions just written are the coordinate differences for two pairs of corresponding points, then evidently the same relations still hold among $x, y, \ldots$, whence by the above and on account of $\varphi = \varphi'$ it follows at once that the distance between any two points of the one space is equal to the distance between the corresponding points of the other. The two spaces related to each other point by point are thus either congruent or symmetric; that is, when the origins $0$ and $0'$ are placed upon one another, they can be brought into such a position that every point falls either upon its corresponding point or upon the opposite point of the latter, if for brevity we call opposite points two points of the same space that lie at equal distance and in opposite direction from the origin. To decide which of these two cases occurs, one has to draw lines in the one space from the vertex to three arbitrary points and then to investigate whether the straight lines drawn in the other space from its vertex to the corresponding points present a concordant or the opposite succession. If, for example, in the second space one takes the lines drawn to the points with the coordinates:
+\[
+\sqrt{a'},\quad 0,\quad 0; \qquad 0,\quad \sqrt{b'},\quad 0; \qquad 0,\quad 0,\quad \sqrt{c'}
+\]
+which fall upon the positive axes of the second space, then by the convention adopted above these follow one another from right to left. For the corresponding points in the first space one has the coordinates:
+\[
+\alpha\sqrt{a'},\ \alpha'\sqrt{a'},\ \alpha''\sqrt{a'}; \quad \beta\sqrt{b'},\ \beta'\sqrt{b'},\ \beta''\sqrt{b'}; \quad \gamma\sqrt{c'},\ \gamma'\sqrt{c'},\ \gamma''\sqrt{c'}.
+\]
+In order to ascertain whether the lines directed to these points follow one another from right to left, i.e., like the axes of the first space, or in reversed order, one may make use of the theorem, known or at least easily derivable from \DWPage{II}{33}known properties\footnote{Disquisitiones generales circa superficies curvas auctore C.~F.~\scn{Gauss}. \S.~2. VII.\footnotemark}\footnotetext{Gauss's Works, vol.~IV, p.~221.\quad K.}, according to which the straight lines drawn to the three points $(\xi, \eta, \zeta)$, $(\xi', \eta', \zeta')$, $(\xi'', \eta'', \zeta'')$ present the same succession as the axes of $\xi, \eta, \zeta$ or the opposite succession, according as the determinant formed from the 9 coordinates, when the positive sign is given to the term $\xi\eta'\zeta''$ in it, is positive or negative. For our case this determinant becomes $E\sqrt{a'b'c'}$; thus congruence or symmetry takes place according as $E$ is positive or negative.
+
+Hitherto the elements $x, y, z$ had arbitrary values. If one now lets them signify only integers, we have instead of the whole space an infinite system of parallelepipedally ordered points, i.e., a system of points formed by the intersections of three families of parallel equidistant planes. If we now further assume that the substitution coefficients $\alpha, \beta, \gamma, \ldots$ are also integers and that $E$ has the value $\pm 1$, then to every integral combination $x, y, z$ there will correspond an integral combination $x', y', z'$ and conversely. By what precedes, the parallelepipedal systems thus related to each other can be brought into such a position that the one coincides either with the other or with the opposite points of the latter. Yet, since the opposite points of the points of such a system again form the same system, the two cases do not differ from one another, and this is also clear from the circumstance that $\varphi'$ remains unchanged if one takes $\alpha, \beta, \gamma, \ldots$ with opposite signs, whereby $E$ passes into $-E$. The two systems are therefore always congruent, and one sees that systems corresponding to two equivalent ternary forms $\varphi$ and $\varphi'$ are the same spatial configuration in two different arrangements. Conversely, any two different parallelepipedal arrangements of the same system correspond to equivalent forms. Namely, if one takes any point of the system as common origin, one has between the coordinates referred to the two systems of axes, and hence also between the elements $x, y, z, x', y', z'$ proportional to them, linear equations without a constant term, i.e., equations of the form (3); and since by our hypothesis, whenever $x, y, z$ are integers, $x', y', z'$ must also have the same property and conversely, it follows that $\alpha, \beta, \gamma, \ldots$ are likewise \DWPage{II}{34}integers and that $E = \pm 1$. On the other hand, for corresponding integral values of the elements one has the equation $\varphi = \varphi'$, which therefore also holds identically, Q.E.D.
+
+Similar relations hold between a positive binary form:
+\[
+lx^2 + 2mxy + ny^2
+\]
+and a system of parallelogrammatically ordered points. If one takes here two axes inclined to one another at the angle $\theta$ determined by the equation $m = \sqrt{ln}\cos\theta$, proceeding always uniformly in distinguishing these axes and, for instance, choosing the second to the left of the first after a definite side of the plane has been designated as the upper side, and if one regards $x\sqrt{l}$, $y\sqrt{n}$ as coordinates, one obtains a system of points completely determined by the quadratic form, which may be regarded as the intersections of two families of equidistant parallel lines. If then between two forms there takes place the so-called proper equivalence, so that $\alpha\delta - \beta\gamma$ in the substitution equations $x = \alpha x' + \beta y'$, $y = \gamma x' + \delta y'$ is equal to positive unity, then the corresponding systems can be brought to coincide by a motion in the plane, whereas in the other case, where $\alpha\delta - \beta\gamma = -1$, generally speaking one of the systems must be turned over for this purpose.
+
+\par\Needspace{7\baselineskip}%
+\DWSection{\S.~2.}
+
+Having established in the foregoing the connection between quadratic forms and certain geometrical configurations, we have to develop some further properties of these configurations; for brevity we shall call a system of parallelogrammatically or parallelepipedally ordered points a \emph{system of the second} or \emph{third order}, and an infinite row of equidistant points in a straight line a \emph{system of the first order}.
+
+The common character of all three kinds of systems evidently consists in this: that when such a system is brought by a motion without rotation, which we shall call a translation, into another position such that one point of it passes into the place initially occupied by another, the same takes place for all points, so that the system in its new position coincides completely with the system in its original position. It is easy to prove that the translatability just discussed completely characterizes all three kinds of systems, \DWPage{II}{35}and that a system endowed with this character, if it lies in a straight line and contains two points, if it lies in a plane and contains three points not lying in a straight line, as well as finally a system which contains at least four points not situated in one plane, will be respectively a system of the first, second, or third order.
+
+If, for example, one has a system of points all lying in the same straight line, and $a$ and $a'$ are two neighbouring points of it, then by a translation through which $a$ reaches $a'$, $a'$ will reach a point $a''$ which is just as far from $a'$ as $a'$ is from $a$; the point $a''$ therefore likewise belongs to the system, and the latter has no point between $a'$ and $a''$, since such a point would before the motion have been between $a$ and $a'$. Since this consideration can be continued indefinitely toward both sides, the assertion is proved.
+
+Now let $a$ and $a'$ be two neighbouring points in a planar system with the character of translatability, such that in the line $aa'$ no point of the system lies between $a$ and $a'$. Since by the translation from $a$ to $a'$ the infinite straight line $aa'$ moves forward within itself, it follows that all points of the system in this straight line form a system of the first order $\ldots {''}a {'}a a a' a'' \ldots$. Since now by hypothesis the system still has at least one point outside this straight line, let $b$ be one of the points nearest to this straight line. If now a translation occurs through which $a$ reaches $b$, the system of the first order passes into the new position $\ldots {''}b {'}b b b' b'' \ldots$ and in this position belongs to the original system; at the same time it is clear that neither between the points $\ldots {''}b, {'}b, b, b', b'', \ldots$ nor between the straight lines $\ldots {'}b b b' \ldots$, $\ldots {'}a a a' \ldots$ can any point of the system lie. Continuing to reason in this way, one sees that the entire system can be arranged parallelogrammatically, and that one can choose $aa'b'b$ as a fundamental parallelogram of it. We add further that by the construction indicated, evidently all parallelogrammatic arrangements of which the system is capable can be obtained. This follows from the fact that the choice of $a'$ is wholly arbitrary apart from the evidently necessary restriction that no point lie between $a$ and $a'$, and that $b$ can then be taken arbitrarily in the nearest parallel line.
+
+Finally, if one has a system with the character of translatability which contains at least four points not lying in the same plane, then \DWPage{II}{36}pass a plane through any three points of it not lying in a straight line. Since by every translation effected parallel to this plane the plane moves within itself, the points situated in it form, by what precedes, a system of the second order. After one has divided this parallelogrammatically in any manner, take one of the remaining points of the spatial system that lie nearest to the plane, and impart to the system a translation through which an arbitrary point in the plane reaches the point already chosen outside it. By repeated application of this motion and of the motion opposite to it, one evidently obtains a parallelepipedal arrangement of the given system; and at the same time it is clear that the construction indicated has the requisite generality, since the choice of the first plane, the arrangement of the system of the second order in it, and finally the choice of the point in the nearest plane can be made at will.
+
+At the close of this section we wish further to show that, however one may divide the same system of the second or third order, the parallelogram or parallelepiped underlying each division always retains the same content, which is the geometrical meaning of the theorem that equivalent forms have equal determinants. Namely, if one imagines in the plane of a system of the second order a closed curve, for example a circle, denotes by $z$ the area enclosed by it and by $s$ the number of points in the interior of the curve---it being immaterial whether one wishes to count the points on the circumference or not---then as the radius increases, the quotient $\frac{z}{s}$ evidently has the content of a fundamental parallelogram as its limit, whence, since $s$ and $z$ are independent of the manner of arrangement of the system, the theorem follows for systems of the second order. In precisely the same way follows the truth of the assertion for spatial systems.
+
+\par\Needspace{7\baselineskip}%
+\DWSection{\S.~3.}
+
+We shall now show that a system of the second order can always be divided according to a fundamental parallelogram whose sides are not greater than its diagonals.
+
+I. Let $o$ be an arbitrary point of the system. The remaining points of it always lie in pairs at equal distance and in opposite \DWPage{II}{37}direction from $o$. Now let $p$ be one of the points of the pair for which the distance from $o$ is smaller than for every other pair. If the same shortest distance occurs for more than one pair, choose $p$ at will in one of them. The given system consists of an infinite number of mutually congruent and equidistant systems of the first order, one of which is that to which $o$ and $p$ belong. In one of the two systems adjacent to this latter take the point $q$ which is nearest to $o$, or, if the same shortest distance should occur for two points, either one of them at will. The parallelogram $poqr$ thus obtained has the required properties, since by construction $op \leqq oq$, $oq \leqq or$, $oq \leqq os = pq$. A fundamental parallelogram satisfying these conditions shall henceforth be called \emph{reduced}.
+
+\begin{center}
+\setlength{\unitlength}{1mm}
+\begin{picture}(92,56)
+  % Top, bottom, and middle horizontal lines
+  \linethickness{0.45pt}
+  \qbezier(3.0,49.4)(46.0,49.4)(89.0,49.4)
+  \qbezier(3.0,4.6)(46.0,4.6)(89.0,4.6)
+  \qbezier(26.0,27.0)(46.0,27.0)(66.0,27.0)
+  % Slanted lattice lines: s-p'-r', q-o-q', r-p-s'
+  \qbezier(33.2,49.4)(26.0,27.0)(18.8,4.6)
+  \qbezier(53.2,49.4)(46.0,27.0)(38.8,4.6)
+  \qbezier(73.2,49.4)(66.0,27.0)(58.8,4.6)
+  % Diagonals: s-o-s', q-p, p'-q'
+  \qbezier(33.2,49.4)(46.0,27.0)(58.8,4.6)
+  \qbezier(53.2,49.4)(59.6,38.2)(66.0,27.0)
+  \qbezier(26.0,27.0)(32.4,15.8)(38.8,4.6)
+  % Voronoi hexagon alpha-beta-gamma-alpha'-beta'-gamma'
+  \linethickness{0.55pt}
+  \qbezier(56.00,36.14)(49.60,38.20)(43.20,40.26)
+  \qbezier(43.20,40.26)(39.60,38.20)(36.00,36.14)
+  \qbezier(36.00,36.14)(36.00,27.00)(36.00,17.86)
+  \qbezier(36.00,17.86)(42.40,15.80)(48.80,13.74)
+  \qbezier(48.80,13.74)(52.40,15.80)(56.00,17.86)
+  \qbezier(56.00,17.86)(56.00,27.00)(56.00,36.14)
+  % Labels
+  \put(12.2,51.0){\makebox(0,0)[b]{$t$}}
+  \put(33.2,51.0){\makebox(0,0)[b]{$s$}}
+  \put(53.2,51.0){\makebox(0,0)[b]{$q$}}
+  \put(73.2,51.0){\makebox(0,0)[b]{$r$}}
+  \put(24.5,26.6){\makebox(0,0)[r]{$p'$}}
+  \put(47.4,28.1){\makebox(0,0)[bl]{$o$}}
+  \put(67.6,26.6){\makebox(0,0)[l]{$p$}}
+  \put(18.0,2.8){\makebox(0,0)[t]{$r'$}}
+  \put(38.0,2.8){\makebox(0,0)[t]{$q'$}}
+  \put(58.8,2.8){\makebox(0,0)[t]{$s'$}}
+  \put(57.2,36.1){\makebox(0,0)[l]{$\alpha$}}
+  \put(43.0,41.6){\makebox(0,0)[b]{$\beta$}}
+  \put(34.6,36.0){\makebox(0,0)[r]{$\gamma$}}
+  \put(35.3,18.4){\makebox(0,0)[r]{$\alpha'$}}
+  \put(49.0,12.2){\makebox(0,0)[t]{$\beta'$}}
+  \put(57.2,17.4){\makebox(0,0)[l]{$\gamma'$}}
+\end{picture}
+\end{center}
+
+II. We have now to establish the relations between such a parallelogram and the planar system to which it belongs. If $poqr$ is a reduced parallelogram, we may, without loss of generality, assume the angle $poq$ to be not obtuse, since in the opposite case the angle at $o$ for the adjacent parallelogram belonging to the same arrangement is an acute one, and likewise we may assume $op \leqq oq$. Then evidently $or > oq$, and we have only to take into account the condition $pq \geqq oq$. This being presupposed, and setting for brevity $op = \sqrt{l}$, $oq = \sqrt{n}$, so that $l \leqq n$, the relation of our parallelogram to the entire system of points can be expressed by saying that the minimum of the distance of any point of the system from $o$ is equal to $\sqrt{l}$, and that, after one has chosen a point at this distance, in all remaining directions, i.e., outside the straight line drawn from $o$ to the former, the second minimum is equal to $\sqrt{n}$. What has just been said holds quite generally; what we now add, namely that the first minimum occurs only for the point $p$ (when of two opposite points we always mention only one), and the second only for $q$, holds with the following exceptions:
+\begin{enumerate}
+\item[1\textsuperscript{o}.] If $op < oq$, $oq = pq = os$, then the first minimum occurs only for $p$, and the second for $q$ and $s$.
+\item[2\textsuperscript{o}.] \DWPage{II}{38}If $op = oq$, $oq < pq = os$, then the minima are equal, and one may interchange $p$ and $q$.
+\item[3\textsuperscript{o}.] If finally $op = oq = pq = os$, then one may choose any one of the points $p, q, s$ as first point and then either of the remaining ones as second.
+\end{enumerate}
+\noindent To prove what has just been asserted, since opposite points are always equally distant from $o$, we evidently have only to show that $q$ lies nearer to $o$, \emph{first}, than all other points in the straight line $sqr$, with the exception of the point $s$, whose distance from $o$ is by hypothesis equal to $os = pq \geqq oq$, and \emph{secondly}, than all points of the subsequent parallel lines.
+
+Since $pq \geqq op$, $pq \geqq oq$, and the angle $poq$ is not obtuse, the triangle $opq$ and therefore also the triangle $oqs$ congruent to it has no obtuse angle; consequently the perpendicular dropped from $o$ upon $qs$ falls between $s$ and $q$ (inclusive), whereby the first point is settled.
+
+If one sets:
+\[
+\cos poq = \frac{m}{\sqrt{ln}},
+\]
+where therefore $m$ is non-negative, one has:
+\[
+\overline{pq}^2 = l - 2m + n \geqq \overline{oq}^2 = n,
+\]
+and consequently:
+\[
+2m \leqq l, \qquad 2m \leqq n, \qquad 4m^2 \leqq ln.
+\]
+If one further sets the square of the altitude of our parallelogram (with $op = \sqrt{l}$ regarded as base) equal to $k$, one obtains for the square $\varDelta$ of its area:
+\[
+\varDelta = lk = ln - m^2 \geqq \frac{3}{4}ln,
+\]
+and consequently:
+\[
+\sqrt{k} \geqq \frac{1}{2}\sqrt{3n}.
+\]
+According to this, already the second parallel line is distant by at least $\sqrt{3n} = oq\sqrt{3}$, and thus the second point is also proved.
+
+III. Since the successive minima $\sqrt{l}$, $\sqrt{n}$ are determined by the system itself and independently of any particular arrangement of it, and on the other hand, as we have just seen, agree in magnitude with the sides of the reduced parallelogram, one sees that if the system admits different arrangements of this kind, the sides of the reduced parallelograms will always retain the values $\sqrt{l}$ and $\sqrt{n}$. One will therefore necessarily obtain all possible fundamental parallelograms if one draws lines \DWPage{II}{39}from $o$ to all nearest points (always excluding opposite points) and then takes, in one of the respective nearest parallel lines, the nearest point or the two nearest points; and since, by what has just been proved (II.), this nearest point or these nearest points lie nearer to $o$ than all points of the subsequent parallel lines, one may dispense with the condition that the second points be taken in the first parallel line. All possible arrangements of the system will therefore result if one joins $o$ successively with all pairs of points for which the successive minima occur, whence, taking (II.) into account, it follows at once that in general and in the second of the singular cases mentioned there, there is only one such arrangement, whereas in the first and third exceptional cases there are respectively two and three arrangements of the system.
+
+In our present notation, the singular cases just mentioned correspond to the hypotheses $2m = l < n$, $2m < l = n$, $2m = l = n$.
+
+\par\Needspace{7\baselineskip}%
+\DWSection{\S.~4.}
+
+We have hitherto treated only properties of the geometrical configurations that are to be regarded as the constructive representation of known theorems from the theory of forms and are already indicated in the article cited in the introduction. There is now a problem of another kind to be solved, namely the problem: given a system of the second order and a definite point $o$ of it designated, to determine that part of the plane within which every point lies nearer to $o$ than to any other point of the system. Since the condition that a point lie no farther from $o$ than from another point $v$ consists in this, that the point lie on the same side as $o$ of the perpendicular erected at the midpoint of $ov$, we shall thus have to combine $o$ with all remaining points of the system and construct the convex polygon formed by all the corresponding perpendiculars. Of these infinitely many perpendiculars, however, only a finite number come into consideration, inasmuch as the rest do not meet the polygon determined by these. We retain all the assumptions above, so that in the reduced parallelogram $(poqr)$ we have $op \leqq oq$, the angle $poq$ is not obtuse, and $opq$, $oqp$ are acute. This being presupposed, it is easy to prove that only the six vertices $p, q, s, p', q', s'$ of the four parallelograms meeting at $o$ need be \DWPage{II}{40}taken into account, and that even the perpendiculars corresponding to $s$ and $s'$ merely touch the figure to be formed in the special case where $poq$ is a right angle, in which case, however, the same happens for the perpendiculars corresponding to $r$ and $r'$. If one draws the straight lines $pq, os, p'q', os'$, one obtains the congruent triangles:
+\[
+poq, \quad qos, \quad sop', \quad p'oq', \quad q'os', \quad s'op.
+\]
+If one takes into account only the points $p, q, s, p', q', s'$, one has to erect perpendiculars at the midpoints of the straight lines going from $o$ to these points, i.e., to perform the same construction as if one wished to find the centers of the circumscribed circles for the triangles just named. Since no obtuse angle occurs in the triangles, any two consecutive perpendiculars will not intersect outside the corresponding triangle. One thus obtains the hexagon $\alpha\beta\gamma\alpha'\beta'\gamma'$ with center $o$ and equal opposite angles and sides as the region within which every point is less distant from $o$ than from any one of the points $p, q, s, p', q', s'$, and one easily convinces oneself that, with the exception of $r$ and $r'$, the perpendiculars corresponding to the remaining points do not meet our hexagon. On account of symmetry, this needs to be proved only for the points in and above the straight line $pop'$. For the former it is clear; for the latter it will be evident from the fact that their distance from $o$ is greater than the diameter of the circle circumscribed about the hexagon. If one calls the square of its radius $\varrho$, then:
+\[
+4\varrho\varDelta = ln(l - 2m + n),
+\]
+whence, because $2m \leqq l$, $2m \leqq n$, $\varDelta \geqq \frac{3}{4}ln$, it follows that:
+\[
+4\varrho \leqq \frac{4}{3}(l - 2m + n) \leqq \frac{8}{3}n.
+\]
+Since now for the points of the second and subsequent parallel lines, as already remarked, the square of their distance from $o$ amounts to at least $3n$, there remain only the points in $tsqr$ other than $s, q, r$ to be considered. Of all these, however, none is nearer to $o$ than $t$, for which the square of the distance is equal to $4l - 4m + n$, and that this is greater than $4\varrho$ is seen at once if one multiplies by $\varDelta$ and then takes into account the inequalities $2m \leqq l \leqq n$\footnote{The difference $4l - 4m + n - 4\varrho$, multiplied by $\varDelta$, can be represented by the expression:
+\[
+4m^3 + n(l^2 - m^2) + ln(l - 2m) + l(ln - 4m^2),
+\]
+in which the first two terms are positive and the last two are non-negative.\quad K.}. As regards the point $r$, one convinces oneself in the same way that the square of its distance from $o$ is equal to $l + 2m + n > 4\varrho$, with the single \DWPage{II}{41}exception of the case where $m = 0$, in which the corresponding perpendicular touches the figure. It is therefore proved that every point in the interior of the hexagon $\alpha\beta\gamma\alpha'\beta'\gamma'$, and only such a point, lies nearer to $o$ than to any other point of the system. On every side the distance from $o$ becomes equal to the distance from a second point, which for example for $\alpha\beta$ is the point $q$, and every vertex of the figure is at equal distance from $o$ and from two other points of the system. The latter statement undergoes a modification only in the special case when the angle $poq$ is a right angle; then $\beta$ and $\gamma$, as well as $\beta'$ and $\gamma'$, coincide, and the hexagon becomes a rectangle whose vertices are equally distant from $o$ and from three other points of the system.
+
+It goes without saying that one will always obtain the same hexagon, whichever reduced parallelogram one may place at the base of the construction in the singular cases where more than one exists, as well as that the hexagons or quadrilaterals corresponding to all points of the system are congruent and cover its entire plane.
+
+We remark further that, as one easily convinces oneself, the expression:
+\[
+\varrho = \frac{ln(l - 2m + n)}{4(ln - m^2)}
+\]
+decreases when, supposing $l$ and $n$ constant in it, one lets $m$ increase from zero to its limit $\frac{1}{2}l$, so that:
+\begin{equation*}
+\tag{1}
+\varrho \leqq \frac{1}{4}(l + n) \leqq \frac{1}{2}n.
+\end{equation*}
+The following inequality also holds:
+\begin{equation*}
+\tag{2}
+2\varDelta(n - \varrho) \geqq ln^2,
+\end{equation*}
+whose truth becomes immediately clear if one multiplies by $2$, brings everything to one side, and then substitutes $\varDelta = ln - m^2$, $4\varDelta\varrho = ln(l - 2m + n)$, whereby it passes into $ln(l - 2m) + 2mn(n - l) \geqq 0$.
+
+\par\Needspace{7\baselineskip}%
+\DWSection{\S.~5.}
+
+We now come to our proper subject and have to prove that every system of the third order can be arranged according to a parallelepiped whose faces are reduced parallelograms and whose edges, of which every four are equal to one another, do not exceed its diagonals.
+
+After fixing an arbitrary point $(0)$ of the system, choose in the pair of opposite points for which the distance from $(0)$ \DWPage{II}{42}is a minimum, or, if the minimum of the distance occurs for several pairs, at will in one of these pairs, a point $(1)$. Among all points outside the straight line $(01)$ choose again one of the two nearest, $(2)$, where again the choice among different pairs for which the same shortest distance occurs may be made at will. Since in the entire system, with the exception of the points in $(01)$, no point lies nearer to $(0)$ than $(2)$, the same holds also for the plane $(102)$, and for the system contained in this plane $(102)$ is a reduced parallelogram (\S.~3, III.). If one now takes in one of the two nearest parallel planes the point nearest to $(0)$, or, if the minimum occurs for more than one, one of the nearest, and joins $(0)$ with the chosen point $(3)$, then the parallelepiped with the edges $(01)$, $(02)$, $(03)$ will, as is easily seen, satisfy the requirement. First, it follows from the construction that $(01) \leqq (02) \leqq (03)$. Since for the base faces of the parallelepiped (by which we shall always designate those opposite faces in which occur the two edges not exceeding the third in magnitude, applying the designation lateral faces to the four remaining ones) it has already been proved that they are reduced, by virtue of the double inequality just noted we have only still to show that the four diagonals of the lateral faces as well as the four diagonals of the solid are not smaller than $(03)$. Now the eight diagonals just named agree in magnitude, as one sees at once, with the eight connecting lines that can be drawn from $(0)$ to the eight points lying around $(3)$ in the plane of the upper base face, if for convenience we thus designate the eight vertices of the four parallelograms meeting at $(3)$. That none of the connecting lines mentioned is smaller than $(03)$, however, follows from the condition according to which $(3)$ was chosen.
+
+Having convinced ourselves that a system of the third order can always be divided according to a reduced parallelepiped, we have now to establish the relations between such a parallelepiped and the system, and in particular to compare the distances of the points of the system from $(0)$ with one another. We set $(01) = \sqrt{a}$, $(02) = \sqrt{b}$, $(03) = \sqrt{c}$ and maintain throughout the hypothesis $a \leqq b \leqq c$.
+
+1\textsuperscript{o}. In the plane of the base face the relations discussed above (\S.~3, II.) hold, so that the successive minima of distance \DWPage{II}{43}in magnitude are here always $\sqrt{a}$, $\sqrt{b}$, where in the singular cases mentioned there an arbitrariness in the choice of the points then takes place.
+
+2\textsuperscript{o}. Let us now consider the points outside the plane of the lower base face, and first of all those in the plane of the upper base face. Since by the assumption that our parallelepiped is reduced, the line $(03)$ is not greater than any one of the straight lines drawn from $(0)$ to the eight points lying around $(3)$, the foot of the perpendicular dropped from $(0)$ onto the plane of the upper base face will not be farther from $(3)$ than from any one of the eight points mentioned. This foot therefore does not fall outside the hexagon or quadrilateral belonging to $(3)$ constructed in the preceding section. Of those eight points, exceptionally, if the foot falls upon a side, one point, or, if the foot coincides with a vertex, two points (three if the polygon becomes a rectangle) may lie just as near to the foot as the point $(3)$, while all remaining points of the plane are farther removed from it. It follows from this that the shortest distance (amounting to $\sqrt{c}$) from $(0)$ to a point in the upper base face holds in general only for the point $(3)$, but may exceptionally hold also for one, two, or even three other points.
+
+3\textsuperscript{o}. For the consideration of the subsequent parallel planes we have to determine a bound for the square $h$ of the perpendicular already mentioned. Since the foot of the latter does not fall outside the hexagon belonging to $(3)$, if $\varrho$ denotes the square of the radius of the circumscribed circle, we have:
+\[
+h \geqq c - \varrho.
+\]
+Now, however, by \S.~4 we also have $\varrho \leqq \frac{1}{2}b \leqq \frac{1}{2}c$, consequently $h \geqq \frac{1}{2}c$. Since accordingly already the second parallel plane is distant by at least $\sqrt{2c}$, there exist above the upper base face only points whose distance from $(0)$ is greater than $\sqrt{c}$.
+
+If one summarizes what has been said, one sees that the minimum of the distance for the entire system has the value $\sqrt{a}$; that after a point at this distance has been chosen, the minimum in the remaining directions amounts to $\sqrt{b}$; and that finally, after the second point has also been fixed, for all points outside the plane determined by $(0)$ and the first two points, the smallest distance from $(0)$ reduces to $\sqrt{c}$. Even though, however, the successive minima $\sqrt{a}, \sqrt{b}, \sqrt{c}$ are always completely determined in magnitude, the same does not hold in regard to position without some easily enumerated \DWPage{II}{44}exceptions. If, for instance, $a \leqq b$, $b < c$, then the first two points are to be chosen in the lower base face, in which the singular cases mentioned in \S.~3, II.\ may occur, while the third point lies in the upper base face, having there in general a definite position, yet in singular cases being able to occupy two, three, or four different places. Just as easily one surveys what varieties can enter in the two other cases, where $a < b = c$ or $a = b = c$.
+
+Since from the assumption of a reduced parallelepiped with edges $\sqrt{a} \leqq \sqrt{b} \leqq \sqrt{c}$ the lengths of these edges have emerged as the successive minima of the system, it follows immediately that if several reduced parallelepipeds exist according to which the system can be arranged, these will all agree with one another as regards the length of their edges; and it can also easily be shown that three lines directed from $(0)$ to points of the system, of lengths $\sqrt{a}, \sqrt{b}, \sqrt{c}$, provided only that they do not lie in one plane, are always the edges of a reduced parallelepiped. For this there is needed only the simple consideration already applied in a similar case (\S.~3, III.). Since accordingly all reduced parallelepipeds of the system are obtained when one constructs the successive minima in all possible ways, it is clear that when this can be done in only one way (under which we also reckon the case where, upon the equality of two of the quantities $\sqrt{a}, \sqrt{b}, \sqrt{c}$, or upon the equality of all three, the three lines are completely determined in position and only an interchange between two or among all three can take place), the spatial system admits only one arrangement according to a reduced parallelepiped. In all other cases there are several such arrangements, underlain by parallelepipeds which may be either all different from one another, or in part, or even all mutually congruent. (In a similar way, in the two singular cases of a system of the second order mentioned above, the reduced parallelograms underlying the two or three different arrangements were mutually congruent.)
+
+To decide the question whether a system of the third order permits only a single arrangement or more than one arrangement according to a reduced parallelepiped, there will thus be needed only the knowledge of a single arrangement of the system, and the first case will occur always and exclusively \DWPage{II}{45}when the reduced parallelepiped given by this arrangement is of such a nature that all lines which must not be exceeded by others actually exceed them, i.e., when all diagonals of the faces are greater than the sides of the same, and likewise all diagonals of the parallelepiped are greater than the edges of the solid.
+
+\par\Needspace{7\baselineskip}%
+\DWSection{\S.~6.}
+
+In now transferring the results of the preceding section to ternary forms, for the sake of uniformity and to avoid useless distinctions it shall be presupposed that to every ternary form:
+\begin{equation*}
+\tag{1}
+ax^2 + by^2 + cz^2 + 2a'yz + 2b'xz + 2c'xy
+\end{equation*}
+there has been given, by interchange or change of sign of the undetermined elements---whereby the form does not cease to belong to the same class---such a shape that, first, $a \leqq b \leqq c$; secondly, among the coefficients $a', b', c'$, if they are not all three different from zero and negative, none has the negative sign; and thirdly, if $b = c$, $c'$ disregarding its sign is not greater than $b'$, if $a = b$, $b'$ is not greater than $a'$, and if finally $a = b = c$, neither is $c'$ greater than $b'$ nor $b'$ greater than $a'$. As is easily seen, these conditions can always be satisfied in only one way, and their introduction affords the advantage that, just as even without these conditions a completely determined parallelepiped corresponds to every ternary form, now to every parallelepiped there also belongs an analytic expression whose coefficients are completely determined as regards both their order and their signs. This being presupposed, we call the form (1), in which therefore $a \leqq b \leqq c$, a \emph{reduced} form when it corresponds to a reduced parallelepiped. Since the diagonals of the faces must not be smaller than the sides of the same, one has:
+\[
+a \pm 2c' + b \geqq b, \qquad a \pm 2b' + c \geqq c, \qquad b \pm 2a' + c \geqq c.
+\]
+If one sets $\sigma = -1$ when $a', b', c'$ are all three negative, and otherwise $\sigma = 1$, then these conditions are equivalent to:
+\begin{equation*}
+\tag{2}
+a \geqq 2c'\sigma, \qquad a \geqq 2b'\sigma, \qquad b \geqq 2a'\sigma,
+\end{equation*}
+and only when the equality sign holds will one of the diagonals in the corresponding parallelogram be equal to a side. The conditions regarding the diagonals of the parallelepiped yield:
+\[
+a + b + c + 2a'\varepsilon + 2b'\delta + 2c'\delta\varepsilon \geqq c \qquad (\delta = \pm 1,\ \varepsilon = \pm 1),
+\]
+\DWPage{II}{46}where the signs in $\delta = \pm 1$, $\varepsilon = \pm 1$ are arbitrary. If one first considers the case where none of the coefficients $a', b', c'$ is negative, and takes into account the four sign combinations as well as the fact that when $a$ and $b$ are equal we have $b' \leqq a'$, one sees at once that our inequality is always satisfied of itself by virtue of the conditions already obtained, and that the limiting case of equality, in which the diagonal becomes equal to the edge $\sqrt{c}$, can occur only once and only when one of the quantities $b', c'$ is equal to zero, and when at the same time, among the conditions (2), the one referring to the other of the two quantities $b', c'$, as well as the one containing $a'$, presents the limiting case of equality. If $a', b', c'$ are negative, our inequality is always satisfied, and indeed in such a way that the limiting case cannot occur except when $\delta = \varepsilon = 1$, so that the new condition to be set up is:
+\begin{equation*}
+\tag{3}
+a + b + 2a' + 2b' + 2c' \geqq 0,
+\end{equation*}
+where again the lower sign refers to a diagonal becoming equal to the edge $\sqrt{c}$.
+
+If the conditions (2) just developed and, when $a', b', c'$ are negative, moreover (3) are satisfied in such a way that in none of the inequalities does the limiting case of equality occur, then in the class to which the form belongs there will not exist a second form different from this one, with or without equality signs in the defining conditions, since by what was remarked at the end of the preceding section the corresponding system of points can be divided according to only one reduced parallelepiped. The matter is different when the upper signs do not hold in all conditions; several reduced forms can then occur in the same class, which can then be derived from a given one. It will suffice to show this for a principal case. For this purpose we choose the case where $b < c$.
+
+If one first assumes $a > 2c'\sigma$, then only the direction of the edge $\sqrt{c}$ can be changed, namely if in the plane of the upper base face there are one or more further points whose distance from the vertex amounts to $\sqrt{c}$. If $\xi, \eta, 1$ are the values of the elements corresponding to such a point, then when the third edge is directed toward it, all coefficients except $a', b'$ will remain unchanged, while these pass respectively into $a' + c'\xi + b\eta$, $b' + a\xi + c'\eta$, as one convinces oneself easily and almost without calculation. Now, however, according to the enumeration made earlier, the values of $\xi, \eta$ \DWPage{II}{47}which satisfy the condition are, when $a = 2b'\sigma$:
+\[
+\xi = -\sigma, \qquad \eta = 0;
+\]
+when $b = 2a'\sigma$:
+\[
+\xi = 0, \qquad \eta = -\sigma;
+\]
+when simultaneously $a = 2b'$, $b = 2a'$, $c' = 0$:
+\[
+\xi = -1, \qquad \eta = -1;
+\]
+and when $a', b', c'$ are negative and satisfy the equation $a + b + 2a' + 2b' + 2c' = 0$:
+\[
+\xi = 1, \qquad \eta = 1.
+\]
+Corresponding to these four hypotheses one thus has to transform $a', b'$ into:
+\[
+a' - c'\sigma,\ b' - a\sigma(= -b'); \quad -a',\ b' - c'\sigma; \quad -a',\ -b'; \quad a' + b + c',\ a + b' + c'.
+\]
+One may disregard the third case, and in general the assumption $c' = 0$, since to it corresponds a new form which, after one has performed in it the sign changes prescribed at the beginning of this section, evidently becomes identical with the form from which one started. Under each of the three remaining hypotheses one obtains, after applying the requisite sign changes, a new reduced form belonging to the same class (if it does not coincide with the original one), and one obtains two such forms if two of our hypotheses hold simultaneously. With this the enumeration of the forms is then completed, since evidently the simultaneous holding of all three hypotheses cannot occur. If, still under the hypothesis $b < c$, we had had $a = 2c'\sigma$, then, in case $a < b$, one would have had to turn the second edge in the base face, and for $a = b$ also to let the first edge pass into the original position of the second, and combine this new position, or these two new positions, of the first two edges with all directions of the third, not excluding the original one.
+
+One can easily remedy the inconvenience that in singular cases several reduced forms may occur in the same class, and remove these exceptions by incorporating into the general definition certain secondary conditions for such singular cases, which readily arise if, for example, one lays down the requirement that the last coefficient $c'$, if it is not completely determined, receive the smallest numerical value of which it is capable among the reduced forms of the class, and then proceeds in the same way with respect to $b'$. To show this by an example, let us consider among the singular cases treated earlier the one where $b < c$, none of the three conditions (2) holds with the lower sign, while on the other hand the three negative \DWPage{II}{48}values $a', b', c'$ satisfy the equation:
+\[
+a + b + 2a' + 2b' + 2c' = 0.
+\]
+By what was remarked earlier, $c'$ is determined, and in this case there are only two reduced forms. If $a'$ and $b'$ are the values of the fourth and fifth coefficients in one of them, then in the other they are $a' + b + c'$, $a + b' + c'$, or---since these latter values are evidently positive, whereas $c'$ is negative and consequently, in order to satisfy the sign rule, $z$ must be transformed into $-z$---rather $-(a' + b + c')$, $-(a + b' + c')$. As lies in the nature of the matter, these values, when substituted for $a', b'$, again satisfy the equation:
+\[
+a + b + 2a' + 2b' + 2c' = 0,
+\]
+and from them the values $a', b'$ arise in the same way as they themselves originated from $a', b'$. Since accordingly the fifth coefficient admits only the two negative values $b'$ and $-(a + b' + c')$, whose sum is equal to $-a - c'$, one sees that if one further adds to the defining conditions:
+\[
+-b' \leqq \frac{1}{2}(a + c'),
+\]
+the class will contain only one reduced form.
+
+In concluding the memoir, we wish further to derive from our principles a beautiful theorem found by \scn{Seeber} by induction and proved by \scn{Gauss} in the review already often mentioned. According to this theorem, in a reduced form the product of the first three coefficients is not greater than twice the absolute value of the determinant.
+
+Since the absolute value of the determinant is equal to the square of the volume of the parallelepiped corresponding to the form, the inequality to be proved is thus, in the notation used in \S.~5, 3\textsuperscript{o}:
+\[
+abc \leqq 2\varDelta h,
+\]
+wherein $\varDelta$ denotes the square of the base area. If one sets:
+\[
+c = b + t,
+\]
+where therefore $t$ is non-negative, and from the inequality obtained in \S.~5, 3\textsuperscript{o}:
+\[
+h \geqq c - \varrho = b - \varrho + t,
+\]
+after multiplying it by $2\varDelta$, subtracts the equation:
+\[
+abc = ab^2 + abt,
+\]
+one obtains:
+\[
+2\varDelta h - abc \geqq 2\varDelta(b - \varrho) - ab^2 + (2\varDelta - ab)t.
+\]
+Since now, by the inequality proved at the end of \S.~4, $2\varDelta(b - \varrho) - ab^2$ is non-negative and $2\varDelta - ab \geqq \frac{1}{2}ab$ is positive, the truth of the theorem is evident.
+
+\DWRule

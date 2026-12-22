@@ -1,0 +1,164 @@
+\DWItemTitle{08_three_squares}{VIII}{89}{On the Decomposability of Numbers into Three Squares.}{By G.~Lejeune Dirichlet.\\ Crelle, Journal für die reine und angewandte Mathematik, Vol.~40, pp.~228--232.}{On the Decomposability of Numbers into Three Squares}
+
+\DWPage{II}{91}The theory of decomposing the integers $n$ which do not have one of the forms $4k$, $8k+7$ into three squares without a common divisor belongs to the more complicated parts of higher arithmetic, if one wishes to develop this theory completely, that is, not merely to prove decomposability, but at the same time to determine the number of all possible decompositions, which can be expressed either through that of the binary forms for the determinant $-n$, as \scn{Gauss} first showed\footnote{Disquisitiones arithmeticae, art.~229.}, or also independently of the latter\footnote{\scn{Crelle}'s Journal, vol.~21, p.~155.\textsuperscript{1)}\par\noindent\textsuperscript{1)} P.~496 of vol.~I of this edition of G.~Lejeune Dirichlet's Works.\hfill K.}. Since, however, there are cases in which only decomposability needs to be presupposed, as in particular the proof given by \scn{Cauchy}\footnote{Exercices de Mathématiques par \scn{Cauchy}, année 1826, page 265.\textsuperscript{2)}\par\noindent\textsuperscript{2)} Oeuvres complètes d'Augustin Cauchy, II.~Série, Tome~VI, p.~320.\hfill K.}, later simplified by \scn{Legendre}, of \scn{Fermat}'s theorem on polygonal numbers rests solely on the fact that every number, with the exception of those excluded above, is the sum of three squares, a simple proof of decomposability seems not to be altogether without interest. Such a proof is to be communicated in this paper.
+
+For this purpose one first needs the known theorem that every positive ternary form of determinant $-1$, that is, every expression
+\begin{equation}\tag{1}
+  ax^2+by^2+cz^2+2a'yz+2b'xz+2c'xy,
+\end{equation}
+\DWPage{II}{92}whose integral coefficients satisfy the equation
+\begin{equation}\tag{2}
+  aa'^2+bb'^2+cc'^2-abc-2a'b'c'=-1
+\end{equation}
+and, moreover, satisfy the conditions that
+\[
+  a,\quad b,\quad c,\quad bc-a'^2,\quad ac-b'^2,\quad ab-c'^2
+\]
+are positive (of which conditions, incidentally, the first and fourth imply the others), is equivalent to the form
+\begin{equation}\tag{3}
+  x^2+y^2+z^2.
+\end{equation}
+To prove this theorem it suffices to verify that, for determinant $-1$, the expression (3) is the only reduced positive form.
+
+If the form (1) is to be reduced, then, by the theorem proved at the end of the preceding paper\footnote{Vol.~II, p.~48 of this edition of G.~Lejeune Dirichlet's Works. The cited paper, ``Über die Reduction der positiven quadratischen Formen mit drei unbestimmten ganzen Zahlen'', is printed in vol.~40 of Crelle's Journal immediately before this paper.\hfill K.}, $abc$ must not be greater than $2$; hence, if one assumes $a\leqq b\leqq c$, it follows at once that
+\[
+  a=b=1.
+\]
+On the other hand, by the definition of reduced forms, both $2c'$ and $2b'$, apart from sign, must not be greater than $a$, and $2a'$ must not be greater than $b$; thus one obtains
+\[
+  a'=b'=c'=0,
+\]
+and then, from (2),
+\[
+  c=1.
+\]
+
+This being assumed, the decomposability of the positive number $a$ will have been shown as soon as one has found a positive ternary form (1) of determinant $-1$ whose first coefficient is $a$. For since such a form is equivalent to the form (3), the latter can be transformed into it, and one obtains
+\[
+  a=\alpha^2+\alpha'^2+\alpha''^2,
+\]
+where $\alpha$, $\alpha'$, $\alpha''$ are three of the nine substitution coefficients and cannot have a common divisor, since every term of the determinant formed from these nine \DWPage{II}{93}coefficients has either $\alpha$, or $\alpha'$, or $\alpha''$ as a factor, and this determinant is equal to unity.
+
+Everything therefore comes down to this: assuming $a$ as given, to satisfy equation (2) by five integers $b$, $c$, $a'$, $b'$, $c'$, where only the single further condition remains to be fulfilled that $bc-a'^2$ must become positive. Taking $b'=1$, $c'=0$, the equation becomes
+\[
+  b=a\Delta-1,
+\]
+where
+\[
+  \Delta=bc-a'^2
+\]
+is set; and one has only to show that the positive number $\Delta$ can be chosen so that $-\Delta$ becomes a quadratic residue of $b=a\Delta-1$, since under this assumption $c$ and $a'$ can be determined so that $a'^2-bc=-\Delta$. We shall now show that the condition just stated can always be satisfied by an odd value $\Delta$ for which, when $a$ has the form $4k+2$, $b=a\Delta-1$ becomes equal to an odd prime $p$, and when $a$ is odd but not of the form $8k+7$, to twice such a prime $p$.
+
+Beginning with the second case, we have the equation
+\[
+  2p=a\Delta-1,
+\]
+in which for the moment we do not yet assume $p$ to be prime, but only odd. Setting $\Delta=8t+\varepsilon$, where $\varepsilon$ is equal to one of the numbers $1$, $3$, $5$, $7$, one sees at once that in each of the four cases which $a$ can present with respect to the divisor $8$, $\Delta$ admits two forms with respect to this divisor, or $\varepsilon$ admits two values, if $p$, as we require, is to be odd. For each of the eight cases thus arising, apply the law of reciprocity to the left-hand side of the equation
+\[
+  \Dleg{p}{\Delta}=\Dleg{-2}{\Delta}
+\]
+following from $2p=a\Delta-1$ (where the \scn{Legendre} symbol is used in the extended sense introduced by \scn{Jacobi}), substitute for $\Dleg{-2}{\Delta}$ its known value, and then multiply by $\Dleg{-1}{p}=\pm 1$, where $\pm 1$ will likewise be known from the corresponding linear form of $p$. One thus obtains the results:\DWPage{II}{94}
+\[
+\begin{array}{r@{\quad}l}
+  a=8k+1, &
+  \begin{cases}
+    \Delta=8t+3,\quad p=4s+1,\quad \Dleg{-\Delta}{p}=+1,\\[0.35em]
+    \Delta=8t+7,\quad p=4s+3,\quad \Dleg{-\Delta}{p}=-1,
+  \end{cases}\\[1.6em]
+  a=8k+3, &
+  \begin{cases}
+    \Delta=8t+1,\quad p=4s+1,\quad \Dleg{-\Delta}{p}=+1,\\[0.35em]
+    \Delta=8t+5,\quad p=4s+3,\quad \Dleg{-\Delta}{p}=+1,
+  \end{cases}\\[1.6em]
+  a=8k+5, &
+  \begin{cases}
+    \Delta=8t+3,\quad p=4s+3,\quad \Dleg{-\Delta}{p}=+1,\\[0.35em]
+    \Delta=8t+7,\quad p=4s+1,\quad \Dleg{-\Delta}{p}=-1,
+  \end{cases}\\[1.6em]
+  a=8k+7, &
+  \begin{cases}
+    \Delta=8t+1,\quad p=4s+3,\quad \Dleg{-\Delta}{p}=-1,\\[0.35em]
+    \Delta=8t+5,\quad p=4s+1,\quad \Dleg{-\Delta}{p}=-1.
+  \end{cases}
+\end{array}
+\]
+One sees that if, as assumed, $a$ is not of the form $8k+7$, the condition $\Dleg{-\Delta}{p}=1$ can always be satisfied. That in all eight cases $p$ can also become a prime number is clear from the expression
+\[
+  p=\tfrac{1}{2}(a\Delta-1)=4at+\tfrac{1}{2}(a\varepsilon-1),
+\]
+in which $\tfrac{1}{2}(a\varepsilon-1)$ is, by the choice of $\varepsilon$, odd and moreover without a common divisor with $a$. This expression is therefore the general term of an arithmetic progression which necessarily contains prime numbers. Once one has a prime number $p$ for which $\Dleg{-\Delta}{p}=1$, $-\Delta$ is a quadratic residue of $p$ and consequently also of $2p$, as was to be proved.
+
+In the case of an even $a$ we at once set $a=4k+2$, since one knows beforehand that for $a=4k$ the condition cannot be fulfilled. Since in the equation
+\[
+  p=a\Delta-1
+\]
+we assume $\Delta$ to be odd, $p$ has the form $4s+1$, and one obtains
+\[
+  \Dleg{-1}{\Delta}=\Dleg{p}{\Delta}=\Dleg{\Delta}{p}=\Dleg{-\Delta}{p}.
+\]
+One must therefore give $\Delta$ the form $4t+1$ in order that $\Dleg{-\Delta}{p}=1$. One thus obtains
+\[
+  p=4at+a-1,
+\]
+and this expression can again become a prime number, of which $-\Delta$ is then a quadratic residue.
+
+\DWPage{II}{95}The application of the procedure just developed is not restricted to the case of determinant $-1$, and we shall add a second example for determinant $-3$.
+
+If one again seeks, as above, the reduced forms for this determinant, then the condition
+\[
+  abc\leqq 6,
+\]
+under the assumption $a\leqq b\leqq c$, gives the value $1$ for $a$, while $b$ can be equal to $1$ or $2$. It follows, since $2c'$ and $2b'$ must not be numerically greater than $a=1$, that
+\[
+  b'=c'=0,
+\]
+and the equation by which the determinant is determined reduces to
+\[
+  a'^2-bc=-3.
+\]
+Since now $2a'$ also must not be numerically greater than $b$, one has, when $b=1$, $a'=0$, and consequently $c=3$. If, on the other hand, $b=2$, then one has $2a'=0$ or $2a'=\pm 2$. The first value does not satisfy the above equation, in which $bc\geqq 4$. It remains only to set $a'=\pm 1$, whence $c=2$. Neglecting the lower sign, which amounts to a mere change of sign of $z$, one therefore obtains the two reduced forms
+\begin{equation}\tag{4}
+  x^2+y^2+3z^2,\qquad x^2+2y^2+2z^2+2yz,
+\end{equation}
+so that every positive ternary form (1) of determinant $-3$, that is, one in which the coefficients satisfy the equation
+\begin{equation}\tag{5}
+  aa'^2+bb'^2+cc'^2-abc-2a'b'c'=-3,
+\end{equation}
+will be equivalent to one of these forms (4). If one now examines the residues with respect to the divisor $8$ left by the expressions (4) when the elements $x$, $y$, $z$ are assigned all combinations of even and odd values, excluding only the simultaneous occurrence of three even values, since the elements are always to be assumed without a common divisor, one finds that the first of the forms (4) offers all possible residues modulo $8$, whereas the second expression assumes neither of the forms $8k+5$, $4k$ for any combination. If one further considers that two equivalent forms always represent the same numbers, then for a form of determinant $-3$ which represents a number $8k+5$ or $4k$ (which is in particular always the case when one of its first three coefficients, e.g.~$b$, is such a number), one can at once conclude that it is not equivalent to the second, and consequently that it is equivalent to the first of the forms (4).
+
+\DWPage{II}{96}If it is now to be proved that the given number $a$ is representable by the first of the forms (4), then by our preceding line of reasoning, and setting again in (5)
+\[
+  b'=1,\qquad c'=0,\qquad \Delta=bc-a'^2,
+\]
+we have only to show that the positive number $\Delta$ can be so determined that $b=a\Delta-3$ obtains the form $8k+5$ or $4k$ and $-\Delta$ at the same time becomes a quadratic residue of $b$. We restrict ourselves here to the numbers $a$ which have no common divisor with the determinant, that is, which are not divisible by $3$. Setting
+\[
+  \Delta=8\Delta',
+\]
+where $\Delta'$ is to be odd and not divisible by $3$, $b$ will be relatively prime to $\Delta'$ and will obtain the form $8k+5$, and we have only to fulfill the other condition. From the equation $b=8a\Delta'-3$ it follows at once that
+\[
+  \Dleg{b}{\Delta'}=\Dleg{-3}{\Delta'},
+\]
+or, taking into account the congruence $b\equiv 1\Dmod{4}$ and applying known theorems,
+\[
+  \Dleg{b}{\Delta'}=\Dleg{\Delta'}{b}=\Dleg{-\Delta'}{b}=\Dleg{-3}{\Delta'}.
+\]
+Multiplication by $\Dleg{8}{b}=\Dleg{2}{b}=-1$ gives from this
+\[
+  \Dleg{-\Delta}{b}=-\Dleg{-3}{\Delta'},
+\]
+and one sees that the condition $\Dleg{-\Delta}{b}=1$ is fulfilled if
+\[
+  \Delta'=6t-1
+\]
+and consequently
+\[
+  b=48at-8a-3
+\]
+is set. Since this latter expression can evidently become equal to a prime number, it is proved that every number not divisible by $3$ can be expressed by the form
+\[
+  x^2+y^2+3z^2
+\]
+in such a way that $x$, $y$, $z$ receive no common divisor. Similar considerations can be applied to the numbers divisible by $3$, for whose representability an easily obtained condition is required, as well as to the numbers expressible by the second of the forms (4).
+
+\medskip
+\noindent\hspace*{2em}Berlin, June 1850.

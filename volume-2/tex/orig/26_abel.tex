@@ -1,0 +1,59 @@
+\par\Needspace{25\baselineskip}%
+\DWItemTitle{26_abel}{XXVI}{303}{Démonstration d'un théorème d'Abel.}{Par G.~Lejeune Dirichlet.\\ Liouville, Journal de Mathématiques pures et appliquées, Série~II, Tome~VII.\ 1863, p.~253--255.}{Demonstration d'un theoreme d'Abel}
+
+\begin{center}
+\DWPage{II}{305}{\small [Note de M.~\scn{Lejeune Dirichlet} communiquée par M.~\scn{Liouville}.]\par}
+\end{center}
+\DWRule[0.18\linewidth]
+
+Il s'agit de prouver que si la série
+\[
+  a_0 + a_1 + a_2 + \cdots + a_n + \cdots
+\]
+est convergente et a pour somme $A$, la somme de la série
+\[
+  a_0 + a_1\varrho + a_2\varrho^2 + \cdots + a_n\varrho^n + \cdots,
+\]
+qui sera convergente à fortiori en prenant la variable $\varrho$ positive et inférieure à l'unité, tendra vers la limite $A$, lorsque l'on fera tendre indéfiniment $\varrho$ vers l'unité. Causant un jour avec mon excellent et si regrettable ami \scn{Lejeune Dirichlet}, je lui disais que je trouvais assez difficile à exposer (et même à comprendre) la démonstration qu'\scn{Abel} a donnée de ce théorème important; \scn{Dirichlet} se mit sur-le-champ à écrire sous mes yeux, et dans le seul but de me venir en aide, la Note ci-après, qui m'a été d'un grand secours et qu'on me saura gré de livrer au public. Le mode de démonstration qu'on y trouve comporte de nombreuses applications et m'a été souvent utile dans mes leçons au Collège de France.
+
+Je transcris textuellement la Note de \scn{Dirichlet} sans y rien ajouter, et bien entendu sans y rien changer.
+
+\quotedblbase Il résulte de la convergence supposée de la série
+\[
+  A = a_0 + a_1 + a_2 + \cdots + a_n + \text{etc.},
+\]
+que la somme
+\[
+  s_n = a_0 + a_1 + \cdots + a_n
+\]
+reste toujours numériquement inférieure à une certaine constante $k$ et converge vers la limite $A$, lorsque $n$ croît indéfiniment. Considérons maintenant la série
+\[
+  S = a_0 + a_1\varrho + a_2\varrho^2 + \cdots + a_n\varrho^n + \text{etc.},
+\]
+la quantité $\varrho$ étant supposée positive et inférieure à l'unité; en y remplaçant \DWPage{II}{306}$a_0, a_1, a_2$, etc., par $s_0, s_1 - s_0, s_2 - s_1$, etc., elle prendra la forme
+\[
+  S = s_0 + (s_1 - s_0)\varrho + (s_2 - s_1)\varrho^2 + \cdots + (s_n - s_{n-1})\varrho^n + \text{etc.}
+\]
+et ensuite celle-ci, en ordonnant autrement,
+\[
+  S = (1 - \varrho)(s_0 + s_1\varrho + s_2\varrho^2 + \cdots + s_n\varrho^n + \cdots),
+\]
+transposition, qui ne souffre aucune difficulté, puisqu'elle se réduit à ajouter à la somme des $n+1$ premiers termes le terme $-s_n\varrho^{n+1}$, qui s'évanouit pour $n = \infty$.\textquotedblleft
+
+\quotedblbase Voyons maintenant vers quelle limite converge $S$, lorsque la variable positive $\varepsilon = 1 - \varrho$ devient infiniment petite. Décomposons pour cela $S$ en deux parties, comprenant l'une les $n$ premiers termes et l'autre tous les termes suivants, et faisons croître $n$ à mesure que $\varepsilon$ décroît, mais assez lentement pour que la limite de $n\varepsilon$ soit zéro. La première partie
+\[
+  (1 - \varrho)(s_0 + s_1\varrho + \cdots + s_{n-1}\varrho^{n-1}),
+\]
+étant numériquement moindre que $n\varepsilon k$, converge vers zéro. Quant à la seconde
+\[
+  (1 - \varrho)(s_n\varrho^n + s_{n+1}\varrho^{n+1} + \cdots)
+\]
+on pourra lui donner la forme
+\[
+  P(1 - \varrho)(\varrho^n + \varrho^{n+1} + \cdots) = P\varrho^n = P(1 - \varepsilon)^n,
+\]
+$P$ désignant une valeur comprise entre la plus grande et la plus petite des quantités $s_n, s_{n+1}, \ldots$. Or ces dernières convergeant toutes vers la limite $A$, il en sera de même pour $P$, et comme d'un autre côté le facteur $(1 - \varepsilon)^n$, en vertu de l'hypothèse faite plus haut, converge évidemment vers l'unité, il est prouvé, que la limite de $S$, lorsque la variable positive $\varrho < 1$ s'approche indéfiniment de l'unité, est la somme même $A$ de la série considérée en premier lieu.\textquotedblleft
+
+Je ne pense pas que personne puisse songer désormais à demander de nouveaux éclaircissements.
+
+\DWRule
