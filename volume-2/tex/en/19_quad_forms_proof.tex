@@ -1,14 +1,12 @@
-\DWItemTitle{19_quad_forms_proof}{XIX}{209}{A New Proof of a Proposition Relating to the Theory of Quadratic Forms.}{By M.~G.~Lejeune Dirichlet.\\ Liouville, Journal de Mathématiques pures et appliquées, Series~II, Volume~I, 1857, pp.~273--276.}{A New Proof of a Proposition Relating to Quadratic Forms}
+\DWItemTitle{19_quad_forms_proof}{XIX}{209}{New proof of a proposition in the theory of quadratic forms.}{By Mr.~G.~Lejeune Dirichlet.\\ Liouville, Journal de Mathématiques pures et appliquées, series~II, vol.~II\Sic{26}, 1857, pp.~273--276.}{New proof of a proposition on quadratic forms}
 
 \DWRule[0.18\linewidth]
 
-\DWPage{II}{211}Since the proposition of which I wish to give a new and very simple proof belongs to a theory set forth in detail in the \emph{Disquisitiones arithmeticae} of \scn{Gauss}, I may refer to that work with respect to the terminology I shall have to make use of, and pass immediately to the object to be accomplished.
+\leavevmode \DWPage{II}{211}The proposition for which I want to give a new and very simple proof belongs to a theory set out in detail in \scn{Gauss}'s \emph{Disquisitiones arithmeticae}. I can therefore refer to that work for the terminology I will be using and go straight to what has to be done.
 
-\begin{quote}
-``Given an improper substitution $\begin{pmatrix}\alpha, & \beta \\ \gamma, & \delta\end{pmatrix}$ by which the quadratic form $(a, b, c) = f$ (whose determinant is supposed different from zero) is transformed into itself, one can always obtain a new form belonging to the same class, and for which twice the middle coefficient is a multiple of the first coefficient.''
-\end{quote}
+\begin{quote}``Given an improper substitution $\begin{pmatrix}\alpha, & \beta \\ \gamma, & \delta\end{pmatrix}$ by which the quadratic form $(a, b, c) = f$ (whose determinant is assumed nonzero) is changed into itself, we can always find another form in the same class for which twice the middle coefficient is a multiple of the first coefficient.'' \end{quote}
 
-The supposition of the statement yields immediately, besides the equation
+The assumption in the statement gives at once, in addition to the equation
 \[
   \alpha\delta - \beta\gamma = -1,
 \]
@@ -16,90 +14,90 @@ the following three:
 \begin{align*}
   a(\alpha^2 - 1) + 2b\alpha\gamma + c\gamma^2 &= 0, \\
   a\alpha\beta + 2b\alpha\delta + c\gamma\delta &= 0, \\
-  a\beta^2 + 2b\beta\delta + c(\delta^2 - 1) &= 0,
+  a\beta^2 + 2b\beta\delta + c(\delta^2 - 1) &= 0.
 \end{align*}
-of which the second has been simplified by substituting $\alpha\delta + 1$ in place of $\beta\gamma$. Taking the sum of the first two after multiplying them respectively by $-\delta$ and $\gamma$, and then the sum of the last two multiplied by $\beta$ \DWPage{II}{212}and $-\alpha$, one obtains these new equations:
+The second has been simplified by substituting $\alpha\delta + 1$ for $\beta\gamma$. Adding the first two after multiplying them by $-\delta$ and $\gamma$ in that order, and then adding the last two after multiplying them by $\beta$ \DWPage{II}{212}and $-\alpha$, we get the new equations
 \begin{align*}
   a[\alpha(\beta\gamma - \alpha\delta) + \delta] &= a(\alpha + \delta) = 0, \\
   c[\delta(\beta\gamma - \alpha\delta) + \alpha] &= c(\alpha + \delta) = 0.
 \end{align*}
-It follows from this that if $a$ and $c$ do not vanish simultaneously, one has
+It follows that if $a$ and $c$ do not both vanish, we have
 \[
   \alpha + \delta = 0.
 \]
-But this last equation equally holds in the excepted case; indeed, since in that case $b$ is different from zero, one has at the same time
+But this last equation also holds in the case we left out. For then $b$ is nonzero, and at the same time we have
 \[
-  \alpha\gamma = 0,\qquad \alpha\delta = 0,\qquad \beta\delta = 0,
+  \alpha\gamma = 0,\qquad \alpha\delta = 0,\qquad \beta\delta = 0.
 \]
-equations which are compatible with the equation
+These equations are consistent with the equation
 \[
   \alpha\delta - \beta\gamma = -1
 \]
-only insofar as one supposes simultaneously
+only if we assume simultaneously that
 \[
   \alpha = 0,\qquad \delta = 0.
 \]
-It is therefore proved that our improper substitution is always of the form
+This proves that our improper substitution is always of the form
 \[
-  \begin{pmatrix}\alpha, & \beta \\ \gamma, & -\alpha\end{pmatrix}
+  \begin{pmatrix}\alpha, & \beta \\ \gamma, & -\alpha,\end{pmatrix}
 \]
 where
 \[
   \alpha^2 + \beta\gamma = 1.
 \]
 
-Let us pause for a moment at the special case in which the third coefficient $\gamma$ of this substitution vanishes. Our equations then give
+Let us pause for a moment over the particular case in which the third coefficient $\gamma$ of this substitution vanishes. Our equations then give
 \[
   \alpha = -\delta = \pm 1,\qquad 2b = \pm a\beta.
 \]
-One sees that, in this case, the given form $f$ already enjoys the required property. One concludes from this that if $\gamma$ is not zero, everything reduces to obtaining a form equivalent to the form $f$, and transformable into itself by an improper substitution whose third coefficient vanishes.
+We see that in this case the given form $f$ already has the required property. We conclude that if $\gamma$ is nonzero, it all comes down to finding a form equivalent to the form $f$ that can be changed into itself by an improper substitution whose third coefficient vanishes.
 
-Let, to this end,
+To this end let
 \[
   \begin{pmatrix}\lambda, & \mu \\ \nu, & \varrho\end{pmatrix}
 \]
-\DWPage{II}{213}be the most general proper substitution, or, in other words, let $\lambda$, $\mu$, $\nu$, $\varrho$ be four integers subject to the sole condition
+\DWPage{II}{213}be the most general proper substitution, or in other words, let $\lambda$, $\mu$, $\nu$, $\varrho$ be four integers subject only to the condition
 \[
   \lambda\varrho - \mu\nu = 1.
 \]
-Let us call $\varphi$ the form into which $f$ is transformed when this substitution is applied to it. The inverse substitution
+Call $\varphi$ the form into which $f$ changes when we apply this substitution to it. The inverse substitution,
 \[
   \begin{pmatrix}\varrho, & -\mu \\ -\nu, & \lambda\end{pmatrix},
 \]
-which is equally proper, will transform $\varphi$ into $f$.
+which is also proper, changes $\varphi$ into $f$.
 
-This being laid down, let us compose the three substitutions
+With that settled, let us compose the three substitutions
 \[
   \begin{pmatrix}\varrho, & -\mu \\ -\nu, & \lambda\end{pmatrix}
   \begin{pmatrix}\alpha, & \beta \\ \gamma, & -\alpha\end{pmatrix}
   \begin{pmatrix}\lambda, & \mu \\ \nu, & \varrho\end{pmatrix}
 \]
-in the order in which we have just written them; since these substitutions transform, the first $\varphi$ into $f$, the second $f$ into $f$, and the third $f$ into $\varphi$, the composed substitution, which is moreover evidently improper, will transform the form $\varphi$ into itself. The question is thus reduced to making the third coefficient of our composed substitution equal to zero.
+in the order we have just written them. Since the first changes $\varphi$ into $f$, the second $f$ into $f$, and the third $f$ into $\varphi$, the composite substitution, which, moreover, is obviously improper, changes the form $\varphi$ into itself. The question therefore comes down to making the third coefficient of our composite substitution equal to zero.
 
-To obtain this coefficient, let us begin by composing the first two substitutions, and confine ourselves to writing the third and the fourth coefficients of the substitution resulting from this first composition. These coefficients being
+To find this coefficient, let us begin by composing the first two substitutions and write down only the third and fourth coefficients of the resulting substitution. These coefficients are
 \[
   \gamma\lambda - \alpha\nu,\qquad -\alpha\lambda - \beta\nu,
 \]
-there results, for the coefficient to be obtained, the expression
+so the coefficient we want is given by the expression
 \[
   (\gamma\lambda - \alpha\nu)\lambda - (\alpha\lambda + \beta\nu)\nu = \gamma\lambda^2 - 2\alpha\lambda\nu - \beta\nu^2.
 \]
-Since $\gamma$ by hypothesis is not zero, we may, before setting our expression equal to zero, multiply it by $\gamma$; we shall thus have
+Since $\gamma$ by assumption is not zero, we can multiply our expression by $\gamma$ before setting it equal to zero. This gives
 \[
   \gamma(\gamma\lambda^2 - 2\alpha\lambda\nu - \beta\nu^2) = (\gamma\lambda - \alpha\nu)^2 - (\alpha^2 + \beta\gamma)\nu^2 = (\gamma\lambda - \alpha\nu)^2 - \nu^2 = 0,
 \]
-consequently
+and consequently
 \[
-  [\gamma\lambda - (\alpha + 1)\nu][\gamma\lambda - (\alpha - 1)\nu] = 0,
+  [\gamma\lambda - (\alpha + 1)\nu][\gamma\lambda - (\alpha - 1)\nu] = 0.
 \]
-\DWPage{II}{214}and one sees that if, after reducing the ratio $\frac{\alpha \pm 1}{\gamma}$ (where the ambiguous sign is at choice) to its simplest expression $\frac{\lambda}{\nu}$, one deduces from the integers $\lambda$, $\nu$ two integers $\mu$, $\varrho$ satisfying the equation
+\DWPage{II}{214}We see that if, after reducing the ratio $\frac{\alpha \pm 1}{\gamma}$ (with either choice of sign) to its simplest form $\frac{\lambda}{\nu}$, we use the integers $\lambda$, $\nu$ to find two integers $\mu$, $\varrho$ satisfying the equation
 \[
   \lambda\varrho - \mu\nu = 1,
 \]
-the substitution $\begin{pmatrix}\lambda, & \mu \\ \nu, & \varrho\end{pmatrix}$ applied to the form $f$ will transform this form into another equivalent form $\varphi$ enjoying the required property.
+then applying the substitution $\begin{pmatrix}\lambda, & \mu \\ \nu, & \varrho\end{pmatrix}$ to the form $f$ changes it into an equivalent form $\varphi$ with the required property.
 
 \begin{flushright}
-Toul, 15~August 1857.
+Toul, August~15, 1857.
 \end{flushright}
 
 \DWRule

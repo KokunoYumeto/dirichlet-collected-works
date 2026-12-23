@@ -12,7 +12,7 @@
 \usepackage{xcolor}
 \usepackage{xurl}
 
-% Exact Volume I (Dirichlet-I-Bilingual.pdf) color palette
+% Colors as in Volume I
 \definecolor{Ink}{HTML}{182D3E}
 \definecolor{Slate}{HTML}{335767}
 \definecolor{Bronze}{HTML}{84542B}
@@ -21,7 +21,7 @@
 \definecolor{DWBronze}{HTML}{84542B}
 \definecolor{DWRuleGray}{HTML}{A8BBC0}
 
-% Exact Volume I Editorial Appendix palette
+% Colors of the appendix
 \definecolor{AppInk}{HTML}{1E3546}
 \definecolor{AppTeal}{HTML}{185964}
 \definecolor{AppRed}{HTML}{88471F}
@@ -54,7 +54,7 @@
   #1\fi\fi\fi
 }
 
-% Printed page marker: \DWPage{II}{263} -> Band I flow.tex left-margin clickable folio switch
+% Page of the print, \DWPage{II}{263}: the number in the margin, which leads to the same page in the other language
 \newcommand{\DWPage}[2]{%
   \Folio{p#2}{\DWHeadLabel}{\DWContentsTarget}{\PrintNumber{p#2}{\dw@disp@page{#2}}}%
 }
@@ -161,45 +161,16 @@
   \medskip
 }
 
-% Exact Volume I editorial typography & navigation helpers
+% Titles and links
 \newcommand{\DTitle}[2]{\noindent{\sffamily\small\color{Bronze}\textls[125]{#1}\par}\vspace{6pt}{\huge\color{Ink}#2\par}\vspace{9pt}{\color{Bronze}\hrule height .55pt}\vspace{11pt}}
 \newcommand{\DSub}[1]{\par\addvspace{11pt}\noindent{\sffamily\bfseries\color{Slate}#1\par}\nobreak}
 \newcommand{\Link}[2]{\hyperlink{#1}{\textcolor{Slate}{#2}}}
 \newcommand{\Ext}[2]{\href{#1}{\textcolor{Slate}{#2}}}
-\newcommand{\DReturn}{{\small\sffamily\Link{\DWDocNS-opening}{Title}\quad\Link{\DWDocNS-contents-a}{Papers I--XXII}\quad\Link{\DWDocNS-contents-b}{Papers XXIII--XXXXI}}}
+\newcommand{\DReturn}{{\small\sffamily\Link{\DWDocNS-opening}{Title}\quad\Link{\DWDocNS-contents-a}{Papers I--XXII}\quad\Link{\DWDocNS-contents-b}{Papers XXIII--XXXXI}\quad\Link{\DWDocNS-glossary}{Glossary}\quad\Link{\DWDocNS-misprints}{Misprints}}}
 
-% Exact Volume I Editorial Appendix sheet helpers (with auto-fit \AppSheet box)
-\newcommand{\ApGo}[2]{\hyperlink{#1}{\textcolor{AppTeal}{#2}}}
-\newcommand{\ApRule}{{\color{AppLine}\hrule height .48pt}}
-\newbox\AppSheet
-\newcommand{\ApBegin}[4]{\clearpage\thispagestyle{empty}\setlength{\parindent}{0pt}\dw@safe@target{#1}%
-  \bookmark[dest=#1,level=#2]{#3}\noindent{\small\sffamily\bfseries\color{AppRed}EDITORIAL APPENDIX\hfill #4}\par
-  \vspace{7pt}{\LARGE\color{AppInk}#3\par}\vspace{9pt}\ApRule\vspace{9pt}}
-\newcommand{\ApStart}{\setbox\AppSheet=\vbox\bgroup\hsize=\linewidth\setlength{\parindent}{0pt}\raggedright}
-\newcommand{\ApFinish}[1]{\par\egroup
-  \ifdim\dimexpr\ht\AppSheet+\dp\AppSheet\relax>\dimexpr\textheight-116pt\relax
-    \noindent\hbox to\linewidth{\hfil\resizebox*{!}{\dimexpr\textheight-116pt\relax}{\box\AppSheet}\hfil}%
-  \else\unvbox\AppSheet\fi\par\vfill\ApRule\medskip\noindent{\small\sffamily
-    \ApGo{\DWDocNS-opening}{Title}\quad
-    \ApGo{\DWDocNS-notation}{Notation}\quad
-    \ApGo{\DWDocNS-glossary}{Glossary}\quad
-    \ApGo{\DWDocNS-symbols}{Symbols}\quad
-    \ApGo{\DWDocNS-bib}{English references}\hfill\thepage\par}\clearpage}
-\newcommand{\ApCol}[2]{\parbox[t]{#1\linewidth}{\raggedright\strut#2\strut}}
-\newcommand{\ApCols}[4]{\noindent\ApCol{.345}{#1}\hfill\ApCol{.348}{#2}\hfill\ApCol{.172}{#3}\hfill\ApCol{.081}{\raggedleft#4}\par}
-\newcommand{\ApLabel}{\ApStart\fontsize{10.2}{12.4}\selectfont
-  {\sffamily\bfseries\footnotesize\color{AppInk}\ApCols{Source expression}{English rendering}{Print}{Ref.}}\vspace{4pt}\ApRule\medskip}
-\newcommand{\ApItem}[8]{\noindent\ApCols{\dw@safe@target{\DWDocNS-term-#1}\ApGo{#2}{#3}}{\ApGo{#4}{#5}}{\footnotesize #6}{\sffamily\small\ApGo{\DWDocNS-ref-#7}{[#7]}}%
-  \if\relax\detokenize{#8}\relax\else\nobreak\noindent{\footnotesize\color{AppInk}\itshape #8\par}\fi\vspace{5.5pt}}
-\newcommand{\ApSymCols}[4]{\noindent\ApCol{.095}{#1}\hfill\ApCol{.115}{#2}\hfill\ApCol{.260}{#3}\hfill\ApCol{.470}{#4}\par}
-\newcommand{\ApSymLabel}{\ApStart\fontsize{9.6}{11.8}\selectfont
-  {\sffamily\bfseries\footnotesize\color{AppInk}\ApSymCols{Paper}{Pages}{Symbol}{Local mathematical meaning}}\vspace{4pt}\ApRule\medskip}
-\newcommand{\ApSym}[5]{\noindent\ApSymCols{\footnotesize\ApGo{#1}{#2}}{\footnotesize#3}{\footnotesize #4}{\footnotesize\color{AppInk} #5}\vspace{4.5pt}}
-\newcommand{\ApBib}[4]{\par\noindent\ApCol{.082}{\dw@safe@target{\DWDocNS-ref-#1}{\sffamily\small\ApGo{\DWDocNS-term-#4}{[#1]}}}\hfill
-  \ApCol{.91}{#2\enspace\href{#3}{\textcolor{AppTeal}{\footnotesize\sffamily Source}}}\par\vspace{8.5pt}}
 \makeatother
 
-% Historical mathematical conventions matching Band I
+% Signs of the print
 \newcommand{\Dmod}[1]{\;(\mathrm{mod.}\,#1)}
 \newcommand{\Dimod}[1]{\;(\mathit{mod}\,#1)}
 \newcommand{\Dleg}[2]{\left(\frac{#1}{#2}\right)}
@@ -225,3 +196,57 @@
 \providecommand{\DWVenus}{\mbox{\raise0.2ex\hbox{\fontencoding{U}\fontfamily{wasy}\selectfont\char25}}}
 \providecommand{\DWMercury}{\DWWasy{39}}
 \providecommand{\DWMoon}{\DWWasy{36}}
+
+% Misprints of the print. The circle in the text leads to the list, the list leads back to both texts.
+\newcommand{\Ring}{\textcolor{Bronze}{\raisebox{.72ex}{\scalebox{.62}{$\circ$}}}}
+\newcommand{\Sic}[1]{\mbox{\raisebox{14pt}[0pt][0pt]{\hypertarget{\DWSidePrefix sic-#1}{}}\hyperlink{\DWDocNS-mis-#1}{\Ring}}}
+% The signature under a note of the editors: at the right end of its last line, or of a line of its own.
+\newcommand{\Sig}[1]{\unskip\nobreak\hfil\penalty50\hskip1.2em\hbox{}\nobreak\hfil#1\parfillskip=0pt\finalhyphendemerits=0\par}
+% The language whose rules divide the words at the end of a line: german, french or latin in the original texts. The English follows the format's own rules.
+\makeatletter\newcommand{\DWHyph}[1]{\ifcsname l@#1\endcsname\language\csname l@#1\endcsname\relax\lefthyphenmin=2\relax\righthyphenmin=2\relax\fi\ignorespaces}\makeatother
+% A table inside a sentence. The command only marks it for programs that compare the two languages.
+\newcommand{\DWTab}[1]{#1}
+% A line of the contents: \ConRow{unit}{number}{title}{language, year, speaker}
+\newcommand{\ConRow}[4]{\par\noindent\parbox[t]{.096\linewidth}{\strut\textcolor{Bronze}{\small #2}}%
+  \parbox[t]{.745\linewidth}{\raggedright\strut\Link{\DWDocNS-e-item-#1}{\textcolor{Ink}{#3}}\enspace{\footnotesize\color{Ink!72}#4}\strut}\hfill
+  \parbox[t]{.072\linewidth}{\raggedleft\strut\Link{\DWDocNS-o-item-#1}{\PageFor{\DWDocNS-o-item-#1}}}%
+  \parbox[t]{.08\linewidth}{\raggedleft\strut\Link{\DWDocNS-e-item-#1}{\PageFor{\DWDocNS-e-item-#1}}}\par\vskip\ConSkip}
+\newcommand{\ConHead}{\par\noindent{\sffamily\footnotesize\bfseries\makebox[.096\linewidth][l]{No.}\makebox[.745\linewidth][l]{Title}\hfill\makebox[.072\linewidth][r]{Original}\makebox[.08\linewidth][r]{English}}\par\vskip 3pt{\color{FlowRule}\hrule height .45pt}\vskip 5pt}
+\newlength{\ConSkip}\setlength{\ConSkip}{1.2pt}
+% Words in the spelling of the time that the rules for German divide wrongly.
+\AtBeginDocument{{\DWHyph{german}\hyphenation{ab-ge-theilt ab-thei-le ab-thei-len Ab-thei-lung An-theil An-theil-nah-me be-kla-gens-wer-them be-mer-kens-wer-the be-mer-kens-wer-then
+  be-mer-kens-wer-the-res be-mer-kens-wer-thes be-nei-dens-wer-then Be-stand-theil Be-stand-thei-le be-thei-ligt be-ur-thei-le be-ur-thei-len be-ur-theilt
+  be-ur-theil-ten dan-kens-wer-ther dar-ge-than dar-zu-thun de-mü-thig de-mü-thi-ger ei-gen-thüm-lich ei-gen-thüm-li-che ei-gen-thüm-li-chen
+  Ei-gen-thüm-lich-keit ein-wer-thig Ent-räths-ler er-mu-thi-gen Er-mu-thi-gung er-thei-le er-theil-te er-theil-ten er-wäh-nens-wer-the
+  Ge-gen-theil Ge-heim-raths ge-theilt Grenz-wer-the gros-sen-theils grös-sten-theils Irr-thum Irr-thu-me Irr-thü-mer
+  Kreis-thei-lung Kreis-thei-lungs-for-men Lehr-thä-tig-keit Mas-sen-ver-thei-lung Mit-ge-theilt mit-ge-theilt mit-ge-theil-ten mit-thei-le mit-thei-len
+  Mit-thei-lung Mit-thei-lun-gen mit-zu-thei-len nach-thei-li-ge noth-wen-dig noth-wen-di-ge Noth-wen-dig-keit Nä-he-rungs-wer-the nö-thi-ge
+  nö-thi-gen Po-ten-ti-al-wer-the Po-ten-ti-al-wer-then Räth-sel räth-sel-haf-te Räth-sels un-nö-thi-gen Un-ter-ab-thei-lun-gen un-ter-thä-nig-sten
+  Ur-theil Ur-thei-le Ur-theils ver-hei-ra-thet ver-mu-the ver-mu-then ver-mu-thet Ver-muth-lich Ver-mu-thung
+  ver-ra-then ver-thei-len ver-theilt ver-theil-te ver-theil-ten Ver-thei-lung Vor-theil Vor-thei-len vor-theil-haft
+  vor-theil-haf-te-sten weh-mü-thig Werth-be-stim-mung Wer-then Wer-thes werth-voll Wohl-that wohl-thä-tig wün-schens-wer-ther
+  Zah-len-wer-the Zeit-theil Zeit-thei-le zu-ge-mu-thet zwei-thei-li-gen Par-al-le-lo-gramm Par-al-le-lo-gramms Par-al-le-lo-gram-me Par-al-le-lo-gram-men
+  Grund-par-al-le-lo-gramm Grund-par-al-le-lo-gramms Par-al-lel-ebe-ne Par-al-lel-ebe-nen Co-or-di-na-ten-axen Ae-qua-to-ri-al-axen}\DWHyph{latin}\hyphenation{sa-tis-fa-ci-en-tem}}}
+
+% The appendix
+\makeatletter
+\newcommand{\ApxLink}[2]{\hyperlink{\DWDocNS-#1}{\textcolor{FlowBlue}{#2}}}
+\newcommand{\ApxHead}{\vbox{\hbox to\textwidth{\normalfont\footnotesize\sffamily\hyperlink{\DWDocNS-opening}{\color{FlowBlue}\bfseries DIRICHLET}\hspace{11pt}\textcolor{FlowInk}{Appendix}\hfil
+  \ApxLink{notation}{Notation}\enspace\ApxLink{glossary}{Glossary}\enspace\ApxLink{symbols}{Symbols}\enspace\ApxLink{misprints}{Misprints}\enspace\ApxLink{provenance}{Edition}\makebox[32pt][r]{\color{FlowInk}\thepage}}\vskip4.4pt{\color{FlowRule}\hrule height .45pt}}}
+\def\ps@appendix{\let\@oddhead\ApxHead\let\@evenhead\ApxHead\let\@oddfoot\@empty\let\@evenfoot\@empty}
+\makeatother
+\newcommand{\ApxTitle}[3]{\clearpage\hypertarget{\DWDocNS-#1}{}\bookmark[dest=\DWDocNS-#1,level=1]{#2}\noindent{\LARGE\color{Ink}#3\par}\vspace{8pt}{\color{Bronze}\hrule height .55pt}\vspace{10pt}}
+\newcommand{\PO}[1]{\Link{\DWDocNS-o-p#1}{#1}}
+\newcommand{\PE}[1]{\Link{\DWDocNS-e-p#1}{#1}}
+% glossary: \GSec{heading}, \GLine{original}{English}{page}{found in}, \GRem{remark}, \GEnd
+\newcommand{\GCols}[4]{\noindent\parbox[t]{.31\linewidth}{\raggedright\strut#1\strut}\hfill\parbox[t]{.325\linewidth}{\raggedright\strut#2\strut}\hfill\parbox[t]{.055\linewidth}{\raggedleft\strut#3\strut}\hfill\parbox[t]{.28\linewidth}{\raggedright\footnotesize\strut#4\strut}\par}
+\newcommand{\GSec}[1]{\par\addvspace{10pt}\Needspace{6\baselineskip}\noindent{\sffamily\small\bfseries\color{Bronze}#1}\par\nobreak\vskip 2pt{\color{FlowRule}\hrule height .45pt}\nobreak\vskip 4pt}
+\newcommand{\GLine}[4]{\GCols{\Link{\DWDocNS-o-p#3}{\textcolor{Ink}{#1}}}{\Link{\DWDocNS-e-p#3}{\textcolor{Ink}{#2}}}{\PO{#3}}{#4}\nobreak\vskip-1.5pt}
+\newcommand{\GRem}[1]{\noindent\hspace*{.022\linewidth}\parbox[t]{.95\linewidth}{\raggedright\footnotesize\strut\color{Ink!80}#1\strut}\par}
+\newcommand{\GEnd}{\vskip 2.6pt\goodbreak}
+% symbols: \SymPaper{number}{title}, \SymItem{pages}{symbols}{meaning}
+\newcommand{\SymPaper}[2]{\par\addvspace{10pt}\Needspace{4.6\baselineskip}\noindent{\sffamily\small\bfseries\color{Bronze}#1}\enspace{\small #2}\par\nobreak\vskip 2pt{\color{FlowRule}\hrule height .45pt}\nobreak\vskip 4pt}
+\newcommand{\SymItem}[3]{\noindent\parbox[t]{.13\linewidth}{\raggedright\footnotesize\strut#1\strut}\hfill\parbox[t]{.25\linewidth}{\raggedright\small\strut#2\strut}\hfill\parbox[t]{.59\linewidth}{\raggedright\small\strut#3\strut}\par\vskip 2.2pt\goodbreak}
+% misprints: \MisUnit{number}{title}, \MisItem{n}{page}{target of the English}{print}{meant}{reason}
+\newcommand{\MisCols}[5]{\noindent\parbox[t]{.04\linewidth}{\raggedright\small\sffamily\leavevmode\strut\textcolor{Bronze}{#1}}\hfill\parbox[t]{.055\linewidth}{\raggedright\small\sffamily\strut#2}\hfill\parbox[t]{.25\linewidth}{\raggedright\small\strut#3\strut}\hfill\parbox[t]{.25\linewidth}{\raggedright\small\strut#4\strut}\hfill\parbox[t]{.345\linewidth}{\raggedright\footnotesize\strut#5\strut}\par}
+\newcommand{\MisItem}[6]{\MisCols{\raisebox{12pt}[0pt][0pt]{\hypertarget{\DWDocNS-mis-#1}{}}#1}{#2}{\Link{\DWDocNS-o-sic-#1}{#4}}{\Link{\DWDocNS-#3}{#5}}{#6}\vskip 3pt\goodbreak}

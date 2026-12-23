@@ -1,7 +1,8 @@
+% G. Lejeune Dirichlet, Works, Volume II. Compile main.tex with pdfLaTeX until the references settle.
 \documentclass[11pt,leqno]{article}
 \usepackage[a4paper,left=23mm,right=23mm,top=23mm,bottom=22mm]{geometry}
 \input{dirichlet2_macros.tex}
-\usepackage[unicode,bookmarksopen=true,bookmarksnumbered=false,hidelinks,plainpages=false,pdfpagelabels,hypertexnames=false,hyperfootnotes=false,pageanchor=false,pdfpagemode=UseOutlines,bookmarksopenlevel=0]{hyperref}
+\usepackage[unicode,bookmarksopen=true,bookmarksnumbered=false,colorlinks=true,linkcolor=Slate,urlcolor=Slate,plainpages=false,pdfpagelabels,hypertexnames=false,hyperfootnotes=false,pageanchor=false,pdfpagemode=UseOutlines,bookmarksopenlevel=0]{hyperref}
 \usepackage{bookmark}
 \renewcommand{\DWDocNS}{dirichlet-werke-II-bi}
 \ExplSyntaxOn
@@ -14,7 +15,7 @@
 \makeatother
 \ExplSyntaxOff
 \hypersetup{pdftitle={G. Lejeune Dirichlet, Works, Volume II (1897). AI-transcribed original German, French and Latin texts with an English AI translation},
-pdfsubject={Papers I to XXXXI, Correspondence and Errata. Originally edited by Leopold Kronecker and continued by Lazarus Fuchs. Generated under the coordination of Floris Alderliefste.},
+pdfsubject={Papers I to XXXXI, correspondence and errata. Edited by Leopold Kronecker, continued by Lazarus Fuchs. Generated under the coordination of Floris Alderliefste.},
 pdfauthor={G. Lejeune Dirichlet},pdfcreator={pdfLaTeX},pdfdisplaydoctitle=true,pdfstartview=FitH}
 \pdfinfoomitdate=1
 \pdftrailerid{}
@@ -35,6 +36,7 @@ pdfauthor={G. Lejeune Dirichlet},pdfcreator={pdfLaTeX},pdfdisplaydoctitle=true,p
 \DWBilingualtrue
 \renewcommand*{\HyperDestNameFilter}[1]{\ifnum\pdfmatch{^Doc-Start}{#1}>0 \DWDocNS-\fi#1}
 \begin{document}
+\frenchspacing
 
 \input{edition.tex}
 \ReadBegin{23}%

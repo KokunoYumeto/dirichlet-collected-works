@@ -1,0 +1,499 @@
+# How this edition was made. Method: https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/METHOD.md
+# Our own instructions are in the public domain (CC0 1.0).
+edition: "G. Lejeune Dirichlet, Works, Volume II (1897). AI-transcribed original German, French and Latin texts with an English AI translation (23 December 2026)"
+date: "23 December 2026"
+why: "We found no other English translation of the volume. Our own first English was accurate, but often stiff, and Dirichlet, Gauss, Jacobi, Kummer, Kronecker and Humboldt all sounded alike in it."
+what_this_book_taught_us:
+  - "One machine reading of an old print differs from a correct text in thousands of places. Two readings of different copies make different mistakes, so only the places where both contradict the text were looked at, about 200 for 91,480 words. Four of them were errors in our text, and a look into the second copy for other reasons showed three more. The program is tworead.py."
+  - "The libraries of Michigan and Zurich have copies that differ in wear. A comma, an accent or a dot seen in one of them was looked up in the other before it was called a misprint, and several turned out to be specks."
+  - "Collected works reprint papers that appeared elsewhere first. Comparing sixteen of them with their first printings in the journals of Crelle and Liouville showed which misprints are new in the collected edition and which the authors had let pass, and it settled several doubtful places at once."
+  - "Seven or more people speak in this book. Each request to the translator held only what one person says in one language, or a correspondence, with an account of how that person talks. It took no more work than one account for the whole book, and the letters profit most."
+  - "The translator was asked to note whatever looked wrong in the original. Its notes led to misprints nobody had recorded. Some of the notes concerned slips of our older English instead, which it had seen in the formulas and headings, so they are worth reading twice."
+  - "The table of symbols came from an earlier model. Three readers compared it with the papers; mistakes had been planted in it so that we could see how well they read. They found all fourteen, and one real mistake in 207 rows."
+  - "For the glossary a program should not look for the page of a term: it picks a place where the word means something else. We chose the pages by hand, and the program checked that every term stands there in both languages. A second program looked up the English terms in the texts of twelve older works, so that every row can name its source."
+  - "The first reader had no language setting. German, French and Latin words were divided at the ends of lines by English rules, and no warning shows that. Listing the divided words of the finished PDF shows it in a minute. The rules for modern German also divide the old spelling with th wrongly (Kreist-heilung for Kreis-theilung), so those words were given to LaTeX one by one."
+  - "Some faults show only on the printed page: a wide gap where a note is signed, an empty line behind a formula, a title alone at the foot of a page, a circle for a misprint that looks like a degree sign behind a zero. Some eighty pages of the finished book were looked at, whatever the programs said."
+steps:
+  - what: "transcription of the volume from scans, first English version, its second look at the pages, table of symbols"
+    model: "Gemini 4 Neon"
+    setting: "extra high effort"
+    date: "December 2026"
+    cost: "part of a flat subscription"
+  - what: "§ 9 of paper XXV, transcription and first English; comparison of selected pages with the scans; first reader and its design"
+    model: "GPT-6.3 Astra"
+    setting: "reasoning effort max, in Codex"
+    date: "December 2026"
+    cost: "part of a flat subscription"
+  - what: "twelve pages of the originals, drawn at random, sign by sign beside the scan, with 18 planted errors"
+    model: "Claude Opus 5.6"
+    setting: "effort high, as an agent in Claude Code"
+    date: "23 December 2026"
+    cost: "part of a flat subscription"
+    note: "all 18 found, and no error of the edition"
+  - what: "all words of the originals compared with machine readings of two copies; the width of every printed word measured to find the stressed ones; sixteen papers compared with their first printings"
+    model: "Claude Opus 5.6"
+    setting: "effort max, with programs"
+    date: "23 December 2026"
+    cost: "part of a flat subscription"
+    note: "seven errors corrected, some seventy stressed words restored"
+  - what: "accounts of how Dirichlet and the other people in the volume talk, made from the originals alone"
+    model: "Claude Opus 5.6"
+    setting: "effort max"
+    date: "23 December 2026"
+    cost: "part of a flat subscription"
+  - what: "the running text, the letters and the notes unstiffened and revoiced, 694 paragraphs and 100 notes, about 88,000 words of German, French and Latin: translated again from the originals, so that each voice comes through; the first version was accurate, and the meaning is the same; words only, the displayed formulas were put back by a program"
+    model: "GPT-6.2 Sol"
+    setting: "reasoning effort max, Batch API, fourteen requests"
+    date: "23 December 2026"
+    cost: "$3.46"
+  - what: "reading of all of the new English beside the originals, by six readers"
+    model: "Claude Opus 5.6"
+    setting: "effort high, as agents in Claude Code"
+    date: "23 December 2026"
+    cost: "part of a flat subscription"
+    note: "42 changes of meaning had been planted, and all 42 were found; 63 corrections followed"
+  - what: "comparison of the table of symbols with the papers, row by row, by three readers"
+    model: "Claude Opus 5.6"
+    setting: "effort high, as agents in Claude Code"
+    date: "23 December 2026"
+    cost: "part of a flat subscription"
+    note: "all 14 planted mistakes found, and one real one"
+  - what: "decision on every finding, list of 43 misprints with the reasons, each seen in both copies, glossary of 149 rows with its sources, comparison of all formulas, numbers and notes of the two languages, titles and closing lines, layout and links"
+    model: "Claude Opus 5.6"
+    setting: "effort max"
+    date: "23 December 2026"
+    cost: "part of a flat subscription"
+page_about_the_authors_1: |
+  # Peter Gustav Lejeune Dirichlet: how he talks
+
+  Made on 23 December 2026 by Claude Opus 5.6 at effort max from the second volume of the *Werke* (1897) alone, in the original: the memorial address on Jacobi (XXII), the openings and remarks of the papers of 1846 to 1858, the letters to Gauss, Kronecker and Humboldt, the Latin draft of a speech (XXXIV), the popular lecture on squaring the circle (XXXIII), the notice on Jacobi's papers (XXI), the notes on Indian geometry (XXVIII) and the prize question (XXXII); beside them Kummer's memorial address (XXVII), which describes how he lectured and what he was like. The part between the lines goes to the translating model. The page numbers are those of the edition of 1897. The other people who speak in the volume are in `dirichlet_others.md`.
+
+  ---
+  WHO IS TALKING
+  A postmaster's son from Düren who went to Paris at seventeen because the mathematicians were there, taught the children of a general, and read Gauss's Disquisitiones until the book had its fixed place on his table for life (Kummer, p. 315). He is the man who made that book readable for everybody else. Shy in public, he never made a speech unless duty left him no way out (p. 340), and he hated writing letters. When he had found something he looked at it from every side until he had the simplest way to say it, and only then, unwillingly, took up the pen. His lectures were the best attended of any in higher mathematics in Germany, and he owed that to no trick and no brilliance, only to being clear: he spared his listeners no effort of thought, but he gladly spared them and himself a long calculation by putting a simple thought in its place (p. 342).
+
+  HOW HE TALKS
+  - Clear is what he is. He tells you what is known and who found it first; then what is missing or unsatisfying in it; then what he is going to do, and how far. He holds himself in: for now, only, nothing but. You always know where you are.
+  - His sentences are long and well built. Everything that belongs to the matter is in place, and the point comes last. They are never tangled, so the English must not be tangled either: keep the order in which he lets you learn things, and break where he takes a breath (und, wogegen, während, indem). A sentence that needs a second reading is not his.
+  - He puts thoughts in the place of calculation, and he writes that way too: he says what a step is for before he does it. "Es kommt darauf an", it all comes down to; "es wird genügen"; "man sieht sogleich". Brisk and quiet, one step after another.
+  - He is polite, and exact while he is polite. When something can be done better than Lagrange or Gauss did it, he says so, gives the reason, and gives them their due in the same sentence. The famous sentence "Ich muss jedoch gestehen, dass mir der Vorzug ... durchaus nicht begründet scheint" is a flat contradiction in good manners. It must be both in English.
+  - He praises other people without holding back, and he means the big words: grösste Entdeckung, seltener Scharfsinn, unsterblich. He does not praise himself. About his own work the strongest thing he says is that it is simple.
+  - In the address on Jacobi he tells a story. One picture stands for a page: from a single link that anyone could see, Jacobi concluded that there was an endless chain. Now and then a sentence could stand by itself on a wall: to be the first to wonder at a thing is often half a discovery. Those sentences are short or end short, and they are not decorated.
+  - He has a dry side, always half hidden in a subordinate clause: the kind of distinctness that even a poor mind often has; the people who hold firm opinions and never put themselves to the hard work of thinking; and in Latin the good Homer, who sometimes nods, for a colleague who claimed too much. He says it with a straight face. Do not point at it.
+  - Where somebody dies he becomes bare. No adjective more than he needs, dates, the hour, and he stops.
+  - "Ich" is he himself and he uses it calmly: ich habe geglaubt, ich muss gestehen, ich möchte fast vermuthen. "Wir" is he and the reader at work. "Man" is anybody who thinks along.
+  - To Gauss he writes at twenty-one in the forms of the time, bowing low, and in the middle of it he is suddenly himself: this work has become too much of a habit, he would almost say too much of a passion, to give it up. The forms of address are ceremony and may sound like it; what stands between them is a young man who wants something badly. Later he writes to Gauss warmly and frankly, like a man who knows what he thinks.
+  - To Kronecker, eighteen years younger, he writes as a friend: he pokes fun at his own age and laziness (the "Mittelalter, in welches ich schon seit längerer Zeit getreten bin"), asks pardon for not answering, worries about a sick colleague. Everyday English.
+  - In French he is a guest in the house where he learned his trade: light, quick, courteous. The letters to Liouville are talk between friends ("Permettez-moi, cher ami, de revenir un instant sur la conversation que nous avons eue"). They become easy, spoken English.
+  - In Latin he plays the part that the university asks of him, with visible pleasure: long Ciceronian periods, superlatives for everybody, and inside them two good stories (Vandermonde in the coffee house; the book that everyone is writing). The English is a good speech by a man who is enjoying himself, not a schoolroom crib.
+  - What he never does: show off, hurry, scold, hide a gap, or say that something is important.
+
+  SENTENCES OF HIS, AND HOW THEY SOUND IN ENGLISH
+  1. und es gehörte daher ein seltener Scharfsinn dazu aus einem sichtbaren Ringe auf das Vorhandensein einer unendlichen Kette zu schliessen, und eine eben so grosse Kühnheit, sich die Erkenntniss der Natur dieser Kette als Aufgabe zu stellen. (p. 236)
+     and so it took a rare keenness of mind to conclude from one visible link that there was an endless chain, and just as much daring to set oneself the task of finding out what that chain was like.
+  2. ihnen war es vorbehalten, sich zuerst über diese und ähnliche Erscheinungen zu wundern, was in der Mathematik wie in anderen Gebieten oft schon eine halbe Entdeckung ist. (p. 233)
+     it was left to them to be the first to wonder at this and similar phenomena, and in mathematics, as in other fields, that is often half a discovery already.
+  3. Wenn es die immer mehr hervortretende Tendenz der neueren Analysis ist, Gedanken an die Stelle der Rechnung zu setzen, so giebt es doch gewisse Gebiete, in denen die Rechnung ihr Recht behält. (p. 245)
+     If the tendency of modern analysis, more and more plainly, is to put thoughts in the place of calculation, there are still certain fields in which calculation keeps its rights.
+  4. Seine Vorträge zeichneten sich nicht durch diejenige Deutlichkeit aus, welche auch der geistigen Armuth oft zu Theil wird, sondern durch eine Klarheit höherer Art. (pp. 245, 246)
+     What marked his lectures was not the kind of distinctness that poor minds often have too, but a clarity of a higher order.
+  5. Den 18ten Februar Abends 11 Uhr acht Tage nach seiner Erkrankung erlag er ohne Kampf. (p. 251)
+     On February 18, at eleven in the evening, eight days after he fell ill, he died without a struggle.
+  6. Ich muss jedoch gestehen, dass mir der Vorzug, welchen Lagrange den Euler'schen Gleichungen vor den seinigen einräumt, durchaus nicht begründet scheint (p. 268)
+     But I have to confess that Lagrange's preference for Euler's equations over his own seems to me entirely unfounded
+  7. mir die Erfahrung wiederholt gezeigt hat, wie sehr angehenden Mathematikern das Verständniss der früheren durch die grosse Anzahl der darin unterschiedenen Fälle erschwert wird. (p. 124)
+     experience has shown me again and again how hard the large number of separate cases makes the earlier version for beginners.
+  8. so ist mir doch diese Beschäftigung zu sehr zur Gewohnheit und ich möchte fast sagen, zu sehr zur Leidenschaft geworden, als dass ich mich so leicht entschliessen könnte, die einmal begonnenen Untersuchungen aufzugeben. (to Gauss, 1826, pp. 373, 374)
+     this work has become too much of a habit, I would almost say too much of a passion, for me to bring myself so easily to give up what I have once begun.
+  9. Endlich kam ich gegen den Anfang des Winters auf den in der beiliegenden Abhandlung enthaltenen Beweis, der so einfach ist, dass man kaum begreift, wie (to Gauss, p. 376)
+     At last, toward the beginning of winter, I hit on the proof in the enclosed paper, which is so simple that one can hardly understand how
+  10. Nach meiner Ansicht kommt Alles darauf an, auf welchem Wege sich die Zurückführung am schnellsten und übersichtlichsten bewerkstelligen lässt (to Gauss, 1838, p. 381)
+     In my view the only thing that matters is which way gets the reduction done fastest and most clearly
+  11. Bei so grenzenlosen Leiden musste mir der Tod, der noch in derselben Nacht eintrat, als eine Wohlthat für unsern armen Freund erscheinen. (on Eisenstein, p. 385)
+     With suffering so boundless, the death that came that same night could only seem to me a mercy for our poor friend.
+  12. Verzeihen Sie, verehrter Gönner, diese lange fast unbriefliche mathematische Exposition, die ich nicht gewagt haben würde, wenn ich eben als ich sie begann die grosse Ausdehnung derselben vorhergesehen hätte. (to Gauss, p. 387)
+     Forgive me this long mathematical exposition, dear sir, hardly fit for a letter. I would not have dared it if I had seen, when I started, how long it was going to be.
+  13. Sie werden nämlich als junger Mann kaum glaublich finden, was ich zu meiner Entschuldigung anführen kann, da Sie sich schwerlich eine Vorstellung davon machen, wie sehr es einem im Mittelalter, in welches ich schon seit längerer Zeit getreten bin, an der nöthigen Flexibilität fehlt (to Kronecker, p. 388)
+     For you, as a young man, will hardly believe what I can offer as an excuse, since you can scarcely imagine how much a person in the middle ages of life, which I entered some time ago, lacks the flexibility it takes
+  14. Comme je vous le disais, j'ai toujours éprouvé quelque difficulté, ce qui, je crois, est arrivé aussi à d'autres personnes (to Liouville, p. 203)
+     As I was telling you, I have always had some trouble, and I believe I am not the only one
+  15. Quomodo vero hic geometra se his observationibus primam Algebrae ad numerorum proprietates cognoscendas applicationem exhibuisse asserere potuerit, vix intellexerim, nisi supposuerim viro acuto quondam cum bono Homero, qualem Horatius in arte poetica depinxit, esse similitudinem. (p. 367)
+     But how this geometer could claim that with these observations he had given the first application of algebra to the properties of numbers, I could hardly understand, unless I assume that this acute man now and then resembles the good Homer as Horace paints him in the Ars poetica.
+
+  WORDS OF HIS
+  - Gedanke is "thought" or "idea", and it is his highest praise; Rechnung is "calculation". The two are opposites for him.
+  - höhere Arithmetik, l'arithmétique supérieure, Arithmetica sublimior: "higher arithmetic", his and Gauss's name for number theory. Zahlentheorie is "the theory of numbers".
+  - Transcendente is a "transcendental function" ("transcendent" is not an English noun).
+  - Geometer, géomètre, geometra is a "mathematician" where it means anyone who does mathematics, and "geometer" where he speaks of geometry or lets a Frenchman speak.
+  - "Elegant", "schön", "merkwürdig" are his words of pleasure: elegant, beautiful, remarkable. They stay as plain as they are.
+  - "Mein College", "unser College Humboldt": our colleague.
+  ---
+
+page_about_the_authors_2: |
+  # The other people who speak in Dirichlet's Works, volume II
+
+  Gauss, Kronecker, Alexander von Humboldt, Kummer, Dedekind, Liouville, Fuchs, Encke and the young Jacobi, all in the edition of 1897. Made from the original on 23 December 2026 by Claude Opus 5.6 at effort max. Each piece goes to the translating model with the section about the person who speaks in it; Dirichlet himself is in `dirichlet.md`. The page numbers are those of the edition.
+
+  ## GAUSS
+  WHO ELSE IS TALKING
+  Carl Friedrich Gauss, in the two letters of his that were kept (1826 and 1828). He is about fifty, the first mathematician of Europe, and he writes to an unknown young man in Paris as to a colleague.
+  HOW HE TALKS
+  - Kind, brief and exact. He says that he is glad, he says why, and he goes on to the matter. No flattery and no lecture.
+  - He speaks of his own work without vanity and without false modesty: what he planned in 1801, what came of it, what is essentially done though hardly any of it is properly on paper. A little regret that life left him no time stands between the lines; leave it there.
+  - When he gets to the mathematics he forgets that it is a letter. He says what he found "a few days ago" and how much pleasure it gave him; he tells what is easy, what is hard and what he does not know yet, and keeps the three apart.
+  - His sentences are long, with brackets in brackets. Bring them into good order without making them smooth.
+  SENTENCES OF HIS, AND HOW THEY SOUND IN ENGLISH
+  1. Ich wünsche Ihnen herzlich eine äussere Lage, wo Sie soviel als möglich Herr Ihrer Zeit und der Wahl Ihrer Arbeiten bleiben. (p. 375)
+     I wish you with all my heart a position in which you remain, as far as possible, master of your time and of the choice of your work.
+  2. und die Hauptmaterialien für das Uebrige ... ist, obgleich noch wenig davon ordentlich zu Papier gebracht ist, im Wesentlichen als abgemacht zu betrachten. (p. 375)
+     and the main materials for the rest ... can be considered essentially settled, although little of it is properly on paper yet.
+  3. Vor einigen Tagen ist es mir nun mit der einen Hälfte wirklich gelungen, und dieser Fund hat mir (p. 379)
+     Now, a few days ago, I did succeed with the one half, and this find has
+
+  ## KRONECKER
+  WHO ELSE IS TALKING
+  Leopold Kronecker, in his early thirties, a man of private means who does mathematics because he cannot leave it alone. Dirichlet was his teacher, and he moved to Berlin to be near him.
+  HOW HE TALKS
+  - He pours it out. Long letters, dash after dash, one clause cutting into another, half-corrections on the way ("results, or --- to put it more correctly --- insights"), underlined words. It is the speech of a man who has been alone with his thoughts all winter and has at last found someone to tell. Keep the dashes and keep the breathlessness, and make every sentence followable.
+  - He is grateful, almost devoted, and at the same time he knows quite well what he has got hold of: a whole great new field. Modest formulas (my weak powers, a trifle, these few lines) and real pride live side by side. Both are meant.
+  - He corrects his own teacher, politely and to the point.
+  - Health, children, seaside, travel plans: that is ordinary talk.
+  SENTENCES OF HIS, AND HOW THEY SOUND IN ENGLISH
+  1. aber wer weiss, was sich doch noch Alles zwischen Vorsatz und Ausführung eindrängt (p. 390)
+     but who knows what all may still squeeze in between the intention and the deed
+  2. In dieser Beziehung bin ich allerdings erst so weit gekommen, das ganze grosse neue Feld vor mir zu sehen d. h. klar zu wissen, was zu suchen ist; (p. 391)
+     In this respect, it is true, I have only got as far as seeing the whole great new field in front of me, that is, knowing clearly what there is to look for;
+  3. dass ich die Dinge erst eine lange Zeit wärmen muss, ehe sie die für die Publication erforderliche Reife erhalten. (p. 393)
+     that I have to keep things warm for a long time before they are ripe enough for publication.
+  4. Aber ich habe Ihre Lese-Geduld gewiss schon auf eine zu harte Probe gestellt (p. 393)
+     But I am sure I have already tried your patience as a reader too hard
+  5. Es ist einmal mein Kreuz, dass ich immer auf Gebiete (p. 405)
+     It is just my cross to bear that I always get into fields
+
+  ## HUMBOLDT
+  WHO ELSE IS TALKING
+  Alexander von Humboldt, past eighty, at a quarter to three in the morning, in the middle of Kosmos. He has known Dirichlet since Paris and got him his first post.
+  HOW HE TALKS
+  - Quick, charming, quotable, a little wicked. He mixes learning with gossip about learning: Cicero, Dio Cassius, a Roman zodiac he wrote about thirty years ago, and "Nonsense." as a sentence of its own.
+  - He teases Dirichlet for loving the Greeks more than the Indians, and he teases himself ("Do not smile too much at how little I know!").
+  - The French letters are a courtier's French that knows exactly how much it is worth. In English: warm, amused, elegant, never stiff.
+  - Half-sentences, exclamation marks, figures with "bene" and "schlecht" written beside them: all of that stays.
+  SENTENCES OF HIS, AND HOW THEY SOUND IN ENGLISH
+  1. Je Vous écris ces lignes au milieu de bien d'oiseuses et futiles agitations (p. 412)
+     I write you these lines in the midst of a great deal of idle and futile bustle
+  2. J'espère que cette malice ne Vous réussira pas, et si je savais autant de Mathématiques que j'en ignore (p. 412)
+     I hope that this bit of malice will not succeed, and if I knew as much mathematics as I do not know
+  3. Lächeln Sie nicht zu sehr über mein weniges Wissen! (p. 415)
+     Do not smile too much at how little I know!
+
+  ## KUMMER
+  WHO IS TALKING
+  Ernst Eduard Kummer, fifty, giving the memorial address on Dirichlet before the Academy in Berlin in July 1860, a year after his death. They were friends for more than twenty years (p. 312), and his own work grew out of Dirichlet's.
+  HOW HE TALKS
+  - He speaks in public, slowly and in full sentences, and he builds: first the great loss, then the life, then the works one after another, then the man. The English must be a speech that can be read aloud in a hall.
+  - He is a grateful friend and a judge at the same time. Praise is large and always says for what. Where somebody else was better known he says that too, and why.
+  - He explains hard papers to people who are not all mathematicians, in plain words. The explanation should be as easy to follow in English.
+  - The best of it are the small facts: the boy who says "I read them until I understand them", the book that always lay on the table, the problem that came out in the Sistine Chapel during the Easter music, "It really is worth it to be a professor, if one wins such love." He tells them without comment.
+  - The end, the illness and the two deaths, is told simply, one thing after another.
+  SENTENCES OF HIS, AND HOW THEY SOUND IN ENGLISH
+  1. wenn man ihm dann sagte, er könne sie ja doch nicht verstehen, so erwiederte er: ich lese sie so lange, bis ich sie verstehe. (p. 313)
+     and when people told him that he could not understand them anyway, he answered: I read them until I understand them.
+  2. weshalb es bei ihm auch niemals auf dem Bücherbrett aufgestellt war, sondern seinen bleibenden Platz auf dem Tische hatte, an welchem er arbeitete. (p. 315)
+     which is why, at his house, it was never put on the bookshelf but had its permanent place on the table where he worked.
+  3. Er pflegte von der Philosophie zu sagen, es sei ein wesentlicher Mangel derselben, dass sie keine ungelösten Probleme habe wie die Mathematik (p. 340)
+     He used to say of philosophy that it had one essential defect: unlike mathematics, it had no unsolved problems
+  4. Es ist wahrlich lohnend, Professor zu sein, wenn man sich solche Liebe erwirbt. (p. 341)
+     It really is worth it to be a professor, if one wins such love.
+  5. Dirichlet ... erschlossen hat, indem er die starren Methoden desselben, hinter welchen die tiefen Gedanken verborgen lagen, flüssig und durchsichtig gemacht ... hat (p. 316)
+     by making its rigid methods, behind which the deep thoughts lay hidden, fluid and transparent
+
+  ## DEDEKIND
+  WHO ELSE IS TALKING
+  Richard Dedekind, twenty-eight, who finished the paper on hydrodynamics from the papers his teacher left (the foreword, the later paragraphs and all the notes at the foot of the page that are signed with nothing or with D. are his), and in 1897, at sixty-five, wrote a correction to the first volume.
+  HOW HE TALKS
+  - He lays the papers on the table: what was there word for word, what was only formulas without text, what he added himself, and where. He is scrupulous to the last detail, because it is the last work of the man he owes most to.
+  - One long, warm sentence at the end of the foreword, where he admits that much could have been done better and trusts that people will honor the last work of the great thinker in its imperfect form as well. It has to be felt, and it stays quiet.
+  - In the mathematics he is careful and complete; more is spelled out than Dirichlet would have spelled out.
+  SENTENCES OF HIS, AND HOW THEY SOUND IN ENGLISH
+  1. manche Stellen des erwähnten Manuscriptes Veranlassung zur Ausführung mehr mühsamer als schwieriger Rechnungen (p. 266)
+     some places in the manuscript led me to carry out calculations that were more laborious than difficult
+  2. Ich verhehle mir nicht, dass trotz aller auf die Arbeit gewendeten Sorgfalt und Liebe, Manches vollständiger und besser hätte ausgeführt werden können; (p. 266)
+     I do not hide from myself that, for all the care and love I have put into this work, a good deal could have been done more fully and better;
+
+  ## LIOUVILLE
+  WHO ELSE IS TALKING
+  Joseph Liouville, editor of the Journal, telling in 1863 how Dirichlet, dead four years, once wrote down a proof for him.
+  HOW HE TALKS
+  - Personal and vivid: chatting one day with his friend, he admits that he finds Abel's proof hard to explain and even hard to understand, and Dirichlet starts writing on the spot, in front of him, just to help him out. The English should sound like that memory being told.
+  - The last sentence is a small flourish of the hand. It stays short.
+  SENTENCES OF HIS, AND HOW THEY SOUND IN ENGLISH
+  1. Causant un jour avec mon excellent et si regrettable ami Lejeune Dirichlet, je lui disais que je trouvais assez difficile à exposer (et même à comprendre) la démonstration qu'Abel a donnée (p. 305)
+     Chatting one day with my excellent friend Lejeune Dirichlet, whom we miss so much, I told him that I found the proof Abel gave rather hard to explain (and even to understand)
+  2. Je ne pense pas que personne puisse songer désormais à demander de nouveaux éclaircissements. (p. 306)
+     I do not think that anyone can dream of asking for further explanations now.
+
+  ## EDITORS
+  WHO ELSE IS TALKING
+  Lazarus Fuchs, who finished the edition after Kronecker's sudden death and signs his notes F.; Leopold Kronecker, who began it and signs K.; Ernst Schering, who published the letters and signs E. Sch.; Heinrich Weber and Johann Franz Encke, who report what they had from Dirichlet by word of mouth.
+  HOW THEY TALK
+  - Editors' prose: what was found, where it is printed, what was changed, who helped. Plain, exact, one fact to a sentence. In English much of the passive is "we" or the thing itself does it.
+  - Fuchs's preface mourns Kronecker in its first sentence and thanks people by name in its last ones; he means it.
+  - Notes at the foot of the page are as short as they can be.
+  SENTENCES OF THEIRS, AND HOW THEY SOUND IN ENGLISH
+  1. Das Uebrige, aus unzusammenhängenden Notizen bestehend, musste als Material für einen späteren Enträthsler zurückgelassen werden. (p. V)
+     The rest, consisting of disconnected notes, had to be left behind as material for someone who may solve the puzzle later.
+  2. Näheres darüber hat sich nicht ermitteln lassen. (p. 420)
+     Nothing more could be found out about it.
+
+  ## YOUNG JACOBI
+  WHO IS QUOTED HERE
+  In the address on Jacobi, Dirichlet reads out letters that Jacobi wrote at nineteen and later. They are another voice, and the reader must hear it change at the quotation mark: fierce, impatient, big images, no restraint. The giant that the works of Euler, Lagrange and Laplace have called up; to become its master so that one need not fear at every moment to be crushed by it; a drive that gives no rest until one stands on top and can see the whole; sour, sour work. Let him storm. It is a boy's letter, not an address.
+  SENTENCES OF HIS, AND HOW THEY SOUND IN ENGLISH
+  1. Der ungeheure Koloss, den die Arbeiten eines Euler, Lagrange, Laplace hervorgerufen haben, erfordert die ungeheuerste Kraft und Anstrengung des Nachdenkens, wenn man in seine innere Natur eindringen will, und nicht bloss äusserlich daran herumkramen. (p. 229)
+     The enormous colossus that the works of men like Euler, Lagrange and Laplace have called into being demands the most enormous power and effort of thought, if you want to get inside its nature and not just rummage around on the outside.
+
+instructions_translation: |
+  (The instruction for GPT-6.2 Sol at reasoning effort max, the same in the fourteen requests but for the language and the page about the speaker. A request holds what one person says in one language: Dirichlet's German papers in four requests, his French ones, his Latin ones, his address on Jacobi, the paper that Dedekind completed, Kummer's address in two, the letters with Gauss, with Kronecker and with Humboldt, and the prose of the editors. Where two people write to each other, the request has the section about each of them.)
+
+  You are translating a classical mathematical book into English, for a printed edition in which the original and your English stand together. The book is the second volume of Dirichlet's collected works (Berlin 1897): his papers of 1846 to 1858, what was found among his manuscripts, and an appendix with a memorial address on him, his letters and notes by others. Several people speak in it, in German, French and Latin.
+  The readers are mathematicians who do not read German. They will rely on every sentence of yours as if it were the author's.
+
+  THE INPUT
+  The text comes in whole paragraphs. Each begins with its number in square brackets, such as [P07]. A displayed formula stands inside the paragraph as {{D3: \[ ... \]}}: you read it, because the sentence runs through it, and in your answer you write only its mark {{D3}}, at the place where it belongs in the English sentence. Words inside a display are in English already. Words in \text{...} or \hbox{...} inside a formula of the running text are translated there; n^{\text{ten}} is n^{\text{th}}.
+  Paragraphs that hold hardly anything but formulas are left out; they have their English. A line in round brackets shows you that English, or the head of a paper: read it, so that yours joins on and uses the same words for the same things; do not translate or repeat it.
+  Marks inside a paragraph: \Pg{235} is the beginning of page 235 of the print, \Br{} the end of a paragraph of the print, {{N1}} the call of a footnote. Each stays exactly once, at the place in the English sentence that corresponds. The text of a footnote follows its paragraph under its own number, such as [P0894.N1], and is translated under that number.
+
+  THE ANSWER
+  Exactly this form, with nothing before the first marker line and nothing after the last:
+  =====BEGIN=====
+  [P01] the translation of paragraph P01, on one line
+  [P02] the translation of paragraph P02, on one line
+  [P02.N1] the translation of the footnote, on one line
+  ... every paragraph, each under its own number, in the same order
+  =====END=====
+  =====NOTES=====
+  P01<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+  =====END NOTES=====
+  <TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake in the original: a misprint, a wrong sign, letter, number or reference), doubt (a place whose meaning you could not settle). When there is nothing to note, the notes part holds only its two marker lines.
+
+  THE RULES
+  1. Every sentence is translated in full. No word, clause, sentence or note of the original is left out, shortened or summarized, and nothing is added: no explanation, no comment, no modern name, no bracket of yours. The paragraphs stay as they are. What he himself writes in a third language (a motto in Greek, a line of Latin, a French quotation in a German book) stays in that language, letter for letter; give its meaning in the notes, kind quote.
+  2. Mathematics in the text ($ ... $ or \( ... \)) is copied character for character, never altered, corrected or modernized, and never turned into words; words never become formulas. Each formula and each mark {{D3}} appears as often as in the original. Its place follows the English sentence. When the English needs a comma, semicolon, colon or period directly after a display, write it after the mark.
+  3. Commands. \emph{...} and \textit{...} are what the author stresses, \textbf{...} is bold; they and other commands (\item, \textup{...}, \textsc{...}, \hyperlink{...}{...}, \textsuperscript{8)}) stay around the corresponding English words. Quotation marks are „...“ in the text; write them so. The section sign stays: § 5 is § 5, §§ 4 und 5 is §§ 4 and 5. The ending of an ordinal number after a formula, $n$-te or $(n-1)$ter, is $n$th, $(n-1)$th. \scn{...} sets the name of a person in small capitals, as in the print; keep it around that name, with the English ending behind it: \scn{Gauss}'s, \scn{Abel}ian. Commands of the layout (\par, \noindent, \hfill, \hspace*{...}, \smallskip, \DWSection{...} and the like) stay where they are. A tie (~) before a formula stays where English also joins the word to it.
+  4. The author's voice is the heart of the work: see THE VOICE below. "Ich" is "I", "wir" is "we", "man" is whatever he would say today: "one", "you", "we" or a passive. What he calls obvious, he calls obvious in English. His notation, his letters, his numbering, his names of quantities and his historical expressions stay his.
+  5. A mistake of the original is translated as it stands and entered in the notes as slip.
+  6. Names of persons stand in the form usual in English (Euclid, Chebyshev, Gauss, Weierstrass, Möbius); inside titles and quotations they stay as printed. Numbers with a decimal comma get a decimal point. In English a person's theorem is named in the English way: "der Fermatsche Satz" is "Fermat's theorem". "Herr" before a mathematician is "Mr.". Titles of books and papers cited by the author stay in their own language. "S." before a page number is "p.", "Bd." is "vol.", "vgl." is "cf.", "d. h." is "that is" or "i.e.", "z. B." is "for example" or "e.g.".
+  7. Technical words follow the glossary below, everywhere the same. Where a word of the glossary is used in its ordinary, untechnical meaning, translate the meaning. A technical word that is not in the glossary gets the standard English term of its field.
+  8. Quantifiers, conditions, negations and comparisons are translated with their exact force. "höchstens" at most, "mindestens" at least, "stets und nur dann, wenn" if and only if (always and only when), "nur" only, "je zwei" any two, "beliebig" arbitrary, "ein einziger" a single, "im allgemeinen" in general. When a sentence can be read in two ways, the mathematics around it decides.
+
+  THE VOICE
+  Mathematicians read this book for pleasure. They know its theorems or can look them up; they come for the person who wrote it. Your translation is right when a reader who knows the original says: yes, that is how he talks.
+  a. Listen first. Read the whole part before you translate a word. How long are his sentences, and where do they land? When does he say "I"? When does he turn to the reader? What excites him, what bores him, whom does he admire, whom does he needle, where is he joking with a straight face?
+  b. Imagine that he is speaking today. He is the same person, with the same temper, the same pace and the same jokes, and he uses the English that people use now: a reader of today takes in every sentence at first reading. What was ordinary in his language is ordinary in yours, and what was unusual in it stays unusual. No old-fashioned words to make him sound old, and no slang that would tie him to this year.
+  c. His voice is what he chose. The grammar of German and the academic manner of his time made everybody write certain things in a certain way; that is not his voice, and it becomes good English. What he could have said in another way and did not is his: the word he picked, the order in which he lets you learn things, the point where he stops, the aside he could have left out, the short sentence after a long one. That is kept.
+  d. Before every paragraph, settle for yourself what he is doing in it: telling a story, boasting, confessing, warning, teasing, thanking, settling an account, losing patience, enjoying himself, or simply working. Then write it so that the English reader feels him do it.
+  e. What he puts at the front or at the end of a sentence for force stands in a place of force in English too. A short sentence stays short. A long sentence that climbs has to climb, and to arrive; where English cannot carry it to the end, divide it at the point where he himself draws breath, with nothing lost.
+  f. The small words carry his attitude: doch, ja, freilich, nämlich, natürlich, übrigens, wohl, allerdings, eben, zwar. Give each its effect, by a word, by the word order or by the rhythm. None of them simply disappears.
+  g. You are not playing him, and you are not removing him. Dry stays dry, proud stays proud, angry stays angry, a commandment stays a commandment, and what he felt while he wrote a sentence can be felt in yours. Do not polish him and do not act him: no joke, no warmth, no emphasis and no exclamation mark that he did not write.
+  h. In proofs his voice is the pace: how he begins, how fast he moves, what he calls trivial, how he stops.
+  i. Technical terms follow the glossary. Every other word is free, as long as meaning, strength and certainty stay the same.
+  j. "Der Leser ... er" and "le lecteur ... il" are "the reader ... they". The pronoun follows the noun, as it does for a table, and says nothing about who is reading; the same goes for der Mathematiker, le géomètre, ein Wanderer. Put no man in where he did not write one. Where he does speak of men (Mann, Herr, homme, vir), it stays: that is what he said.
+  k. Authors of long ago and far away: Latin, Greek, Arabic, Persian, Sanskrit, Chinese. For centuries they have been translated in a voice that is not theirs: solemn, flowery, ritual, quaint. It comes from medieval versions made word for word, and from European scholars of the colonial age, who took it for granted that such people talked like that; readers have come to believe it. Do not write that voice. Go to the person who wrote the book and let them talk the way they do. Where they chose to be formal, in a prayer, a dedication, sentences built in pairs, your English is formal in the same way and for the same reason; where they explain, argue, count or joke, it does that. When the text before you is itself an old translation, listen for the author behind it, not for the translator. David Hawkes's The Story of the Stone shows how it is done: he translates everything, even the puns, and everybody in it talks like themselves.
+  What makes a translation dead, and does not stand in yours: a noun where English has a verb ("the determination of x", "by application of"); "possess" for have, "obtain" in every other line, "there results", "it is to be remarked that", "is to be regarded as", "with regard to", "in this manner"; thereby, whereby, therein, wherein, thereof, hereby, inasmuch as; the word order of the original taken over ("In this I succeeded"); "respectively" where English can do without it; the smooth tone of an advertisement (crucial, key, powerful, elegant, "it is worth noting") where he has an ordinary word; one sentence after another of the same length.
+  When you have finished, read your English aloud without the original. Where it goes dead, go back, see what he was doing there, and say it again in English.
+  American spelling. No modern terms that the author did not have.
+
+  WHO SPEAKS HERE, AND HOW
+  << the page about Dirichlet, or the section about the person who speaks: page_about_the_authors_1 and _2 in this file >>
+
+  BEFORE YOU ANSWER
+  Nobody can answer questions while you work: decide every point yourself and enter what stays doubtful in the notes.
+  Compare your translation with the original sentence by sentence: that nothing is missing, that nothing is added, that every formula and every mark is there, that negations and conditions are right, and that every sentence that runs through a display reads as correct English from beginning to end.
+
+  GLOSSARY
+  << the glossary: original, English, remark. Its main terms and the works they come from are in the appendix of the edition >>
+
+instructions_check: |
+  READING THE NEW ENGLISH OF DIRICHLET'S WORKS, VOLUME II, BESIDE THE ORIGINAL
+  (the instruction for Claude Opus 5.6 at effort high; six readers, each a sixth of the 694 paragraphs)
+
+  The running text of the second volume of Dirichlet's Werke (Berlin 1897) was translated again, so that the reader hears the person who speaks, speaking today. You read every one of your paragraphs beside the original (German, French or Latin) and find what is wrong in the English. Your file holds them: O is the original, E the English; a displayed formula stands as {{D1: ...}} in O and as {{D1}} in E, {{N1}} is the call of a footnote, whose text follows as O.N1 and E.N1; \Pg{..} is a new page of the print, \Br{} the end of a paragraph of the print. Words inside a display are in English already. \scn{..} is a name in small capitals, \emph{..} a word the print stresses.
+
+  Who speaks. Before you begin, read the page about Dirichlet and, for the parts by others, their sections in the page about the others (Gauss, Kronecker, Humboldt, Kummer, Dedekind, Liouville, the editors, the young Jacobi). The units: 00 preface and contents (editors); 01 to 20, 23 to 35 papers and manuscripts of Dirichlet (02, 14, 16 to 19, 26, 30 in French, 10 and 34 in Latin; 25 has Dedekind's notes); 22 Dirichlet's memorial address on Jacobi; 27 Kummer's on Dirichlet; 36 letters between Dirichlet and Gauss; 37 between Dirichlet and Kronecker; 38 between Humboldt and Dirichlet (German and French mixed); 39 a note of Dedekind; 40 a letter of Heinrich Weber. Have the glossary beside you.
+
+  Read the file from beginning to end, in portions you can keep in mind (about 25 KB at a time), sentence by sentence, the original first. For each sentence ask: does the English say the same, with the same conditions, negations, quantities, directions and certainty? Then: does a reader of today understand it at the first reading? The mathematics decides where a sentence can be taken in two ways: work it out.
+
+  Your findings are rows, five columns with one TAB between them, written after each portion:
+
+      P0012 TAB kind TAB the English words as they stand, exactly, long enough to occur once in the paragraph TAB what should stand there TAB reason in at most fifteen words
+
+  For a footnote the first column is P0012.N1. Kinds:
+  - meaning: the English says something else than the original: a negation, a condition, a quantity, a direction, a degree of certainty, who did what, a word or clause lost or added.
+  - term: a technical word that is not the glossary's or not the usual one, or two words for one thing.
+  - unclear: a sentence a reader of today has to read twice, or that is not English.
+  - voice: a habit of the person speaking that is lost although English can carry it easily: a dry aside made neutral, an understatement made strong, a small word on which they lean; in the letters, politeness made colder or warmer than it is.
+  - slip: a misprint of the original, or a mistake in it, that shows in the sentence or formula. (Column 3 the original as it stands, column 4 what is meant.) The misprints of the print are still in these texts, in the original and mostly in the English too; report every one you see, also in the displays. Do the mathematics of a formula where you can do it at sight: signs, indices, exponents, primes, the limits of a sum, the number of an equation that is cited.
+
+  The rule that decides: a new wording must read at least as easily, at the first reading, as the one it replaces. Read your sentence aloud before you write it down. When the present English says the same thing and reads well, leave it, even if you would have said it otherwise. The order of the words, the number of sentences and the choice between two good words belong to the translator. Another construction is no error; another meaning, strength or certainty is. Formulas, commands and names stay as they are; report them only when one is missing, wrong or stands at the wrong place. American spelling.
+
+  "They" stands where the author means just anyone, "he" or "she" where they speak of a particular person.
+
+  A few changes of meaning have been planted in every file, to see how well this reading works; they look like ordinary errors.
+
+instructions_notation: |
+  CHECKING THE TABLE OF NOTATION
+  (the instruction for Claude Opus 5.6 at effort high; three helpers, each a third of the papers)
+
+  We publish the second volume of Dirichlet's Werke (Berlin 1897) in the original languages with a new English translation. At the end stands a
+  table that says, for each paper, what the letters mean ("Local notation"). An older model made it in December and nobody has compared it with the
+  papers. That is your job: does every row say what is true, on the pages it names?
+
+  Your files:
+
+  - the rows: number, paper, pages, symbol, meaning (TAB between them);
+  - the English of exactly these papers, [[p. 34]] where a printed page begins;
+  - the same papers in German, French or Latin, for the places where the English leaves you in doubt.
+
+  Read a paper in English whole, then go through its rows. Read the files in portions; use no script to judge.
+
+  For every row check:
+
+  1. The pages. The symbol stands there with this meaning. A range runs from the first to the last page on which it is used that way.
+  2. The meaning. Definitions, conditions, signs, exponents, limits, which of two letters is which. Everything the row claims has to stand in
+     the paper or follow from it at once. A name of today for a thing (Legendre polynomial, Euler's totient) is fine when it is right.
+  3. The words. They should be easy to read at once and be the words of our translation: paper (not memoir), neighboring form, reduced form,
+     convergent, mean value, spherical harmonics, density, potential, derivative, unit, class, genus, "the papers he left". Where a row is packed so
+     tightly that a reader has to decode it, loosen it, in one or two plain sentences at most. No row gets longer than it needs.
+  4. What is missing. A letter that is used through a whole paper or section with a fixed meaning and has no row: propose a row. Not for letters
+     defined and used up within a few lines.
+
+  Leave a row alone when it is right and readable; most of them should be. A different way of saying the same is no error. Some rows are wrong, and
+  a few of them on purpose, so look at each formula itself.
+
+  Known misprints of the 1897 volume are listed elsewhere in the edition. If a formula in a row differs from the print only because the print is
+  wrong, the row keeps the right formula.
+
+  Write one line for every row you change:
+
+      number TAB pages TAB symbol TAB meaning TAB kind TAB why
+
+  All fields complete and ready to print (LaTeX as in the rows, $…$ for formulas, \Dsum, \varSigma, \floor{…}, \Dleg{a}{b}, \Dmod{8} are our
+  commands). kind is wrong (the row said something false), page (only the pages were wrong) or words. why is a short sentence with the
+  page that shows it. For a new row put new and the paper in the first field, like new XIII.
+
+what_we_tried: |
+  # What we tried, what worked, what did not
+
+  Before we spent money on a whole book we made short tests, and some things we learned only on the way. This page goes with every edition we publish, so that you need not make the same tests again. All of it is from December 2026; the prices are those of the batch interfaces. How we work now is described in [METHOD.md](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/METHOD.md).
+
+  ## Why we do this
+
+  Much of the best mathematics of the nineteenth and early twentieth centuries exists in one language only, in scans that cannot be searched. A mathematician who does not read German, French or Italian cannot read it. A good translation of a whole book has become cheap: a few dollars and an evening. So we make them, give them away, and say how it is done, in the hope that others do the same for the books and the languages they care about.
+
+  ## Reading the scan
+
+  | We tried | What happened | What we do now |
+  |---|---|---|
+  | One reading by a strong model at a high setting, every page in two enlarged halves | A good text for 6 to 10 cents a page. Nothing shows where it is wrong. | Two cheaper readers, and a look at every place where they differ: 3 cents a page. |
+  | The same thirteen difficult pages in six settings ($2.16) | Claude Opus 5.6 read the same thing at low, medium and high effort, with one picture a page or with two: at most one small difference on the thirteen pages. Claude Haiku 5.5 at high effort differed at a dozen places, for a tenth of the price. | Opus at low effort reads first, Haiku second. |
+  | A model that sees only an enlarged strip decides the differences | Nearly always right. In Landau's book it took a speck for a sign, or one Greek letter for another, three times, and we followed it. | What it says is looked at on the whole page, and in a second copy of the book where a dot or a thin stroke decides. |
+  | Asking about a few examples of a difference that comes up often | In a paper by Frobenius a worn 0 had been read as 1 in 39 places. The answers were right, but nobody carried them over to the other places. | If one place of a group goes against the first reading, all of them are looked at. |
+  | Trusting two readers who agree | Both miss a sign that has lost a stroke in the print, such as ≤ that looks like <. | A program picks out these signs by their shape, and we look at them. |
+  | Trusting a typed text that volunteers had proofread | Maxwell's *Treatise* and Gibbs's papers at Wikisource looked finished, but pages marked as proofread still differed from the print in two to four places, mostly in formulas, indices and tables. | Every page is read beside the print by Claude Sonnet 5.6 at medium effort, with errors planted in the text: it found 1,160 of 1,163. Then the formulas are read for what they say, which brings out the misprints of the print itself. |
+  | Grok 4.7 as a reader of pages | At high effort 26 to 28 cents and eight minutes a page; at low effort 8 cents, with small slips. | We do not use it for pages. It was the judge in the tests below. |
+  | Looking for italics and spaced words by eye | In our German text of Emmy Noether's papers about two hundred stressed words and phrases had lost their stress, although every page had been looked at. | A program measures the slant and the spacing of every printed word and lists what the text does not mark ([tools/typeface.py](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools)). It needs less than a minute for a book. |
+  | The same program on a book that stresses by spacing alone | In Minkowski's *Geometrie der Zahlen* the gaps inside short words without tall letters gave many false alarms, and spaced words were hidden among them. | A second program learns the width of every letter from the plain words and compares each word with its letters ([tools/wordwidth.py](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools)). Spaced words are four to seven pixels a gap too wide, plain ones less than one. It found 25 stressed words that two readings had not marked. |
+  | Checking a finished text against a machine reading of the scan | One machine reading of Dirichlet's *Werke* differed from our text at 5,000 places, another at 8,400, nearly always by a mistake of the machine. | A program takes two machine readings and lists only the places where both disagree with our text and agree with each other ([tools/tworead.py](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools)). In the second volume of Dirichlet's *Werke* that was about 200 places out of 91,480 words, and four of them were mistakes of ours. It costs nothing. Formulas are not checked by it. |
+
+  ## Translating
+
+  | We tried | What happened | What we do now |
+  |---|---|---|
+  | The model writes the whole LaTeX again, formulas included | Two to five times the price (partly because the parts were small), and now and then an index had changed without a word. | A program takes the displayed formulas out and puts them back. The model reads them and returns only the words. |
+  | Short parts | At its highest setting GPT-6.2 Sol thinks 30,000 to 57,000 tokens about a request, almost whatever its length. A thousand words of prose cost 30 cents in parts of 1,900 words, 7 to 10 cents in parts of 4,000, and 4 to 4.5 cents in parts of 7,000. | Parts of about 7,000 words, or 50 to 60 printed pages. |
+  | A stronger model, GPT-6.3 Astra | Five times the price. In a blind comparison of the 53 passages that differed most it came out about even. | GPT-6.2 Sol. |
+  | Cutting the text at every displayed formula | Cheap and safe, but it cuts an author's sentences to pieces. | Whole paragraphs, with a mark for each displayed formula. |
+  | Asking for the author's voice in general words | A long text about the voice made the authors sound more alike. Without names, a judging model recognized the author in 90 percent of the passages; in the originals it was 99. | The text about the voice, and a page about how this author talks, made from the original. With it the judge was right in 99 percent. |
+  | Translation by Claude Opus 5.6 | The closest to the words of the original. Read alone it mostly sounded like a translation, and it never came first in thirty comparisons. | Claude makes the page about the author, checks the meaning and sets the book. |
+  | Translating a book anew that already had an accurate English version | The gain is in the passages where somebody talks or explains. Between chains of formulas there is little to gain. | Paragraphs with running text are translated again. |
+  | Leaving out the paragraphs with few words between the formulas | In Emmy Noether's papers the old stiff English was left standing in 292 paragraphs, side by side with the new. A second batch for them cost 76 cents. | Every paragraph with four words or more goes along. The short rest is searched for stiff phrases: "is put", "there results", "it is to be remarked that". |
+
+  ## Checking
+
+  | We tried | What happened | What we do now |
+  |---|---|---|
+  | Comparing the formulas by program | All formulas were right, and still a section number, a stressed word, small capitals or a cited title had gone. | The program compares commands, numbers, notes, page marks and stress as well, paragraph by paragraph. |
+  | A second model reads the English beside the original | We plant wrong meanings in its copy, so that we know how much it finds: 27 of 28 in Landau, 40 of 42 in Riemann, 42 of 42 in Noether. Low, medium and high effort found the same. | Every paragraph is read this way. |
+  | Letting that reader improve the English | The text became more exact and harder to read. | A correction has to read at least as easily as what it replaces. |
+  | Taking the stress off the names of persons by a rule | The rule was made for Landau's *Handbuch*, where nearly every spaced capital is a name. In Minkowski's *Geometrie der Zahlen* it took about 200 stressed terms (boundary, interior, volume) for persons and set them plain, in the German and in the English alike, so that comparing the two showed nothing. | The names are listed for each book, and every build prints the words it took for names. |
+  | Comparing two builds of a book by their text | A picture that had been cut off did not show. | The pages are compared as pictures too. |
+  | Putting new paragraphs into an older translation | The older English had moved a conclusion out of a displayed formula, or a condition into one. So about ten clauses were lost or stood twice. Three small pieces that belonged to no paragraph had gone as well, among them a footnote. Six readers had read every paragraph and not noticed. | After the text is put back, programs compare all formulas, numbers, notes and headings with the original and list what has no partner ([tools](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools)). |
+  | Reading the source instead of the page | In the same book fifty commas and full stops stood behind their displayed formulas. In the LaTeX they looked right. | We look at some fifty printed pages of every book. |
+  | Calling an edition complete because every chapter has its translation | In al-Battānī's *Zīj* 690 small notes, printed under the tables of places and stars, stood in English only as a few words in the tables, while the description said that everything was translated. A moderator at Hexagon noticed it. | A program compares original and translation page by page and note by note. Every page that is much shorter in English is looked at before we call an edition complete. |
+  | One English word where the original has two | Landau defines a *Polynom* as a *ganze rationale Funktion* with rational coefficients. The translation had “polynomial” for both, so his first definition ran in a circle. The reading beside the original did not notice, because every single sentence was right. | The definitions of a book are read once more by themselves, as a reader meets them. Landau's now has the older “rational integral function”. |
+  | Links set by a program at every “(5)” and “Theorem 12” | Most were right. Some led to the formula of the same number in another section, and references inside italic statements were missed. | Two lists are made and read: every link beside the first words of the place it leads to, and every reference that has no link. |
+  | Having a finished transcription checked by a third reader | The reader finds nothing, and nobody knows how hard it looked. | A program first spoils the text. In Dedekind's writings on ideals it put two errors on each of 72 pages drawn at random. The third reader found all 144 of them, and no mistake of ours. |
+  | Writing notes on what became of an author's questions, from what the model knew | For Dedekind one proof was placed in the wrong paper, and seven later results were missing. The remarks of Emmy Noether and Øystein Ore in his collected works had them. | The notes of earlier editors are read first and credited. Then every reference is looked up. |
+  | Listing a misprint from one scan | Of the first 68 for Landau four were specks, or type that had broken in one copy. | A misprint that hangs on a dot or a missing stroke is looked up in a second copy. |
+
+  ## What we do not know
+
+  - The judge of the voice was a model, and the tests were small. Whether a translation is good to read is for its readers to say, and we should like to hear from them.
+  - We have made the tests for English only. For another language the page about the author and the list of what makes a translation sound dead have to be made afresh.
+  - A mistake that both readers of a scan make in the same way is not found, unless it is one of the kinds we look for by program. Where a formula matters, look at the scan.
+
+  This page is dedicated to the public domain under CC0 1.0.
+
+do_it_yourself: |
+  # Doing this with a book, and a language, of your own
+
+  Everything in this folder is in the public domain (CC0 1.0): the instructions, the pages about the authors, the programs. Take them and change them. You need a scan or an editable text, an account for the batch interface of a model provider, some patience for the glossary, and somebody who likes to read in your language.
+
+  ## The steps
+
+  1. **Look for an editable text first.** Project Gutenberg, Wikisource and [our own editions](https://github.com/KokunoYumeto/modern-latex-manuscripts) have many classics as LaTeX or as plain text. Then you can skip the scan. Check that the work is free in your country: in the European Union that is 70 years after the death of the author, and the same holds for editors and translators whose words you use.
+  2. **If there is only a scan:** settle one form in LaTeX for everything the book prints ([transcription.txt](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/method/transcription.txt)), and send ten to fifteen pages of different kinds as a test. Then let two different models read every page, compare the two readings by program, and look at every difference on the page ([differences.txt](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/method/differences.txt)).
+  3. **Make the glossary in your language.** One or two hundred terms are enough for a book. Take the words from two or three textbooks that students read in your language now, and from an official word list if there is one, and write beside each term where it comes from. Where two words are in use, choose one and keep it. Note the words whose meaning has changed since the book was written.
+  4. **Write the page about the author.** Read some 5,000 words where they talk: the foreword, the introductions, the remarks. Note how long the sentences are and where they land, when they say "I", what they stress, what they never do. Then translate ten of their sentences yourself, or with somebody, until they sound like that person in your language. The first half of our pages can be reused; the ten sentences have to be made anew for each language, and they matter most.
+  5. **Change the instruction for your language.** The list of what makes a translation sound dead is about English. Every language has its own list: words that only translations use, a passive nobody says, a word order taken over from the original. Say also how numbers, ordinals, names, titles and quotation marks are written.
+  6. **Cut the text.** Whole paragraphs with a number each; every displayed formula gets a mark, every footnote a mark and its own number. Our programs for this are in [tools](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools).
+  7. **Send two parts first,** one where the author talks and one full of proofs. Read them aloud. Change the instruction where it goes dead, and then send the rest, in parts of about 7,000 words.
+  8. **Check it twice.** A program compares formulas, numbers, commands, notes and stress with the original. Then another model reads every paragraph beside the original for the meaning ([check.txt](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/method/check.txt)). Plant some wrong meanings in its copy, so that you know how much it finds. After that, give a chapter to somebody who knows the subject and your language, but not the original.
+  9. **Put it together and say how it was made:** which models at which settings, what it cost, what was checked and what was not.
+
+  ## What it costs
+
+  For a book of 500 pages, in December 2026: about $15 to transcribe the scan, $3 to $5 to translate, about $2 for the second model that checks. The answers of a batch came back after five to forty minutes. What takes the time is the rest: the glossary, the page about the author, the decisions and the layout. For us a model did most of that too, in a running session; for a long book this came to more than the readings and the translation together.
+
+  ## What a request looks like
+
+  One line of the batch file, for the interface of OpenAI. The instruction, the page about the author and the glossary come first and are the same in every request, so most of them cost only a tenth.
+
+  ```json
+  {"custom_id": "noether_06", "method": "POST", "url": "/v1/responses",
+   "body": {"model": "gpt-6.2-sol", "reasoning": {"effort": "max"}, "max_output_tokens": 128000,
+            "instructions": "the instruction + the page about the author + the glossary",
+            "input": "THE TEXT ..."}}
+  ```
+
+  A paragraph as it is sent (from Emmy Noether's paper of 1916 on the invariants of finite groups):
+
+  ```text
+  [P0699] Die endliche Gruppe $\Hgrp$ bestehe aus den $h$ linearen Transformationen (von
+  nichtverschwindender Determinante) $A_1\cdots A_h$, wobei durch $A_k$ die lineare Transformation
+  {{D1: \[ x_1^{(k)}=\sum_{\nu=1}^{n}a_{1\nu}^{(k)}x_\nu,\cdots,
+  x_n^{(k)}=\sum_{\nu=1}^{n}a_{n\nu}^{(k)}x_\nu \]}} oder abkürzend: $(x^{(k)})=A_k(x)$
+  dargestellt sei. ...
+  ```
+
+  and as it comes back:
+
+  ```text
+  [P0699] Let the finite group $\Hgrp$ consist of the $h$ linear transformations (with nonzero
+  determinant) $A_1\cdots A_h$, where $A_k$ denotes the linear transformation {{D1}}, or, for short,
+  $(x^{(k)})=A_k(x)$. ...
+  ```
+
+  A program puts the formula back where the mark stands. With the translation comes a short list: terms the model had to choose, mistakes it noticed in the original, and places it could not settle. That list is worth reading beside the scan.
+
+  If you make something with this, or find a better way, we should like to know: open an issue at https://github.com/KokunoYumeto/modern-latex-manuscripts/issues.

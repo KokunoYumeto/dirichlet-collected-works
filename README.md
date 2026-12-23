@@ -6,17 +6,21 @@ AI models transcribed the French, German and Latin texts from the scans and tran
 | Volume | Reader | LaTeX | Also on Hexagon |
 | --- | --- | --- | --- |
 | I (1889): the opening pages and Papers I–XXXVI, with Kronecker's notes | [PDF](volume-1/Dirichlet_Works_Volume_I_Original_and_English.pdf) (817 pages) | [source](volume-1/tex/) | [2612.05002](https://hexagonmath.org/2612.05002) |
-| II (1897): Papers I–XXXXI, the letters and the errata to volume I | [PDF](volume-2/Dirichlet_Works_Volume_II_Original_and_English.pdf) (528 pages) | [source](volume-2/tex/) | [2612.05007](https://hexagonmath.org/2612.05007) |
+| II (1897): Papers I–XXXXI, the letters and the errata to volume I | [PDF](volume-2/Dirichlet_Works_Volume_II_Original_and_English.pdf) (487 pages) | [source](volume-2/tex/) | [2612.05007](https://hexagonmath.org/2612.05007) |
 
 The original stands first and the English after it. The contents lead to both languages, and a page number of the print in the margin opens the same place in the other language.
 An appendix gives a glossary with references and a guide to the notation.
+
+**Volume II, 23 December 2026.** The first English version was accurate, but often stiff, and everyone in it sounded alike. The running text, the letters and the notes are now unstiffened and revoiced: they were translated again from the German, French and Latin, so that Dirichlet, Gauss, Jacobi, Kummer, Kronecker, Dedekind and Humboldt are heard with their own voices. [Fourteen passages before and after](volume-2/Dirichlet_Works_Volume_II_Before_and_After.pdf) stand side by side with the originals.
+The misprints of the print that we noticed, 43 of them, are marked with a small circle and listed with the reasons. The glossary is new.
 
 ## Completeness and checks
 
 - Both volumes are complete, in the original languages and in English. The two versions of the opening memoir of volume I stand apart. In volume II Paper XIV is Jules Hoüel's French version of XIII, and XVI
   Dirichlet's own version of XV.
 - Volume I: the opening pages and Papers V–XXXVI were compared with the scan by separate readings, and 21 pages of Papers I–IV as a sample. How closely a passage was compared varies.
-- Volume II: the record of the model that transcribed it describes a comparison of the 398 printed pages; selected passages were compared again by another model.
+- Volume II: a program compared all words of the originals, about 91,000, with machine readings of two copies of the print. Seven small errors were corrected, and some seventy words that the print stresses have their stress again. Sixteen papers were compared
+  with their first printings. Twelve pages drawn at random were read sign by sign beside the scan, and no error was found on them. The formulas as a whole were not compared with the print a second time. All of the new English was read beside the originals.
 - Nobody has certified the mathematical arguments. Corrections are welcome through the [issues page](https://github.com/KokunoYumeto/dirichlet-collected-works/issues).
 
 ## How it was made
@@ -24,8 +28,10 @@ An appendix gives a glossary with references and a guide to the notation.
 - Volume I. Transcription of the opening pages and Papers V–XXXVI: Claude Opus 5.5 (Anthropic) at extra-high effort, December 2026. Papers I–IV come from earlier AI texts of this project; the earlier English of Paper IV
   was made in ChatGPT Pro at a setting that was not recorded. English, preparation of the two texts and the readings against the scan: GPT-6.2 Sol (OpenAI) at maximum effort. Selected comparisons, editing and typesetting: GPT-6.3 Astra
   (OpenAI) at maximum effort. Apparatus and checks of links and layout: Gemini 4 Neon (Google) at extra-high effort.
-- Volume II. Transcription, English, reviews and apparatus: Gemini 4 Neon at extra-high effort. The English of § 9 of Paper XXV (pp. 299–301) comes from an earlier version made in Codex (model and effort not
-  confirmed). Selected comparisons, editing and typesetting: GPT-6.3 Astra at maximum effort.
+- Volume II. Transcription, first English version and table of symbols: Gemini 4 Neon at extra-high effort. § 9 of Paper XXV, selected comparisons and the first reader: GPT-6.3 Astra at maximum effort. The English of the running text, the letters and
+  the notes: GPT-6.2 Sol at maximum effort (Batch API, $3.46). Reading of that English beside the originals, comparison of the table of symbols with the papers: Claude Opus 5.6 (Anthropic) at high effort. Comparison of words and stress with two copies,
+  accounts of how the people in the volume talk, misprints, glossary, decision on every finding, typesetting: Claude Opus 5.6 at maximum effort. The instructions, what we tried and what did not work, and a guide for doing the same with another book are in
+  [how_it_was_made.yaml](volume-2/how_it_was_made.yaml); the method is described [here](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/METHOD.md).
 - Coordination: Floris Alderliefste.
 
 Volume I follows the [copy of the University of Toronto](https://archive.org/details/werkehrsgaufvera01lejeuoft), volume II the copies of the University of Michigan and of the [ETH library](https://doi.org/10.3931/e-rara-17606).

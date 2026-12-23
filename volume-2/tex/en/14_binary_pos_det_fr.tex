@@ -1,218 +1,219 @@
-\DWItemTitle{14_binary_pos_det_fr}{XIV}{159}{Simplification of the Theory of Binary Forms of the Second Degree of Positive Determinant.}{By M.~G.~Lejeune Dirichlet.\\ Liouville, Journal de Mathématiques pures et appliquées, Series II, Volume II, pp.~353--376.}{Simplification of the Theory of Binary Forms (trans. Hoüel)}
+\DWItemTitle{14_binary_pos_det_fr}{XIV}{159}{Simplification of the theory of binary forms of the second degree of positive determinant.}{By Mr.~G.~Lejeune Dirichlet.\\ Liouville, Journal de Mathématiques pures et appliquées, series~II, vol.~II, pp.~353--376.}{Simplification of the theory of binary forms (translated by Hoüel)}
 \DWCrossNote{German original: \DWHistTo{13_binary_pos_det}{Paper~XIII, p.~139}.}
 
 \begin{center}
-\DWPage{II}{161}{\small Read at the Academy of Sciences of Berlin on 13 July 1854.\par}
-{\small [Translated from the German by M.~\scn{Jules Hoüel}.\footnotemark]\par}
+\DWPage{II}{161}{\small Read to the Academy of Sciences in Berlin on July 13, 1854.\par}
+{\small [Translated from the German by Mr.~\scn{Jules Hoüel}.\footnotemark]\par}
 \end{center}
-\footnotetext{We are pleased to be able to append to M.~\scn{Hoüel}'s translation an \emph{addition} (relating to \S~VII) which the author of the memoir himself, M.~\scn{Dirichlet}, kindly handed to us last August, and the extract from a letter which he addressed to us later concerning \S~IV.\par\noindent\hfill (\scn{J.~Liouville}.)}
+\footnotetext{We are happy to be able to join to Mr.~\scn{Hoüel}'s translation an \emph{addition} (to \S~VII) that the author of the memoir himself, Mr.~\scn{Dirichlet}, was kind enough to hand to us last August, and the extract from a letter that he sent us later about \S~IV.\par\noindent\hfill (\scn{J.~Liouville}.)}
 \DWRule[0.18\linewidth]
 
-The more the domain of transcendental arithmetic has expanded, since the memorable epoch of the publication of \scn{Gauss}'s work and through the investigations that followed it, the more desirable it is that access to this beautiful branch of analysis be made easier by simplifications brought to its elements. It is to attain this end that already, in several of my memoirs, I have prefaced my own researches with new proofs of the known propositions upon which I relied. The present work, devoted to the theory of quadratic forms of positive determinants, likewise has a similar simplification as its aim. It is known that this theory, in its present form, requires very detailed considerations, and that these can be set aside, as will be seen from the following exposition. I shall begin with a few remarks on continued fractions; although these remarks contain no new fact, it is nevertheless useful to place them here in the form suited to the application we are to make of them.
+The more the domain of transcendental arithmetic has grown since the memorable publication of \scn{Gauss}'s work and through the work that followed it, the more desirable it is to make this beautiful branch of analysis easier to approach by simplifying its elements. To that end, in several of my memoirs I have already prefaced my own investigations with new proofs of the known propositions on which I relied. The present work, devoted to the theory of quadratic forms of positive determinant, has a similar simplification in view. As we know, this theory in its present form calls for very detailed considerations, which, as the following exposition will show, can be dispensed with. I will begin with a few remarks on continued fractions. Though they contain nothing new, it is still useful to put them here in the form suited to the use we are going to make of them.
 
 \par\Needspace{7\baselineskip}%
 \DWSection{\S~I.}
 
-We shall denote, in what follows, a continued fraction
+In what follows we will denote a continued fraction
 \[
   \alpha + \cfrac[l]{1}{\beta + \cfrac[l]{1}{\gamma + \ddots}}
 \]
-\DWPage{II}{162}of a finite or infinite number of terms, by the notation
+\DWPage{II}{162}with a finite or infinite number of terms by the notation
 \[
-  (\alpha, \beta, \gamma, \ldots);
+  (\alpha, \beta, \gamma, \ldots).
 \]
-and first let us observe that we shall have to consider only continued fractions all of whose terms are integers, with the exception, of course, of the last term, in the case where, the expansion not being carried to an end, this last term, regarded as a complete quotient, may have any value whatever. The continued fractions whose consideration is most important in researches on numbers are those all of whose terms, except the first (which may also be zero), have positive values. A positive irrational quantity $\omega$ can be expressed in only one way by a continued fraction of this kind; and the expression of $\omega$ in this form, or, if $\omega$ is negative, the expression of its absolute value preceded by the sign $-$, is what we shall call the normal expansion of $\omega$ into a continued fraction.
+Let us first note that we will consider only continued fractions whose terms are all integers, except, of course, for the last if the expansion is not carried all the way through. In that case the last term, taken as a complete quotient, can have any value. The continued fractions that matter most in the study of numbers are those in which all the terms except the first (which may also be zero) are positive. A positive irrational quantity $\omega$ can be expressed as a continued fraction of this kind in only one way. The expression for $\omega$ in this form, or, if $\omega$ is negative, the expression for its absolute value preceded by the sign $-$, is what we will call the \emph{normal} continued fraction expansion of $\omega$.
 
-The problem that we must treat first is this: From a continued fraction of the form
+The first problem we have to deal with is this: given a continued fraction of the form
 \[
   \omega = (\alpha, \beta, \ldots, \mu, \nu, p, q, r, \ldots, u, v, \ldots),
 \]
-in which the terms begin to be all positive only from $p$ inclusively, to deduce the normal expansion of the irrational quantity $\omega$. It is easy to show that one can achieve this object by a series of transformations affecting in no way the terms that follow a sufficiently remote term $u$, and that the difference between the number of new terms that are finally introduced in place of $\alpha, \beta, \ldots, u$ and the number of original terms will be even or odd, according as $\omega$ is positive or negative.
+whose terms are all positive only from $p$ onward, find the normal expansion of the irrational quantity $\omega$. It is easy to show that this can be done by a series of transformations that leave untouched the terms following a sufficiently distant term $u$, and that the difference between the number of new terms finally put in place of $\alpha, \beta, \ldots, u$ and the number of original terms will be even or odd according as $\omega$ is positive or negative.
 
-To convince ourselves of this, let us consider first the case in which $\nu$ is not the first term. Under this hypothesis, one can replace $\mu$, $\nu$, and some of the terms immediately following them, all the others remaining unaltered, by new terms whose number has an even difference from the number of old terms, and which, with the exception of the first (which may be zero or negative), are all positive, so that the irregularity of the given expansion moves back by at least one rank. In this partial transformation, one must distinguish various cases, according as $\nu$ has the value zero or a negative value $-n$. In the first case, the three terms $\mu$, $0$, $p$ must be replaced by the single term $\mu+p$. The second case subdivides into three others, according as one has
+To see this, consider first the case in which $\nu$ is not the first term. We can then replace $\mu$, $\nu$, and some of the terms immediately following them, leaving all the others unchanged, by new terms whose number differs from the number of old terms by an even number and which, except for the first (which may be zero or negative), are all positive. The irregularity in the given expansion thus moves back by at least one place. In making this partial transformation, we must distinguish several cases according as $\nu$ has the value zero or a negative value $-n$. In the first case, the three terms $\mu$, $0$, $p$ must be replaced by the single term $\mu+p$. The second case breaks down into three others, according as we have
 \[
   n > 1;\qquad n = 1,\quad p > 1;\qquad n = 1,\quad p = 1.
 \]
-\DWPage{II}{163}In these three cases, one will use respectively the following three equations, which are easy to verify,
+\DWPage{II}{163}In these three cases we use, in order, the following three equations, which are easy to verify:
 \begin{align*}
   (\mu, -n, p, q, \ldots\ldots) &= (\mu-1, 1, n-2, 1, p-1, q, \ldots),\footnotemark \\
   (\mu, -1, p, q, \ldots\ldots) &= (\mu-2, 1, p-2, q, \ldots), \\
   (\mu, -1, 1, q, r, s, \ldots) &= (\mu-q-2, 1, r-1, s, \ldots).
 \end{align*}
-\footnotetext{\scn{Lagrange} had already observed (Mémoires de l'Académie de Berlin, year 1768, page 152) that a continued fraction can be freed of its negative terms; but the equation he gives to accomplish this object, which is none other than the first of our three equations, is not sufficient, because, in the case $n = 1$, it introduces a new negative term, and if one attempts to remove it by applying the same operation again, one falls back upon the proposed continued fraction.}
-One sees that such a partial transformation changes the number of terms, according to the case, by $2$, $0$, $-2$ units; and it is scarcely necessary to warn that whenever one of the differences $n-2$, $p-1$, $p-2$, $r-1$, which, according to our assumptions, cannot be negative, reduces to zero, one must replace the zero term and the two positive terms that immediately precede and follow it by a single term equal to the sum of those two terms.
+\footnotetext{\scn{Lagrange} had already noticed (Mémoires de l'Académie de Berlin, 1768, page 152) that negative terms can be removed from a continued fraction. But the equation he gives for doing so, which is just the first of our three equations, is not enough: when $n = 1$, it introduces a new negative term, and if we try to remove it by repeating the same operation, we fall back on the continued fraction we started with.}%
+We see that a partial transformation of this kind changes the number of terms, according to the case, by $2$, $0$, or $-2$ units; and it is hardly necessary to point out that when one of the differences $n-2$, $p-1$, $p-2$, $r-1$, which cannot be negative under our assumptions, becomes zero, we must replace the zero term and the two positive terms immediately before and after it by a single term equal to their sum.
 
-By a repeated application of this procedure, one succeeds in making all terms positive from the second inclusively. If the first term is then not negative, the operation is finished, and the result agrees with what was stated above, since all the changes successively introduced in the number of terms are expressed by even numbers. If, on the contrary, the first term has a negative value $-a$, the continued fraction being of the form
+By repeating this procedure, we make all the terms positive from the second onward. If the first term is then not negative, the operation is complete, and the result agrees with what was said above, since all the successive changes in the number of terms are expressed by even numbers. If, on the other hand, the first term has a negative value $-a$, so that the continued fraction has the form
 \[
   \omega = (-a, b, c, d, \ldots),
 \]
-one will replace it, according as one has
+we replace it, according as
 \[
   b > 1 \quad \text{or} \quad b = 1,
 \]
 by the first or the second of the two expressions
 \begin{align*}
   \omega &= -(a-1, 1, b-1, c, \ldots), \\
-  \omega &= -(a-1, c+1, d, \ldots),
+  \omega &= -(a-1, c+1, d, \ldots).
 \end{align*}
-so that the result will again be brought back to the statement given above.
+This again brings the result into agreement with the statement above.
 
 \par\Needspace{7\baselineskip}%
 \DWSection{\S~II.}
 
-1. If, between two quantities $\omega$, $\Omega$ and the integers $\alpha$, $\beta$, $\gamma$, $\delta$, the first of which is not zero, one has the relations
+1\textsuperscript{o}. If two quantities $\omega$, $\Omega$ and the integers $\alpha$, $\beta$, $\gamma$, $\delta$, the first of which is nonzero, satisfy the relations
 \[
   \omega = \frac{\gamma+\delta\Omega}{\alpha+\beta\Omega},\qquad \alpha\delta-\beta\gamma = 1,
 \]
-\DWPage{II}{164}one can always form an equation such as
+\DWPage{II}{164}we can always form an equation of the form
 \[
   \omega = (\lambda, m, \ldots, r, \sigma, \Omega),
 \]
-where only the first and the last of the integers $\lambda$, $m$, $\ldots$, $r$, $\sigma$ can be zero or negative, while the intermediate ones, when they are not absent altogether, are positive and even in number.
+in which only the first and last of the integers $\lambda$, $m$, $\ldots$, $r$, $\sigma$ can be zero or negative, while the intermediate terms, if there are any at all, are positive and even in number.
 
-Since, according to the form we have assumed for the two equations, one may change simultaneously all the signs of $\alpha$, $\beta$, $\gamma$, $\delta$, it is permissible to suppose $\alpha$ positive. If one now has $\alpha = 1$, it follows immediately that
+Given the form we have assumed for the two equations, we can change the signs of $\alpha$, $\beta$, $\gamma$, $\delta$ all at once, so we may assume that $\alpha$ is positive. If $\alpha = 1$, it follows at once that
 \[
   \omega = \frac{\gamma+(\beta\gamma+1)\Omega}{1+\beta\Omega} = (\gamma, \beta, \Omega).
 \]
-If $\alpha > 1$, let us convert $\frac{\gamma}{\alpha}$ into a continued fraction by the ordinary method, performing the divisions so as always to have positive remainders. One will thus obtain the continued fraction
+If $\alpha > 1$, let us expand $\frac{\gamma}{\alpha}$ as a continued fraction by the usual method, carrying out the divisions so as always to have positive remainders. This gives the continued fraction
 \[
   \frac{\gamma}{\alpha} = (\lambda, m, \ldots, r),
 \]
-where the term $\lambda$ is the only one that can be zero or negative, and where the number of terms $m$, $\ldots$, $r$ may be supposed even; for the term $r$, for which one has first obtained a value greater than unity, can, if necessary, be decomposed into $(r-1, 1)$. Since the successive convergents of this continued fraction,
+in which the term $\lambda$ alone can be zero or negative, and the number of terms $m$, $\ldots$, $r$ can be taken to be even: for the term $r$, for which we first found a value greater than one, can, if necessary, be split into $(r-1, 1)$. The successive convergents of this continued fraction,
 \[
   \frac{\lambda}{1},\quad \frac{\lambda m+1}{m},\quad \ldots,\quad \frac{\varphi}{f},\quad \frac{\gamma}{\alpha},
 \]
-are irreducible and have positive denominators, the last of these convergents will have not only the same value, but also the same terms as $\frac{\gamma}{\alpha}$. Since one has, moreover, by a known property,
+are in lowest terms and have positive denominators, so the last of them will have not only the same value, but also the same numerator and denominator as $\frac{\gamma}{\alpha}$. We also have, by a known property,
 \[
-  \alpha\varphi - \gamma f = 1,
+  \alpha\varphi - \gamma f = 1;
 \]
-it follows, upon comparing this relation with that which holds between $\alpha$, $\beta$, $\gamma$, $\delta$, that
+comparing this relation with the one between $\alpha$, $\beta$, $\gamma$, $\delta$ gives
 \[
   \beta = \alpha\sigma+f,\qquad \delta = \gamma\sigma+\varphi,
 \]
-$\sigma$ being an integer. The fraction $\frac{\delta}{\beta}$ can therefore, by means of the new term $\sigma$, be introduced into the sequence of convergents, and one has
+where $\sigma$ is an integer. Thus the fraction $\frac{\delta}{\beta}$ can be brought into the sequence of convergents by means of the new term $\sigma$, and we have
 \[
   \omega = (\lambda, m, \ldots, r, \sigma, \Omega).
 \]
 
-2. We must further examine more closely, for what is to follow, the special case in which $\alpha$, $\beta$, $\gamma$, $\delta$ are all positive and satisfy at the same time the \DWPage{II}{165}conditions
+2\textsuperscript{o}. For what follows we must also look more closely at the particular case in which $\alpha$, $\beta$, $\gamma$, $\delta$ are all positive and at the same time satisfy the \DWPage{II}{165}conditions
 \[
   \gamma \geqq \alpha,\qquad \delta > \gamma.
 \]
-It is easy to see that $\lambda$ and $\sigma$ are then positive. If $\alpha = 1$, this follows immediately from our hypothesis, since in this case $\lambda = \gamma$, $\sigma = \beta$. If, on the contrary, $\alpha > 1$, it is at least evident at the outset that $\lambda$, which according to what precedes is equal to the integer immediately below $\frac{\gamma}{\alpha}$, must be positive. One can assure oneself as follows that the same holds for $\sigma$. Since $\lambda$ is positive, the numerators of the convergents we formed above will also be positive, and will increase starting from the first inclusively, so that one also has $\gamma > \varphi$. Now, from $\delta = \gamma\sigma+\varphi$, it would follow, if one supposed $\sigma = 0$, that
+It is easy to see that $\lambda$ and $\sigma$ are then positive. If $\alpha = 1$, this follows immediately from our assumption, since in that case $\lambda = \gamma$, $\sigma = \beta$. If, on the other hand, $\alpha > 1$, it is at least clear at once that $\lambda$, which from what precedes is equal to the integer immediately below $\frac{\gamma}{\alpha}$, must be positive. We can see that the same holds for $\sigma$ as follows. Since $\lambda$ is positive, the numerators of the convergents we formed above are positive too and increase from the first onward, so we also have $\gamma > \varphi$. Now since $\delta = \gamma\sigma+\varphi$, if we assumed $\sigma = 0$ we would have
 \[
   \delta = \varphi < \gamma,
 \]
-and if one supposed $\sigma$ negative, $\delta$ would also be negative, contrary to our hypothesis.
+and if we assumed $\sigma$ negative, $\delta$ would also be negative, contrary to our assumption.
 
-Let us denote, for greater uniformity, the positive numbers $\lambda$, $\sigma$ by $l$, $s$; one will have, in the special case we are considering,
+For greater uniformity, let us write $l$, $s$ for the positive integers $\lambda$, $\sigma$. In the particular case we are considering, we will have
 \[
   \frac{\gamma}{\alpha} = (l, m, \ldots, r),\qquad
   \frac{\delta}{\beta} = (l, m, \ldots, r, s),\qquad
   \omega = (l, m, \ldots, r, s, \Omega),
 \]
-the terms $l$, $m$, $n$, $\ldots$, $r$, $s$ being all positive and even in number.
+the terms $l$, $m$, $n$, $\ldots$, $r$, $s$ all being positive and even in number.
 
 \par\Needspace{7\baselineskip}%
 \DWSection{\S~III.}
 
-Let us now pass to the principal subject of this memoir, and remark first that all the quadratic forms
+Let us now turn to the main subject of this memoir and point out first, once and for all, that all the quadratic forms
 \[
   ax^2 + 2bxy + cy^2 = (a, b, c)
 \]
-with which we shall deal will have the same positive determinant
+we will consider have the same positive determinant
 \[
-  D = b^2 - ac;
+  D = b^2 - ac.
 \]
-we state this here once for all. The positive integer $D$ is arbitrary, with the sole restriction that it cannot be equal to a square. Since the extreme coefficients $a$, $c$ are, by virtue of our hypothesis, different from zero, it is evident that, as soon as one knows, besides $D$, the middle coefficient and one of the two extremes, the other extreme will be completely determined, and consequently the form itself will be so as well.
+The positive integer $D$ is arbitrary, with the one restriction that it cannot be a square. Since our assumption makes the outer coefficients $a$, $c$ nonzero, it is obvious that once we know, besides $D$, the middle coefficient and one of the two outer coefficients, the other outer coefficient is completely determined, and so is the form itself.
 
-To each form $(a, b, c)$, we shall make correspond an equation
+To each form $(a, b, c)$ we will assign an equation
 \[
   a + 2b\omega + c\omega^2 = 0,
 \]
-\DWPage{II}{166}formed with the same coefficients, and whose roots we shall always represent in the form
+\DWPage{II}{166}formed with the same coefficients, whose roots we will always write in the form
 \[
   \omega = \frac{-b \mp \sqrt{D}}{c},
 \]
-in such a way that the unaltered third coefficient $c$ forms the denominator. This being laid down, the two values of $\omega$, which correspond to the upper sign and to the lower sign, will be designated, in order to distinguish them, by the respective names of first and second root belonging to the form $(a, b, c)$. One easily sees that a form is completely determined when one knows its determinant and one of the roots belonging to it. For if one and the same quantity belongs at once, either as first root or as second root, to two forms $(a, b, c)$, $(A, B, C)$, one will have the equality
+so that the third coefficient $c$ stands unchanged in the denominator. The two values of $\omega$ corresponding to the upper and lower signs will be called, to distinguish them, the \emph{first} and \emph{second} roots of the form $(a, b, c)$. It is easy to see that a form is completely determined if we know its determinant and one of its roots. For if the same quantity belongs, either as the first root of both or as the second root of both, to two forms $(a, b, c)$, $(A, B, C)$, we have the equality
 \[
   \frac{-b \mp \sqrt{D}}{c} = \frac{-B \mp \sqrt{D}}{C},
 \]
-in which one must take together either the upper signs or the lower signs. From this will follow immediately, on account of the irrationality of $\sqrt{D}$, $B = b$, $C = c$; hence the two forms are identical.
+in which the upper signs or the lower signs must be taken together. Since $\sqrt{D}$ is irrational, it follows at once that $B = b$, $C = c$; so the two forms are identical.
 
 When we say that two forms
 \begin{equation}\tag{1}
-  ax^2 + 2bxy + cy^2,\qquad AX^2 + 2BXY + CY^2,
+  ax^2 + 2bxy + cy^2,\qquad AX^2 + 2BXY + CY^2
 \end{equation}
-are equivalent, we shall always mean proper equivalence, so that this supposition implies the existence of a substitution
+are equivalent, we will always mean that they are properly equivalent. This assumption thus implies the existence of a substitution
 \begin{equation}\tag{2}
   x = \alpha X + \beta Y,\qquad y = \gamma X + \delta Y,
 \end{equation}
-which I shall denote by $\begin{pmatrix}\alpha, & \beta \\ \gamma, & \delta\end{pmatrix}$ and whose coefficients satisfy the condition
+which I will denote by $\begin{pmatrix}\alpha, & \beta \\ \gamma, & \delta\end{pmatrix}$, whose coefficients satisfy the condition
 \begin{equation}\tag{3}
-  \alpha\delta - \beta\gamma = 1,
+  \alpha\delta - \beta\gamma = 1
 \end{equation}
-and by which the first form is transformed into the second. By means of such a substitution, solving equations (2) for $X$ and $Y$, one deduces another similar substitution by which the second form is transformed into the first.
+and by which the first form is changed into the second. Solving equations (2) for $X$ and $Y$, we get from such a substitution another of the same kind by which the second form is changed into the first.
 
-It is known that, in certain particular cases, besides the substitutions of which we have just spoken, there are others that also serve to pass from one form to another equivalent form, and which, instead of satisfying equation (3), satisfy the following:
+As we know, in certain particular cases there are, besides the substitutions we have just discussed, others that also take one form to an equivalent form and satisfy, instead of equation (3), this one:
 \[
   \alpha\delta - \beta\gamma = -1.
 \]
 
-\DWPage{II}{167}We give express notice here that we exclude altogether this latter kind of substitution.
+\leavevmode \DWPage{II}{167}We expressly point out here that we exclude this latter kind of substitution altogether.
 
-After the preliminaries we have laid down, it is easy to prove the following propositions:
+With these preliminaries in place, the following propositions are easy to prove:
 
-1. Between the corresponding, or like-named, roots $\omega$, $\Omega$ belonging to the equivalent forms (1), and the coefficients of the substitution (2), one always has the relation
+1\textsuperscript{o}. Between the corresponding roots, or roots with the same name, $\omega$, $\Omega$ of the equivalent forms (1), and the coefficients of substitution (2), the relation
 \begin{equation}\tag{4}
-  \omega = \frac{\gamma+\delta\Omega}{\alpha+\beta\Omega}.
+  \omega = \frac{\gamma+\delta\Omega}{\alpha+\beta\Omega}
 \end{equation}
+always holds.
 
-Let us put the equation we wish to prove in the form
+Put the equation we want to prove in the form
 \[
   \Omega = \frac{\gamma-\alpha\omega}{\beta\omega-\delta},
 \]
-replace $\omega$ by its value, and remove the irrationality from the denominator; the right-hand side, by virtue of the equations
+substitute the value of $\omega$, and rationalize the denominator. By the equations
 \[
   \alpha\delta - \beta\gamma = 1,\qquad D = b^2 - ac,
 \]
-will become
+the right-hand side becomes
 \[
   \frac{-M \mp \sqrt{D}}{N}
 \]
-on setting
+if we put
 \[
   M = a\alpha\beta + b(\alpha\delta+\beta\gamma) + c\gamma\delta,\qquad N = a\beta^2 + 2b\beta\delta + c\delta^2.
 \]
-Now, since the expressions for $M$ and $N$ coincide with those obtained for $B$ and $C$ when the substitution (2) is applied to the first of the forms (1), our assertion is proved.
+Now the expressions for $M$ and $N$ coincide with those for $B$ and $C$ that we get when we apply substitution (2) to the first of the forms (1), so our assertion is proved.
 
-2. If equation (4) holds for a pair of corresponding roots $\omega$, $\Omega$ belonging to the forms (1), and if the integers $\alpha$, $\beta$, $\gamma$, $\delta$ satisfy at the same time condition (3), the two forms are equivalent, and the first is transformed into the second by the substitution (2).
+2\textsuperscript{o}. If equation (4) holds for a pair of corresponding roots $\omega$, $\Omega$ of the forms (1), and the integers $\alpha$, $\beta$, $\gamma$, $\delta$ at the same time satisfy condition (3), the two forms are equivalent, and substitution (2) changes the first into the second.
 
-By the hypothesis, one finds without any new calculation
+Under our assumption we find, without any further calculation,
 \[
   \frac{-B \mp \sqrt{D}}{C} = \frac{-M \mp \sqrt{D}}{N},
 \]
-where one must take together either the upper signs or the lower signs. One has consequently
+where we must take the upper signs or the lower signs together. Hence we have
 \[
-  B = M,\qquad C = N,
+  B = M,\qquad C = N;
 \]
-that is to say, the form into which $(a, b, c)$ is transformed by the substitution (2) coincides with the form $(A, B, C)$.
+that is, the form into which substitution (2) changes $(a, b, c)$ coincides with the form $(A, B, C)$.
 
-\DWPage{II}{168}It goes without saying, moreover, that if equation (4) holds for one of the pairs of roots, it also holds for the other.
+\leavevmode \DWPage{II}{168}It goes without saying, moreover, that if equation (4) holds for one pair of roots, it also holds for the other.
 
-3. We shall often have to consider, in what follows, contiguous forms, that is to say, forms connected with each other like the forms
+3\textsuperscript{o}. In what follows we will often have to consider neighboring forms, that is, forms related to each other as the forms
 \[
-  (a, b, a'),\qquad (a', b', a''),
+  (a, b, a'),\qquad (a', b', a'')
 \]
-in such a way that the last coefficient of the one is equal to the first coefficient of the other, while their middle coefficients $b$, $b'$ satisfy the condition
+are: the last coefficient of one equals the first coefficient of the other, while their middle coefficients $b$, $b'$ satisfy the condition
 \[
   b + b' \equiv 0 \Dmod{a'}.
 \]
-Such forms are always equivalent. For if one applies to the first the substitution $\begin{pmatrix}0, & 1 \\ -1, & \delta\end{pmatrix}$, which fulfills condition (3), $\delta$ remaining indeterminate, one obtains a new form whose first coefficient is $= a'$, while the second, $= -b-a'\delta$, becomes equal to the given coefficient $b'$ if one sets
+Such forms are always equivalent. For if we apply to the first the substitution $\begin{pmatrix}0, & 1 \\ -1, & \delta\end{pmatrix}$, which satisfies condition (3), leaving $\delta$ undetermined, we get a new form whose first coefficient is $= a'$, while the second, $= -b-a'\delta$, becomes equal to the given coefficient $b'$ if we put
 \[
   \delta = -\frac{b+b'}{a'}.
 \]
-For these two forms, equation (4), between the two corresponding roots $\omega$, $\omega'$ belonging to them respectively, becomes
+For these two forms, equation (4) relating their corresponding roots $\omega$, $\omega'$ becomes
 \[
   \omega = \delta - \frac{1}{\omega'},\quad \text{or}\quad \omega' = -\frac{1}{\omega-\delta}.
 \]
@@ -220,106 +221,106 @@ For these two forms, equation (4), between the two corresponding roots $\omega$,
 \par\Needspace{7\baselineskip}%
 \DWSection{\S~IV.}
 
-If the two roots
+If, of the two roots
 \[
   \frac{-b-\sqrt{D}}{c},\qquad \frac{-b+\sqrt{D}}{c}
 \]
-belonging to the form $(a, b, c)$ have their absolute values, the first greater than unity and the second less than unity, and if moreover these roots are of opposite sign, the form is then called a \emph{reduced} form. By virtue of the first condition, one has $b > 0$, and by virtue of the second, $b < \sqrt{D}$. The product $-ac = D - b^2$ is therefore positive, and the extreme coefficients $a$, $c$ are of opposite sign. It is evident at the same time that the first root has the same sign as $a$ and the opposite sign to $c$.
+of the form $(a, b, c)$, the first is greater than one in absolute value, the second is less than one in absolute value, and the two have opposite signs, the form is called a \emph{reduced} form. By the first condition we have $b > 0$, and by the second $b < \sqrt{D}$. The product $-ac = D - b^2$ is therefore positive, and the outer coefficients $a$, $c$ have opposite signs. It is obvious at the same time that the first root has the same sign as $a$ and the opposite sign to $c$.
 
-If the form $(a, b, c)$ is a reduced form, the same is also true of the form $(c, b, a)$; this results from the fact that each root of one of the forms \DWPage{II}{169}has as its value the reciprocal of the non-corresponding root belonging to the other form.
+If the form $(a, b, c)$ is reduced, so is the form $(c, b, a)$: this follows because each root of one form \DWPage{II}{169}is the reciprocal of the \emph{noncorresponding} root of the other.
 
-For a given determinant $D$, there exists only a finite number of reduced forms, all of which are obtained by seeking, for each value of $b < \sqrt{D}$, all the divisors $c$, positive or negative, of $D-b^2$, whose absolute values lie between $\sqrt{D}+b$ and $\sqrt{D}-b$; and then determining, for each combination $b$, $c$ thus obtained, the first coefficient $a$ by the formula
+For a given determinant $D$, there are only finitely many reduced forms. To find them all, for each value of $b < \sqrt{D}$, find all the positive or negative divisors $c$ of $D-b^2$ whose absolute values lie between $\sqrt{D}+b$ and $\sqrt{D}-b$. Then for each combination $b$, $c$ found in this way, determine the first coefficient $a$ by the formula
 \[
   a = -\frac{D-b^2}{c}.
 \]
 
-Retaining the notation of \S~III, 3, let us suppose that $(a, b, a')$ is a given reduced form, and let us examine whether, among the forms $(a', b', a'')$ contiguous to it by the last part, whose middle coefficients are determined by the equation
+Keeping the notation of \S~III, 3\textsuperscript{o}, suppose $(a, b, a')$ is a given reduced form, and let us see whether the forms $(a', b', a'')$ neighboring it by the last part, whose middle coefficients are determined by the equation
 \[
   b' = -b - a'\delta,
 \]
-there is found one or more reduced forms. To this end, let us remark first that, if $(a', b', a'')$ is a reduced form, the first root $\omega'$ belonging to this form must be of opposite sign to the first root $\omega$ belonging to $(a, b, a')$, since the same number $a'$ enters into one of these forms as first coefficient and into the other as third coefficient. Consequently, in the equation
+include one or more reduced forms. To do this, note first that if $(a', b', a'')$ is a reduced form, its first root $\omega'$ must have the opposite sign to the first root $\omega$ of $(a, b, a')$, since the same number $a'$ occurs in one form as the first coefficient and in the other as the third. Consequently, in the equation
 \[
   \omega' = -\frac{1}{\omega-\delta},
 \]
-where $\omega$ is taken with its first value, one must choose the arbitrary integer $\delta$ so that $\omega'$ is numerically greater than unity and of opposite sign to $\omega$. This condition, which simply amounts to requiring that $\omega-\delta$ be numerically less than unity and of the same sign as $\omega$, can evidently be satisfied in all cases, and can be satisfied in only one way, by taking $\delta$ equal to the greatest integer contained in the numerical value of $\omega$ and giving it the sign of $\omega$. Since $\omega$ is numerically greater than unity, this integer $\delta$, which is now completely determined, can never be zero. It is thus proved that, among the forms $(a', b', a'')$, there is not more than one reduced form. We shall now show that the form corresponding to the value of $\delta$ we have just determined is actually reduced. Suppose that, in our equation
+where $\omega$ is taken with its first value, we must choose the arbitrary integer $\delta$ so that $\omega'$ is greater than one in absolute value and has the opposite sign to $\omega$. This condition merely requires that $\omega-\delta$ be less than one in absolute value and have the same sign as $\omega$. It can obviously always be met, and in only one way: take $\delta$ equal to the greatest integer contained in the absolute value of $\omega$ and give it the sign of $\omega$. Since $\omega$ is greater than one in absolute value, this integer $\delta$, which is now completely determined, can never be zero. This proves that among the forms $(a', b', a'')$ there is at most one reduced form. We will now show that the form corresponding to the value of $\delta$ we have just determined really is reduced. Suppose in our equation
 \[
-  \omega' = -\frac{1}{\omega-\delta},
+  \omega' = -\frac{1}{\omega-\delta}
 \]
-\DWPage{II}{170}$\omega$ denotes the second root; $\omega$ will have the same sign as $-\delta$, since $\delta$ has the same sign as the first value of $\omega$. The denominator $\omega-\delta$, whose second term is at least equal to unity, is therefore numerically greater, and consequently $\omega'$ is numerically less than unity, and its sign is the same as that of $\delta$, and hence also the same as that of the first root $\omega$; it is therefore opposite to that of the first root $\omega'$, as had to be the case.
+\DWPage{II}{170}that $\omega$ denotes the second root. Then $\omega$ has the same sign as $-\delta$, since $\delta$ has the sign of the first value of $\omega$. The denominator $\omega-\delta$, whose second term is at least one, is therefore greater in absolute value, and consequently $\omega'$ is less than one in absolute value. Its sign is the same as that of $\delta$, and hence of the first root $\omega$, so it is opposite to that of the first root $\omega'$, as it had to be.
 
-To obtain conveniently the middle coefficient $b'$ of the reduced form $(a', b', a'')$, which is now completely determined\footnote{See below (page 375)\textsuperscript{1)} the extract from a letter of M.~\scn{Dirichlet}. (J.~Liouville).\par\noindent\hspace*{1.2em}\textsuperscript{1)}\,Page 180 of this volume.\hfill F.}, let us remark that, according to what precedes, if one sets
+We can find the middle coefficient $b'$ of the reduced form $(a', b', a'')$, which is now completely determined\footnote{See below (page 375)\textsuperscript{1)} for the excerpt from a Letter from Mr.~\scn{Dirichlet}. (J.~Liouville).\par\noindent\hspace*{1.2em}\textsuperscript{1)} Page 180 of this volume.\Sig{F.}}, in a convenient way. By what precedes, if we put
 \[
   \omega - \delta = \sigma
 \]
-($\omega$ denoting the first root), $\sigma$ will be numerically less than unity and of the same sign as $\omega$. Let us replace $\delta$ by $\omega-\sigma$ in the equation
+(with $\omega$ denoting the first root), $\sigma$ is less than one in absolute value and has the same sign as $\omega$. Replace $\delta$ by $\omega-\sigma$ in the equation
 \[
-  b' = -b - a'\delta,
+  b' = -b - a'\delta
 \]
-and at the same time substitute for $\omega$ its value; one thus has
+and at the same time substitute the value of $\omega$. We then have
 \[
   b' = \sqrt{D} + a'\sigma.
 \]
-From this equation and from the fact that the fraction $\sigma$ has the same sign as $\omega$ and consequently the opposite sign to $a'$, it follows that $b'$ lies between $\sqrt{D}$ and $\sqrt{D} \mp a'$, taking the upper sign or the lower sign according as $a'$ is positive or negative. By means of this condition, joined with the congruence
+From this equation and the fact that the fraction $\sigma$ has the same sign as $\omega$, and therefore the opposite sign to $a'$, it follows that $b'$ lies between $\sqrt{D}$ and $\sqrt{D} \mp a'$, taking the upper or lower sign according as $a'$ is positive or negative. With this condition and the congruence
 \[
   b' \equiv -b \Dmod{a'},
 \]
-one will determine the value of $b'$ easily and without ambiguity.
+we can determine the value of $b'$ easily and unambiguously.
 
-By a similar argument, which can be simplified still further by reducing the question, according to a remark made above, to the one just treated, one proves that there exists one reduced form, and only one, $({}'a, {}'b, a)$, contiguous by the first part to the given form.
+By a similar argument, which can be made simpler still by using a remark made above to reduce the question to the one we have just dealt with, we can prove that there is one and only one reduced form $({}'a, {}'b, a)$ neighboring the given form by the first part.
 
 \par\Needspace{7\baselineskip}%
 \DWSection{\S~V.}
 
-Given a reduced form $\varphi_0$, let us compute the form $\varphi_1$ contiguous to $\varphi_0$ by the last part; let us likewise compute the form $\varphi_2$ contiguous to $\varphi_1$, and so on. Let us carry out a similar computation on the other side, and denote by $\varphi_{-1}$ the form contiguous to the proposed one by the first part, and so on. One thus obtains the following sequence of equivalent forms,
+Given a reduced form $\varphi_0$, let us calculate the form $\varphi_1$ neighboring $\varphi_0$ by the last part. In the same way, calculate the form $\varphi_2$ neighboring $\varphi_1$, and so on. Do the same on the other side, and denote by $\varphi_{-1}$ the form neighboring the given form by the first part, and so on. This gives the following sequence of equivalent forms,
 \[
   \ldots,\; \varphi_{-2},\; \varphi_{-1},\; \varphi_0,\; \varphi_1,\; \varphi_2,\; \ldots,
 \]
-\DWPage{II}{171}indefinite in both directions. Since the number of reduced forms belonging to a given determinant is finite, it evidently follows that the forms contained in this sequence are not all distinct from one another; and at the same time, since these forms have their first coefficients alternately positive and negative, two of them can be identical only if the difference of their indices is even. On the other hand, by the manner in which our sequence has been formed, each term completely determines the preceding and the following one, whence it follows that, if two forms are identical, the same is true of any two other forms respectively equidistant from the first two in the same direction, that is to say, such that the difference of their indices is the same as that of the indices of the first two. Since each form thus recurs on both sides, let $\varphi_{2n}$ be the first of the forms following $\varphi_0$ that is identical with $\varphi_0$. Then the forms
+extending indefinitely in both directions. \DWPage{II}{171}Since there are only finitely many reduced forms with a given determinant, it obviously follows that the forms in this sequence are not all different, and, since their first coefficients are alternately positive and negative, that two of them can be identical only if the difference of their indices is even. On the other hand, by the way we formed our sequence, each term completely determines the one before and the one after it. It follows that if two forms are identical, so are any two forms reached by moving the same distance in the same direction from each of them, that is, any two whose indices have the same difference as the indices of the original pair. Since each form thus recurs on both sides, let $\varphi_{2n}$ be the first form following $\varphi_0$ that is identical with $\varphi_0$. Then the forms
 \[
   \varphi_0,\; \varphi_1,\; \varphi_2,\; \ldots,\; \varphi_m,\; \ldots,\; \varphi_{2n-1}
 \]
-will all be distinct from one another. Indeed, we already assume that the first is not identical with any of the following ones, and if among the latter there were found two that were identical and whose indices differed by $2h$, it would follow, by the remark we have made, that $\varphi_0$ would also be identical with $\varphi_{2h}$, which is evidently contrary to our supposition, since $2h < 2n$. The $2n$ forms considered thus compose a period that repeats indefinitely in both directions, so that two forms $\varphi_\mu$, $\varphi_\nu$ are or are not identical according as their indices do or do not satisfy the congruence
+are all different. In fact, we are already assuming that the first is not identical with any of the ones that follow. And if there were two identical forms among the latter with indices differing by $2h$, it would follow from our remark that $\varphi_0$ must also be identical with $\varphi_{2h}$. This obviously contradicts our assumption, since $2h < 2n$. The $2n$ forms in question thus make up a period that repeats indefinitely in both directions, so that two forms $\varphi_\mu$, $\varphi_\nu$ are identical or not according as their indices satisfy or do not satisfy the congruence
 \[
   \mu \equiv \nu \Dmod{2n}.
 \]
-It is clear, moreover, that one may begin the period at any one of its terms, and that our sequence can also be obtained by repeating the following period, composed of the same forms,
+It is clear, besides, that we can start the period at any one of its terms, and that we can also get our sequence by repeating the following period, made up of the same forms:
 \[
   \varphi_m,\; \varphi_{m+1},\; \ldots,\; \varphi_{2n-1},\; \varphi_0,\; \varphi_1,\; \ldots,\; \varphi_{m-1}.
 \]
 
-Since, by \S~III, a form $\varphi_\nu$ and the roots $\omega_\nu$ belonging to that form determine each other reciprocally, the necessary and sufficient condition for the equality of two corresponding roots $\omega_\mu$, $\omega_\nu$ is also given by the congruence
+Since, by \S~III, a form $\varphi_\nu$ and its roots $\omega_\nu$ determine one another, the necessary and sufficient condition for two corresponding roots $\omega_\mu$, $\omega_\nu$ to be equal is also given by the congruence
 \[
   \mu \equiv \nu \Dmod{2n}.
 \]
 
-Let us denote, moreover, by $\delta_\nu$ the greatest integer contained in the absolute value of the first root $\omega_\nu$, taken with the sign of $\omega_\nu$; one will have \DWPage{II}{172}(\S~IV) between the corresponding roots $\omega_\nu$, $\omega_{\nu+1}$ the equation
+Let us also denote by $\delta_\nu$ the greatest integer contained in the absolute value of the first root $\omega_\nu$, taken with the sign of $\omega_\nu$. Then \DWPage{II}{172}(\S~IV) we have between the corresponding roots $\omega_\nu$, $\omega_{\nu+1}$ the equation
 \[
   \omega_\nu = \delta_\nu - \frac{1}{\omega_{\nu+1}}.
 \]
-Since $\delta_\nu$ is completely determined by the first root $\omega_\nu$, the congruence $\mu \equiv \nu \Dmod{2n}$ will entail the equality $\delta_\mu = \delta_\nu$. But the converse does not follow.
+Since $\delta_\nu$ is completely determined by the first root $\omega_\nu$, the congruence $\mu \equiv \nu \Dmod{2n}$ implies the equality $\delta_\mu = \delta_\nu$. But the converse does not follow.
 
-Since one may assign the index zero indifferently to any term of the sequence, we shall agree, in order to avoid useless distinctions, that the first coefficients of the forms of even index shall be positive. Under this convention, the sign of each first root $\omega_\nu$ and that of the corresponding value of $\delta_\nu$ will be that of $(-1)^\nu$, while the second root $\omega_\nu$ will have the opposite sign.
+Since we can assign index zero to any term of the sequence, to avoid unnecessary distinctions we will agree that the first coefficients of the forms with even indices are positive. Under this convention, each first root $\omega_\nu$ and the corresponding value of $\delta_\nu$ will have the sign of $(-1)^\nu$, while the second root $\omega_\nu$ will have the opposite sign.
 
-Finally, we shall denote by $k_\nu$ the absolute value of $\delta_\nu$, so that
+Finally, we will denote by $k_\nu$ the absolute value of $\delta_\nu$, so that
 \[
   \delta_\nu = (-1)^\nu k_\nu,
 \]
-and one will still have
+and we will again have
 \[
   k_\mu = k_\nu
 \]
 whenever $\mu$ and $\nu$ are congruent modulo $2n$.
 
-Let us multiply the preceding equation
+Multiply the preceding equation
 \[
-  \omega_\nu = \delta_\nu - \frac{1}{\omega_{\nu+1}} = (-1)^\nu k_\nu - \frac{1}{\omega_{\nu+1}},
+  \omega_\nu = \delta_\nu - \frac{1}{\omega_{\nu+1}} = (-1)^\nu k_\nu - \frac{1}{\omega_{\nu+1}}
 \]
-and all the analogous equations that follow it, by $\pm 1$, $\mp 1$ alternately, according as $\nu$ is even or odd; there will come
+and all the analogous equations that follow it by $\pm 1$, $\mp 1$ alternately, according as $\nu$ is even or odd. This gives
 \[
   \pm\omega_\nu = k_\nu + \frac{1}{\mp\omega_{\nu+1}},\qquad
   \mp\omega_{\nu+1} = k_{\nu+1} + \frac{1}{\pm\omega_{\nu+2}},\qquad \cdots\ .
 \]
-If one supposes that the corresponding roots $\omega_\nu$, $\omega_{\nu+1}$, $\omega_{\nu+2}$, $\ldots$ are the first roots, then $\pm\omega_\nu$, $\mp\omega_{\nu+1}$, $\pm\omega_{\nu+2}$, $\ldots$ will be positive quantities greater than unity. One thus obtains the normal periodic continued-fraction expansion by
+If we take the corresponding roots $\omega_\nu$, $\omega_{\nu+1}$, $\omega_{\nu+2}$, $\ldots$ to be the first roots, then $\pm\omega_\nu$, $\mp\omega_{\nu+1}$, $\pm\omega_{\nu+2}$, $\ldots$ are positive quantities greater than one. We thus get the normal expansion as a purely\Sic{16} periodic continued fraction,
 \[
   \pm\omega_\nu = (k_\nu, k_{\nu+1}, k_{\nu+2}, \ldots),
 \]
@@ -332,40 +333,40 @@ Similarly, from the equation
 \[
   \omega_{\nu-1} = \delta_{\nu-1} - \frac{1}{\omega_\nu},
 \]
-\DWPage{II}{173}which may be written in the form
+\DWPage{II}{173}which we can write in the form
 \[
   \frac{1}{\omega_\nu} = \delta_{\nu-1} - \frac{1}{\left(\dfrac{1}{\omega_{\nu-1}}\right)},
 \]
-and from the analogous equations that precede it, one can derive the reciprocal value of the second root
+and from the analogous equations preceding it, we can find the reciprocal of the second root,
 \[
-  \frac{1}{\omega_\nu} = (-1)^{\nu-1}(k_{\nu-1}, k_{\nu-2}, \ldots, k_{\nu-2n};\; k_{\nu-1}, k_{\nu-2}, \ldots),
+  \frac{1}{\omega_\nu} = (-1)^{\nu-1}(k_{\nu-1}, k_{\nu-2}\Sic{18}, \ldots, k_{\nu-2n};\; k_{\nu-1}, k_{\nu-2}, \ldots).
 \]
-and one sees that the period which presents itself here, whose terms may be written thus:
+We see that the period that appears here, whose terms can be written as follows,
 \[
   k_{2n+\nu-1},\; k_{2n+\nu-2},\; \ldots,\; k_{\nu+1},\; k_\nu,
 \]
-is obtained by reversing the order of the terms of the period corresponding to the expansion of the first root.
+is formed by reversing the order of the terms in the period for the expansion of the first root.
 
-It is further to be remarked that, for the sequence of numbers of which $k_\mu$ is the general term, a period of $2n$ terms is the shortest period of an even number of terms whose repetition can produce this sequence. For if there existed a shorter one of $2m$ terms, it would then follow from the expansion we have found for the first root $\omega_\nu$ that $\omega_0$ would coincide with $\omega_{2m}$, and consequently $\varphi_0$ with $\varphi_{2m}$, whereas on the contrary we have assumed that $2n$ was the least index giving $\varphi_{2n}$ identical with $\varphi_0$.
+Note also that for the sequence of numbers with general term $k_\mu$, a period of $2n$ terms is the shortest period with an even number of terms whose repetition can produce this sequence. For if there were a shorter one with $2m$ terms, it would follow from the expansion we found for the first root $\omega_\nu$ that $\omega_0$ coincided with $\omega_{2m}$, and hence that $\varphi_0$ coincided with $\varphi_{2m}$. But we assumed that $2n$ was the smallest index that made $\varphi_{2n}$ identical with $\varphi_0$.
 
-Finally, let us observe that the totality of reduced forms belonging to a given determinant can always be partitioned into periods such as those we have considered in this section. After having computed, starting from a certain reduced form, the period to which this form belongs, if this period does not contain all reduced forms, one proceeds in the same manner starting from one of the remaining forms. The second period thus found consists of forms all distinct from one another, and evidently also distinct from those of the first period. One will continue in this manner to compute new periods, until one has exhausted all reduced forms.
+Finally, note that all the reduced forms with a given determinant can always be split into periods like the ones we have considered in this section. Start from a certain reduced form and calculate the period to which it belongs. If that period does not contain all the reduced forms, proceed in the same way starting from one of the remaining forms. The second period thus found consists of forms that are all different from one another and obviously different from those in the first period as well. We go on calculating new periods in this way until we have exhausted all the reduced forms.
 
 \par\Needspace{7\baselineskip}%
 \DWSection{\S~VI.}
 
-Let us now approach the problem of deciding whether two given forms are or are not equivalent. Since one can easily deduce from each form a reduced form equivalent to it, and since, moreover, the \DWPage{II}{174}forms that belong to the same period are always equivalent, it remains only to investigate whether forms belonging to different periods can be equivalent. In this investigation, it is evident that the two forms to be compared may be chosen arbitrarily among those of their respective periods. We shall accordingly suppose that the first coefficients of the two forms
+Let us now take up the problem of deciding whether or not two given forms are equivalent. Since a reduced form equivalent to any given form is easy to find, and since, moreover, the \DWPage{II}{174}forms belonging to the same period are always equivalent, all that remains is to ask whether forms belonging to different periods can be equivalent. In looking into this, it is obvious that each of the two forms we are to compare can be chosen arbitrarily from its own period. We will therefore assume that the first coefficients of the two forms
 \[
   \varphi_0 = (a, b, c),\qquad \Phi_0 = (A, B, C)
 \]
-are positive; we shall assign to each of them, in its period, the index zero; we shall retain, for the period of the first, all the notation of \S~V, and we shall employ for the period of the second the corresponding capital letters; so that the first roots belonging to our two forms will be represented by the normal continued fractions:
+are positive. We will assign each form index zero in its period, keep all the notation of \S~V for the period of the first, and use the corresponding capital letters for the period of the second. Thus the first roots of our two forms will be represented by the normal continued fractions
 \[
   \omega_0 = (k_0, k_1, k_2, \ldots),\qquad \Omega_0 = (K_0, K_1, K_2, \ldots).
 \]
-If one now supposes that the two forms are equivalent, and that the first is transformed into the second by the substitution $\begin{pmatrix}\alpha, & \beta \\ \gamma, & \delta\end{pmatrix}$, one will have by \S~III, 1,
+If we now assume the two forms are equivalent and the first is changed into the second by the substitution $\begin{pmatrix}\alpha, & \beta \\ \gamma, & \delta\end{pmatrix}$, then by \S~III, 1\textsuperscript{o}, we have
 \[
   \alpha\delta - \beta\gamma = 1,\qquad \omega_0 = \frac{\gamma+\delta\Omega_0}{\alpha+\beta\Omega_0}.
 \]
-It is easy to see that $\alpha$ cannot be zero. For one would then have
+It is easy to see that $\alpha$ cannot be zero. For then we would have
 \[
   \gamma = \pm 1,
 \]
@@ -373,176 +374,176 @@ and consequently
 \[
   A = c,
 \]
-which is contrary to the hypothesis made concerning the signs of the coefficients. We therefore have, by \S~II, 1, an equation of the form
+contrary to the assumption we made about the signs of the coefficients. So by \S~II, 1\textsuperscript{o}, we have an equation of the form
 \[
   \omega_0 = (\lambda, m, \ldots, r, \sigma, \Omega_0) = (\lambda, m, \ldots, r, \sigma, K_0, K_1, \ldots, K_\nu, \ldots),
 \]
-the terms $\lambda$, $m$, $\ldots$, $r$, $\sigma$ being even in number, $2g$. If one now reduces the continued fraction to normal form according to \S~I, then, since $\omega_0$ is positive, the number of terms preceding a term $K_\nu$, from which onward the fraction undergoes no further change, will vary by an even number $2h$, $h$ being positive or negative according as the number of terms increases or decreases, and being also able to be zero, as happens, among other cases, if the original fraction already has the normal form. After the transformation, the continued fraction must be identical with that representing $\omega_0$. One therefore has, for every value of the index $\nu$ \DWPage{II}{175}exceeding a certain limit,
+where the terms $\lambda$, $m$, $\ldots$, $r$, $\sigma$ are even in number, namely $2g$. If we now bring this continued fraction into normal form, following \S~I, then, since $\omega_0$ is positive, the number of terms before a term $K_\nu$, from which onward the fraction undergoes no further change, will change by an even number $2h$. Here $h$ is positive or negative according as the number of terms increases or decreases, and can also be zero, as happens, for instance, if the original fraction is already in normal form. After the transformation, the continued fraction must be identical with the one representing $\omega_0$. Thus for every value of the index $\nu$ \DWPage{II}{175}beyond a certain limit we have
 \[
   K_\nu = k_{2g+2h+\nu}.
 \]
-Let us write $2Ni+\nu$ in place of $\nu$, $2Ni$ denoting a sufficiently large multiple of $2N$. The new $\nu$ may receive any positive value whatever, zero included, and one will have, upon neglecting $2Ni$ in the index of $K$, and reducing, in the index of $k$, $2g+2h+2Ni$ to its \emph{minimum} residue $2m$ modulo $2n$,
+Write $2Ni+\nu$ instead of $\nu$, with $2Ni$ denoting a sufficiently large multiple of $2N$. The new $\nu$ can take any positive value, including zero, and by dropping $2Ni$ from the index of $K$ and reducing $2g+2h+2Ni$ in the index of $k$ to its \emph{least} residue $2m$ modulo $2n$, we will have
 \[
   K_\nu = k_{2m+\nu}.
 \]
-One obtains consequently
+Hence we get
 \[
   \Omega_0 = \omega_{2m},
 \]
-and hence
+and therefore
 \[
-  \Phi_0 = \varphi_{2m},
+  \Phi_0 = \varphi_{2m}.
 \]
-that is to say, the second form is contained in the period belonging to the first, and corresponds, in that period, to the index $2m$. Therefore forms belonging to different periods cannot be equivalent.
+That is, the second form is contained in the period of the first, where it corresponds to the index $2m$. So forms belonging to different periods cannot be equivalent.
 
 \par\Needspace{7\baselineskip}%
 \DWSection{\S~VII.}
 
-Having given a simple proof of the most difficult proposition in the theory of forms of the second degree of positive determinant, it remains for us to indicate in a few words the modifications that the rest of the theory must undergo, in conformity with our mode of proof, in those points which rest either on the proposition itself or on the principles that serve to establish it.
+Now that we have given a simple proof of the most difficult proposition in the theory of forms of the second degree of positive determinant, it remains to say briefly what changes our way of proving it calls for in the rest of the theory, in those parts that depend either on the proposition itself or on the principles used to establish it.
 
-Since the operations by which one recognizes the equivalence of two forms always furnish a first substitution by means of which one of the forms is transformed into the other, there remains only this problem to solve in order to complete what concerns the equivalence and transformation of forms: Knowing one transformation of a form into another, to deduce from it all the other transformations that fulfill the same object. This problem reduces easily to the following simpler one: To find the expression for all transformations of a form into itself; and one may suppose, moreover, that the coefficients of the form have no common divisor; for every substitution by which a form is transformed into itself operates in the same way upon the form obtained by removing the common divisor, and \emph{vice versa}. Now let $(a, b, c)$ be a form whose coefficients $a$, $b$, $c$ have no common divisor; the greatest common divisor of $a$, $2b$, $c$ \DWPage{II}{176}will have a numerical value equal to $1$ or to $2$, which we shall denote by $\sigma$, the case $\sigma = 2$ being able to occur only when the determinant $D = b^2 - ac$ is of the form $4h+1$. This being laid down, it is proved\footnote{\emph{Disq.\ arith.}, page 181, or Crelle's Journal, vol.~XXIV, page 328\textsuperscript{1)}. The second of these two proofs is given for complex numbers; but it applies, without changing a single word, to real numbers, assuming that the letter $\omega$ there denotes what we designate here by $\sigma$. --- See moreover the \emph{Addition}, page 373.\textsuperscript{2)}\par\noindent\hspace*{1.2em}\textsuperscript{1)}\,Vol.~I, p.~573 of this edition of G.~Lejeune Dirichlet's \emph{Werke}.\par\noindent\hspace*{1.2em}\textsuperscript{2)}\,P.~178 of this volume.\hfill F.} that all substitutions by which a form is transformed into itself are obtained by means of the equations
+Since the operations by which we recognize that two forms are equivalent always give us a first substitution that changes one form into the other, there is only one problem left to solve to complete what concerns the equivalence and transformation of forms: Given one transformation of a form into another, deduce all the other transformations that do the same thing. This problem easily reduces to the simpler one of finding the expression for all transformations of a form into itself. We can also assume that the coefficients of the form have no common divisor; for any substitution by which a form is transformed into itself acts in the same way on the form we get by removing the common divisor, and vice versa. Now let $(a, b, c)$ be a form whose coefficients $a$, $b$, $c$ have no common divisor. The greatest common divisor of $a$, $2b$, $c$ \DWPage{II}{176}will have absolute value $1$ or $2$, and we will denote it by $\sigma$; the case $\sigma = 2$ can occur only when the determinant $D = b^2 - ac$ is of the form $4h+1$. With that settled, we can prove\footnote{Disq. arith. page 181, or Journal de Crelle, vol.~XXIV, page 328\textsuperscript{1)}. The second of these two proofs is given for complex numbers, but it applies to real numbers without changing a word, if we suppose that the letter $\omega$ there represents what we denote here by $\sigma$.~--- See also the \emph{Addition}, page 373.\textsuperscript{2)}\par\noindent\hspace*{1.2em}\textsuperscript{1)} Vol.~I, p.~573 of this edition of G.~Lejeune Dirichlet's works.\par\noindent\hspace*{1.2em}\textsuperscript{2)} P.~178 of this volume.\Sig{F.}} that all substitutions by which a form changes into itself are given by the equations
 \begin{equation}\tag{1}
   \alpha = \frac{t-bu}{\sigma},\qquad \beta = -\frac{cu}{\sigma},\qquad \gamma = \frac{au}{\sigma},\qquad \delta = \frac{t+bu}{\sigma},
 \end{equation}
-where one puts for $t$, $u$ all integers that simultaneously satisfy the relation
+where for $t$, $u$ we take all the integers that together satisfy the relation
 \[
-  t^2 - Du^2 = \sigma^2;
+  t^2 - Du^2 = \sigma^2.
 \]
-and one shows at the same time that the complete solution of this indeterminate equation can be easily deduced from the solution expressed in the least positive integers.
+At the same time, we show that the complete solution of this indeterminate equation can be deduced easily from the solution expressed in the smallest positive integers.
 
-One can now take advantage of the mutual dependence of the two problems for the solution of the indeterminate equation, since the transformation problem can be solved directly in the case of a reduced form. We may here suppose $a$ positive in the reduced form, and restrict ourselves to considering the substitutions all of whose coefficients $\alpha$, $\beta$, $\gamma$, $\delta$ are positive. Let
+We can now use the dependence of the two problems on each other to solve the indeterminate equation, since the transformation problem can be solved directly for a reduced form. Here we can suppose $a$ positive in the reduced form and consider only substitutions whose coefficients $\alpha$, $\beta$, $\gamma$, $\delta$ are all positive. Let
 \[
   \omega = (k_0, k_1, k_2, \ldots, k_{2n-1};\; k_0, k_1, \ldots)
 \]
-be the normal periodic continued-fraction expansion of the first root belonging to the form $(a, b, c)$, and let us denote by $\frac{\gamma}{\alpha}$, $\frac{\delta}{\beta}$ two consecutive convergents, the second of which corresponds to the last term $k_{2n-1}$ of a period; one then has
+be the normal expansion as a periodic continued fraction of the first root of the form $(a, b, c)$, and let $\frac{\gamma}{\alpha}$, $\frac{\delta}{\beta}$ denote two consecutive convergents, the second corresponding to the last term $k_{2n-1}$ of a period. We then have
 \[
   \alpha\delta - \beta\gamma = 1,\qquad \omega = \frac{\gamma+\delta\omega}{\alpha+\beta\omega},
 \]
-and from these equations it follows, by \S~III, 2, upon supposing that the two forms considered are identical, that our form is transformed into itself by the substitution composed of the four positive coefficients $\alpha$, $\beta$, $\gamma$, $\delta$. Conversely, it is easy to show that all substitutions of the kind of which we speak can be obtained in this way. Indeed, let $\alpha$, $\beta$, $\gamma$, $\delta$ \DWPage{II}{177}be the coefficients of such a substitution; one concludes from \S~III, 1, that the two preceding equalities hold. Now putting the second of these equations, which is satisfied by both roots, in the form
+and from these equations it follows by \S~III, 2\textsuperscript{o}, with the two forms there taken to be identical, that our form is changed into itself by the substitution with the four positive coefficients $\alpha$, $\beta$, $\gamma$, $\delta$. Conversely, it is easy to see that all substitutions of the kind we are discussing can be found in this way. Indeed, let $\alpha$, $\beta$, $\gamma$, $\delta$ \DWPage{II}{177}be the coefficients of such a substitution. We conclude from \S~III, 1\textsuperscript{o}, that the preceding two equalities hold. Now put the second of these equations, which both roots satisfy, in the form
 \[
-  \beta\omega^2 + (\alpha-\delta)\omega - \gamma = 0,
+  \beta\omega^2 + (\alpha-\delta)\omega - \gamma = 0.
 \]
-and remarking that the first of these roots lies between $1$ and $\infty$, and the second between $-1$ and $0$, it follows that the left-hand side must be negative for $\omega = 1$ and positive for $\omega = -1$. One thus obtains the two inequalities
+The first of these roots lies between $1$ and $\infty$, and the second between $-1$ and $0$, so the left-hand side must be negative when $\omega = 1$ and positive when $\omega = -1$. This gives the two inequalities
 \begin{equation}\tag{2}
   \gamma - \alpha > \beta - \delta,\qquad \delta - \gamma > \alpha - \beta,
 \end{equation}
-and from them one easily deduces these two others\footnote{Cf.\ the note on p.~157 of this volume.\hfill F.}
+from which we readily deduce these two others\footnote{See the note on p.~157 of this volume.\Sig{F.}}:
 \[
-  \delta > \gamma,\qquad \gamma \geqq \alpha,
+  \delta > \gamma,\qquad \gamma \geqq \alpha.
 \]
-the first of which is verified in the following way: If one started from the contrary supposition $\delta \leqq \gamma$, since $\alpha\delta > \beta\gamma$, it would follow that $\alpha > \beta$, or $\alpha - \beta > 0$, and consequently, by virtue of the second of inequalities (2), $\delta > \gamma$. If one supposed, secondly, that $\alpha > \gamma$, one could not have at the same time $\delta > \beta$, because then $\alpha\delta$ would exceed $\beta\gamma$ by at least three units. But from $\beta - \delta \geqq 0$, it would follow, by the first of inequalities (2), that $\gamma > \alpha$. Therefore, since the supposition $\alpha > \gamma$ leads to a contradiction, one necessarily has $\gamma \geqq \alpha$.
+The first can be verified as follows. If we started from the contrary assumption $\delta \leqq \gamma$, then since $\alpha\delta > \beta\gamma$, it would follow that $\alpha > \beta$, or $\alpha - \beta > 0$, and hence by the second of the inequalities (2) that $\delta > \gamma$. If, in the second place, we supposed $\alpha > \gamma$, we could not at the same time have $\delta > \beta$, for then $\alpha\delta$ would exceed $\beta\gamma$ by at least three units. But from $\beta - \delta \geqq 0$, it would follow by the first of the inequalities (2) that $\gamma > \alpha$. Since the assumption $\alpha > \gamma$ leads to a contradiction, we must therefore have $\gamma \geqq \alpha$.
 
-All the hypotheses made in \S~II, 2, are therefore realized here, and one has
+So all the assumptions made in \S~II, 2\textsuperscript{o}, hold here, and we have
 \[
   \frac{\gamma}{\alpha} = (l, m, \ldots, r),\qquad
   \frac{\delta}{\beta} = (l, m, \ldots, r, s),\qquad
   \omega = (l, m, \ldots, r, s, \omega).
 \]
 
-If one substitutes for $\omega$ the normal expansion assumed above for the first root, one obtains two normal continued-fraction expansions equal to each other and consequently identical. Therefore the sequence $l$, $m$, $\ldots$, $r$, $s$ necessarily consists of one or more periods such as $k_0$, $k_1$, $\ldots$, $k_{2n-1}$, and $\frac{\gamma}{\alpha}$, $\frac{\delta}{\beta}$ are, as we announced, two consecutive convergents corresponding to the end of a period. Now, since $\alpha$, $\beta$, $\gamma$, $\delta$ evidently increase as one passes from one period to the next, it follows that the smallest positive values one can give to the coefficients of a substitution are those corresponding to the end of the first period, and it is easy to assure oneself that these values are obtained by giving to $t$ and $u$, in equations (1), their \emph{minimum} positive values. Indeed, the first and the fourth \DWPage{II}{178}of these equations give
+If we replace $\omega$ by the normal expansion assumed above for the first root, we get two normal continued fraction expansions that are equal and therefore identical. The sequence $l$, $m$, $\ldots$, $r$, $s$ must therefore consist of one or more periods like $k_0$, $k_1$, $\ldots$, $k_{2n-1}$, and $\frac{\gamma}{\alpha}$, $\frac{\delta}{\beta}$ are, as we said they would be, two consecutive convergents corresponding to the end of a period. Now since $\alpha$, $\beta$, $\gamma$, $\delta$ obviously increase as we go from one period to the next, it follows that the smallest positive values we can give the coefficients of a substitution are those corresponding to the end of the first period, and it is easy to see that these values are found by giving $t$ and $u$, in equations (1), their \emph{smallest} positive values. Indeed, the first and fourth \DWPage{II}{178}of these equations give
 \[
   \alpha\delta = \frac{t^2 - b^2 u^2}{\sigma^2} = \frac{t^2 - Du^2}{\sigma^2} - \frac{acu^2}{\sigma^2} = 1 - \frac{acu^2}{\sigma^2}.
 \]
-Now, $-ac$ being positive, $\alpha$ and $\delta$ always have the same sign, which, on account of
+Now since $-ac$ is positive, $\alpha$ and $\delta$ always have the same sign, which, because
 \[
   \alpha + \delta = \frac{2t}{\sigma},
 \]
-is also the sign of $t$. One sees in the same manner, from the expressions for $\beta$ and $\gamma$, that these latter quantities, when they are not both zero (which would suppose $u = 0$), also have the same sign as $u$. The sought positive substitutions $\alpha$, $\beta$, $\gamma$, $\delta$ are therefore obtained by means of positive values of $t$ and $u$, and since $\beta$ and $\gamma$ increase with $u$, the substitution expressed in the least possible numbers corresponds to the \emph{minimum} positive values of $t$ and $u$. Consequently, once the others have been determined with the aid of the continued fraction, these will be given by the equations
+is also the sign of $t$. In the same way, the expressions for $\beta$ and $\gamma$ show that these two quantities, when they are not both zero (which would mean $u = 0$), both have the same sign as $u$. The substitutions with positive coefficients $\alpha$, $\beta$, $\gamma$, $\delta$ that we seek are therefore given by positive values of $t$ and $u$. Since $\beta$ and $\gamma$ increase with $u$, the substitution expressed by the smallest possible numbers corresponds to the \emph{smallest} positive values of $t$ and $u$. Consequently, once the four coefficients have been determined with the aid of the continued fraction, $t$ and $u$ will be given by the equations
 \[
   t = \frac{\sigma}{2}(\delta+\alpha),\qquad u = \frac{\sigma}{2b}(\delta-\alpha).
 \]
 
 \par\Needspace{7\baselineskip}%
-\DWSection{Addition to This Memoir; by the Author.}
+\DWSection{Addition to this memoir, by the author.}
 
-In order that the reader may be spared having to consult the writings cited in the Note relating to \S~VII, we shall prove in a few words the formulas recalled at the point to which that Note refers.
+To spare the reader having to turn to the works cited in the Note to \S~VII, we will prove in a few words the formulas recalled in the passage to which that Note refers.
 
 The necessary and sufficient conditions for the substitution
 \[
   \begin{pmatrix}\alpha, & \beta \\ \gamma, & \delta\end{pmatrix}
 \]
-to transform the form $(a, b, c)$ into itself are evidently expressed by these equations
+to change the form $(a, b, c)$ into itself are obviously expressed by these equations:
 \begin{gather*}
   \alpha\delta - \beta\gamma = 1,\qquad a(\alpha^2-1) + 2b\alpha\gamma + c\gamma^2 = 0, \\
-  a\alpha\beta + 2b\beta\gamma + c\gamma\delta = 0,
+  a\alpha\beta + 2b\beta\gamma + c\gamma\delta = 0.
 \end{gather*}
-the third of which has been simplified by replacing $\alpha\delta$ with $\beta\gamma + 1$. By adding the last two equations after having multiplied them by $\delta$ and $-\gamma$, and then after having multiplied them by $-\beta$ and $\alpha$ while having regard to the first, one obtains this new system of equations
+The third has been simplified by replacing $\alpha\delta$ with $\beta\gamma + 1$. Adding the last two after multiplying them by $\delta$ and $-\gamma$, and then after multiplying them by $-\beta$ and $\alpha$, and taking account of the first equation, we get this new system of equations:
 \[
-  \alpha\delta - \beta\gamma = 1,\qquad a(\alpha-\delta) + 2b\gamma = 0,\qquad a\beta + c\gamma = 0,
+  \alpha\delta - \beta\gamma = 1,\qquad a(\alpha-\delta) + 2b\gamma = 0,\qquad a\beta + c\gamma = 0.
 \]
-completely equivalent to the original system, which is deduced from it by taking the sum \DWPage{II}{179}of the last two equations just written after having multiplied them first by $\alpha$, $\gamma$, and then by $\beta$, $\delta$. Since $a$ is not zero, if we set $\gamma = a\psi$, the rational quantity $\psi$ will be completely determined by $\gamma$, and our last two equalities may be replaced by the following:
+It is entirely equivalent to the original system, which can be recovered from it by adding \DWPage{II}{179}the last two equations just written, after multiplying them first by $\alpha$, $\gamma$, and then by $\beta$, $\delta$. Since $a$ is nonzero, if we put $\gamma = a\psi$, the rational quantity $\psi$ is completely determined by $\gamma$, and our last two equalities can be replaced by these:
 \begin{equation}\tag{1}
   \delta - \alpha = 2b\psi,\qquad \beta = -c\psi,\qquad \gamma = a\psi.
 \end{equation}
-Now, since $\delta-\alpha$, $\beta$, $\gamma$ are integers, and the greatest common divisor of $a$, $2b$, $c$ has been denoted by $\sigma$, $\psi$ will necessarily be of the form $\frac{u}{\sigma}$, where $u$ is an integer, and we shall have
+Now since $\delta-\alpha$, $\beta$, $\gamma$ are integers, and the greatest common divisor of $a$, $2b$, $c$ has been denoted by $\sigma$, $\psi$ must be of the form $\frac{u}{\sigma}$, where $u$ is an integer, and we will have
 \[
   \delta - \alpha = \frac{2bu}{\sigma},\qquad \beta = -\frac{cu}{\sigma},\qquad \gamma = \frac{au}{\sigma}.
 \]
 
-If now, in the equation
+Now if in the equation
 \[
-  (\delta+\alpha)^2 = (\delta-\alpha)^2 + 4\alpha\delta = (\delta-\alpha)^2 + 4\beta\gamma + 4,
+  (\delta+\alpha)^2 = (\delta-\alpha)^2 + 4\alpha\delta = (\delta-\alpha)^2 + 4\beta\gamma + 4
 \]
-we substitute the preceding expressions and then multiply by $\sigma^2$, there will come
+we substitute the preceding expressions and then multiply by $\sigma^2$, we get
 \[
   [\sigma(\delta+\alpha)]^2 = 4[(b^2-ac)u^2+\sigma^2] = 4(Du^2+\sigma^2),
 \]
-whence we conclude that $\sigma(\delta+\alpha)$ is even. Setting therefore
+from which we conclude that $\sigma(\delta+\alpha)$ is even. So if we put
 \[
   \sigma(\delta+\alpha) = 2t,
 \]
-$t$ being an integer, the last equation will take the form
+with $t$ an integer, the last equation takes the form
 \begin{equation}\tag{2}
   t^2 - Du^2 = \sigma^2,
 \end{equation}
-and our integers $\alpha$, $\beta$, $\gamma$, $\delta$ will be expressed by the following formulas:
+and our integers $\alpha$, $\beta$, $\gamma$, $\delta$ are expressed by the following formulas:
 \[
   \alpha = \frac{t-bu}{\sigma},\qquad \beta = -\frac{cu}{\sigma},\qquad \gamma = \frac{au}{\sigma},\qquad \delta = \frac{t+bu}{\sigma}.
 \]
 
-Having proved that the coefficients of every substitution transforming the form $(a, b, c)$ into itself are expressible by means of the preceding formulas in terms of two integers $t$ and $u$ connected with each other by equation (2), it remains for us to show that, conversely, every integral solution $(t, u)$ of this last equation gives integral values for $\alpha$, $\beta$, $\gamma$, $\delta$, and that these values satisfy equations (1), which express the sufficient conditions for the substitution formed with the coefficients $\alpha$, $\beta$, $\gamma$, $\delta$ to transform the form $(a, b, c)$ into itself. The first point, which is evident when $\sigma = 1$, is proved for $\sigma = 2$ by observing that since $D$ and $b$ are odd in this case, $t$ and $u$ will evidently both be even or both be odd; and it is no less easy to verify the second assertion: it suffices to substitute $\alpha$, $\beta$, $\gamma$, $\delta$ into equations (1), having regard to equation (2).
+Now that we have proved that the coefficients of every substitution that changes the form $(a, b, c)$ into itself can be expressed by the preceding formulas in terms of two integers $t$ and $u$ linked by equation (2), it remains to show the converse: every integer solution $(t, u)$ of that equation gives integer values for $\alpha$, $\beta$, $\gamma$, $\delta$, and these values satisfy equations (1), which express the conditions sufficient for the substitution with coefficients $\alpha$, $\beta$, $\gamma$, $\delta$ to change the form $(a, b, c)$ into itself. The first point, which is obvious when $\sigma = 1$, is proved for $\sigma = 2$ by noting that, since $D$ and $b$ are odd in this case, $t$ and $u$ are obviously either both even or both odd. The second assertion is no harder to verify: it is enough to substitute $\alpha$, $\beta$, $\gamma$, $\delta$ in equations (1) and take account of equation (2).
 
-\noindent\hfill (Toul, 14 August 1857).
+\noindent\hfill (Toul, August 14, 1857).
 
 \par\Needspace{7\baselineskip}%
-\DWSection{\textnormal{\DWPage{II}{180}}Extract from a Letter of M.~Dirichlet to M.~Liouville.}
+\DWSection{\textnormal{\DWPage{II}{180}}Extract from a letter of Mr.~Dirichlet to Mr.~Liouville.}
 
-``$\ldots$ On looking over the memoir that M.~\scn{Hoüel} recently translated (I saw the translation in your hands at Toul), I noticed that it could be made more complete, without lengthening it, by taking advantage of a remark that I have had occasion to make in my lectures. If therefore this memoir is not yet printed, please make in it the change indicated below\footnote{This letter reached me only at the moment when I was about to give the final approval to print. To avoid a difficult resetting, I leave the earlier wording standing, which, moreover, was already very satisfactory; but I append the new wording, from which our readers will profit in accordance with the wish of the illustrious author.\par\noindent\hfill (\scn{J.~Liouville}).}.
+``$\ldots$ Glancing through the memoir that Mr.~\scn{Hoüel} recently translated (I saw the translation in your hands at Toul), I realized that it could be made more complete without making it longer, by using a remark I had occasion to make in my lectures. So if the memoir has not yet been printed, please make the change indicated below\footnote{This Letter did not reach me until I was about to give the final order to print. To avoid a difficult rearrangement, I am keeping the old wording, which in any case was already very satisfactory. But I am adding the new version, from which our readers will benefit, in keeping with the wish of its illustrious author.\par\noindent\hfill (\scn{J.~Liouville}).}.
 
 ``The last two paragraphs of \S~IV are to be replaced by the following:
 
-``To determine the coefficient $b'$, one will remark that, since the reciprocal value of the first of the roots belonging to the form $(a', b', a'')$ must be a quantity $\sigma$ numerically less than unity and of the same sign as $a'$, one will have
+``To determine the coefficient $b'$, note that the reciprocal of the first root of the form $(a', b', a'')$ must be a quantity $\sigma$ less than one in absolute value and of the same sign as $a'$. Thus we have
 \[
-  \sigma = \frac{-b'+\sqrt{D}}{a'},\qquad b' = \sqrt{D} - a'\sigma,
+  \sigma = \frac{-b'+\sqrt{D}}{a'},\qquad b' = \sqrt{D} - a'\sigma;
 \]
-that is to say, $b'$ lies between $\sqrt{D}$ and $\sqrt{D}-(a')$, $(a')$ denoting the absolute value of $a'$. This condition, joined with the congruence $b' \equiv -b \Dmod{a'}$, serves to determine $b'$ without ambiguity and in an easy manner.
+that is, $b'$ lies between $\sqrt{D}$ and $\sqrt{D}-(a')$, where $(a')$ denotes the absolute value of $a'$. This condition, together with the congruence $b' \equiv -b \Dmod{a'}$, lets us determine $b'$ unambiguously and easily.
 
-``One proves in a completely similar manner that there always exists a unique reduced form contiguous to the proposed one on the left, and this also follows from the preceding case by means of the remark made above.
+``It can be proved in much the same way that there is always a unique reduced form neighboring the given one on the left, and this also follows from the previous case by the remark made above.
 
-``We shall close this section by showing that one can always obtain a reduced form equivalent to any given form $(a, b, a')$. To this end one will form the sequence of forms
+``We will finish this section by showing that we can always find a reduced form equivalent to any given form $(a, b, a')$. To do so we form the sequence of forms
 \[
   (a, b, a'),\quad (a', b', a''),\quad (a'', b'', a'''),\quad \ldots,
 \]
-each of which is deduced from the one preceding it by the procedure indicated above, the second for example from the first, by determining $b'$ through the double condition of satisfying the congruence $b' \equiv -b \Dmod{a'}$ and of lying between $\sqrt{D}$ and $\sqrt{D}-(a')$. It is easy to assure oneself that the forms thus obtained will eventually all be reduced forms, and that this will occur at the latest when one has arrived at a form whose first coefficient does not numerically exceed the third, a circumstance that cannot fail to present itself, since the positive \DWPage{II}{181}integers
+each derived from the one before it by the procedure described above. For example, the second is derived from the first by determining $b'$ from the two conditions that it satisfy the congruence $b' \equiv -b \Dmod{a'}$ and that it lie between $\sqrt{D}$ and $\sqrt{D}-(a')$. It is easy to see that from some point on the forms we get in this way are all reduced, and that this happens at the latest when we come to a form whose first coefficient does not exceed the third in absolute value. This is bound to happen, since the \DWPage{II}{181}positive integers
 \[
   (a),\; (a'),\; (a''),\; \ldots
 \]
-cannot decrease indefinitely.
+cannot go on decreasing indefinitely.
 
-``It therefore remains to prove that a form such as
+``What we have to prove, then, is that a form such as
 \[
   (A, B, C),
 \]
-where $(A) \leqq (C)$ and $B$ lies between $\sqrt{D}$ and $\sqrt{D}-(A)$, is a reduced form.
+with $(A) \leqq (C)$ and $B$\Sic{21} lying between $\sqrt{D}$ and $\sqrt{D}-(A)$, is a reduced form.
 
-``By virtue of the last condition, one has
+``By the last condition, we have
 \[
   B = \sqrt{D} - A\sigma,\qquad \sigma = \frac{-B+\sqrt{D}}{A},\qquad \frac{1}{\sigma} = \frac{-B-\sqrt{D}}{C},
 \]
-the quantity $\sigma$ being numerically less than unity and of the same sign as $A$. It follows from the last two equations and from the condition $(A) \leqq (C)$ that the roots
+where $\sigma$ is less than one in absolute value and has the same sign as $A$. It follows from the last two equations and the condition $(A) \leqq (C)$ that, of the two roots
 \[
   \frac{-B-\sqrt{D}}{C},\qquad \frac{-B+\sqrt{D}}{C}
 \]
-belonging to our form are, with respect to their absolute values, the first greater and the second less than unity. Since the first root is thus numerically greater than the second, $B$ will necessarily be positive, and one will then conclude from the penultimate equation above, in which $\sigma$ and $A$ have the same sign, that $B < \sqrt{D}$; whence it finally follows, from their expressions, that these roots have opposite signs. \emph{Q.\,E.\,D.}''
+of our form, the first is greater than one in absolute value and the second less. Since the first root is thus greater in absolute value than the second, $B$ must be positive. We then conclude from the next-to-last of the equations above, in which $\sigma$ and $A$ have the same sign, that $B < \sqrt{D}$. And it follows, finally, from the expressions for the roots, that they have opposite signs. \emph{Q.~E.~D.}''
 
 \DWRule

@@ -1,99 +1,97 @@
 \par\Needspace{24\baselineskip}%
-\DWItemTitle{06_mean_values}{VI}{49}{On the Determination of Mean Values in Number Theory.}{By G.~Lejeune Dirichlet.\\ Transactions of the Royal Prussian Academy of Sciences of 1849, pp.~69--83.}{On the Determination of Mean Values in Number Theory}
+\DWItemTitle{06_mean_values}{VI}{49}{On the determination of mean values in the theory of numbers.}{By G.~Lejeune Dirichlet.\\ Abhandlungen der Königlich Preussischen Akademie der Wissenschaften, 1849, pp.~69--83.}{On the determination of mean values in the theory of numbers}
 
 \begin{center}
-\DWPage{II}{51}{\large\bfseries On the Determination of Mean Values in Number Theory.\par}\vspace{0.35em}
-{\small [Read in the Academy of Sciences on 9~August 1849\footnotemark.]}
+\DWPage{II}{51}{\large\bfseries On the determination of mean values in the theory of numbers.\par}\vspace{0.35em}
+{\small [Read to the Academy of Sciences on August~9, 1849\footnotemark.]}
 \end{center}
-\footnotetext{The notice relating thereto in the Academy Report of 1849, p.~218, reads: ``Mr.~Dirichlet read \emph{on the determination of mean values in number theory}.''\hfill K.}
+\footnotetext{The notice about it in the report of the Academy for 1849, p.~218, says: ``Mr.~Dirichlet read a paper \emph{on the determination of mean values} in the theory of numbers.''\Sig{K.}}
 
-Although the functions considered in the theory of numbers are almost never representable by analytic expressions and apparently proceed quite irregularly, there nevertheless emerges in their mean values a regularity that is all the greater the further one follows their sequence; that is, there are definite simple expressions which represent the progress of the mean values with continually increasing accuracy, just as a curve approaches ever closer to the course of another of which it is the asymptote. In particular, toward the end of the fifth section of the \emph{Disquisitiones arithmeticae} one finds several highly remarkable expressions of this kind relating to the theory of quadratic forms. Since neither have these interesting results, which are communicated there only incidentally and without proof, been proved hitherto, nor are methods for treating similar questions known at all, I already occupied myself several years ago with seeking means suitable for this purpose. From my work of that time, however, apart from a few new results, I gave nothing to the public\footnote{Cf.\ p.~351 and p.~372 of Vol.~I of this edition of G.~Lejeune Dirichlet's Works.\hfill K.}, since the prospect offered itself to me of simplifying the treatment of such problems still more essentially by continued efforts, and in particular of making it independent of the integral calculus. Other investigations then drew me away from this subject for a considerable time. Having later taken it up again, I became convinced that in many cases one arrives at the asymptotic expression for the mean value by quite elementary considerations founded on \DWPage{II}{52}an extremely simple transformation of series. For the present I restrict myself to a series of problems for which the means just cited alone suffices. In a subsequent memoir I shall occupy myself with more difficult problems whose solution requires combining the transformation just mentioned with other auxiliary means.
+Although the functions considered in the theory of numbers can hardly ever be represented by analytical expressions and seem to progress without any rule at all, the farther we follow their sequence, the more regular their mean values turn out to be. That is, there are definite, simple expressions that represent the course of these mean values with ever increasing accuracy, just as one curve comes ever closer to the course of another for which it is the asymptote. Toward the end of the fifth section of the \emph{Disquisitiones arithmeticae}, in particular, one finds several most remarkable expressions of this kind relating to the theory of quadratic forms. Since these interesting results, given there only in passing and without proof, have yet to be proved, and no methods at all are known for treating similar questions, I began several years ago to look for suitable means of doing so. But apart from a few new results, I published nothing of the work I did then\footnote{Cf. p.~351 and p.~372 of vol.~I of this edition of G.~Lejeune Dirichlet's works.\Sig{K.}}, because I saw a chance that by pursuing it I could simplify the treatment of such problems considerably further and, in particular, make it independent of integral calculus. Other investigations then drew me away from this subject for a long time. When I took it up again, I found that in many cases one can arrive at the asymptotic expression for the mean value by quite elementary arguments based on \DWPage{II}{52}a very simple transformation of a series. For now I will confine myself to a series of problems for which this method alone suffices. In a subsequent paper I will take up more difficult problems, whose solution requires combining the transformation just mentioned with other methods.
 
 \par\Needspace{7\baselineskip}%
 \DWSection{1.}
 
-In order to place in its proper light the transformation on which the solution of the problems treated in this memoir chiefly rests, it seems expedient to begin at once with one of the simplest questions, to carry its solution as far as can be done without that transformation, and then to complete it with its help.
+To bring out the role of the transformation on which the solution of the problems treated in this paper chiefly depends, it seems best to begin at once with one of the simplest questions, carry its solution as far as we can without the transformation, and then use it to complete the solution.
 
-Let $f(n)$ denote the number of divisors of the integer $n$, and consider the problem of determining the so-called summatory term of this function, that is, the sum:
+Let $f(n)$ denote the number of divisors of the integer $n$, and let us set ourselves the task of determining the so-called summatory term of this function, that is, the sum
 \[
   f(1) + f(2) + \cdots + f(n) = F(n).
 \]
-If $s$ is an integer $\leqq n$, then in as many terms of our sum there will occur a unit corresponding to the divisor $s$ as there are multiples of $s$ among the numbers $1, 2, \ldots, n$. But the number of these multiples is $\floor{\frac{n}{s}}$, if, as everywhere in what follows, we use square brackets to denote the greatest integer contained in the bracketed value. It follows from this that:
+If $s$ is an integer $\leqq n$, a unit corresponding to the divisor $s$ occurs in as many terms of our sum as there are multiples of $s$ among the numbers $1, 2, \ldots, n$. Now the number of these multiples is $\floor{\frac{n}{s}}$, if, here and throughout, we use square brackets to denote the greatest integer contained in the value within them. It follows that
 \[
   F(n) = \Dsum_{1}^{n}\floor{\frac{n}{s}},
 \]
-where the summation sign extends over $s$. From this equation there immediately follows an approximate determination, that is, an asymptotic expression for $F(n)$. For since $\frac{n}{s}$ exceeds the integer $\floor{\frac{n}{s}}$ by less than one unit, one has, up to an error that cannot exceed the bound $n$:
+where the sum runs over $s$. This equation gives us at once an approximate value, that is, an asymptotic expression for $F(n)$. Since $\frac{n}{s}$ exceeds the integer $\floor{\frac{n}{s}}$ by less than one, we have, up to an error that cannot exceed $n$,
 \[
   F(n) = n\Dsum_{1}^{n}\frac{1}{s}.
 \]
-Now, however:
+Now
 \[
   \Dsum_{1}^{n}\frac{1}{s} = \log n + C + \frac{1}{2n} + \cdots,
 \]
-\DWPage{II}{53}where $C = 0.5772156\ldots$. Since, however, the last expression for $F(n)$ is already affected by an error of order $n$, only the first term of the infinite series is to be retained, and one sees that the equation:
+\DWPage{II}{53}where $C = 0.5772156\ldots$. But since the last expression for $F(n)$ already carries an error of order $n$, only the first term of the infinite series is to be retained, and we see that the equation
 \[
   F(n) = n\log n
 \]
-is exact only up to an error of the first order, for which, moreover, one can easily give a bound that it cannot exceed. Whether the function, which is of order $n\log n$, contains in its asymptotic expression a term of order $n$ with a constant coefficient, or, in other words, whether $\frac{1}{n}F(n) - \log n$ approaches a fixed limit for increasing values of $n$, cannot be decided in this way.
+is accurate only up to an error of the first order, though it is easy enough to give a bound that the error cannot exceed. Whether the function, which is of order $n\log n$, has a term of order $n$ with a constant coefficient in its asymptotic expression, or in other words whether $\frac{1}{n}F(n) - \log n$ approaches a fixed limit as $n$ grows, cannot be decided in this way.
 
 \par\Needspace{7\baselineskip}%
 \DWSection{2.}
 
-The transformation already mentioned, with which we now wish to occupy ourselves, rests on the simple observation that, while the terms of the series:
+The transformation already mentioned, which we now come to, rests on a simple observation. The terms of the series
 \[
   \floor{\frac{n}{1}},\quad \floor{\frac{n}{2}},\quad \ldots,\quad \floor{\frac{n}{s}},\quad \ldots,
 \]
-which terminates with the $n$th term, at first decrease very rapidly, from a certain point onward each term is either equal to the following one or exceeds it by one unit. This will plainly be the case as soon as the difference:
+which ends at the $n^{\text{th}}$ term, decrease very rapidly at first, but from a certain point on each term is either equal to the next or exceeds it by one. This will obviously happen as soon as the difference
 \[
   \frac{n}{s} - \frac{n}{s+1} = \frac{n}{s(s+1)}
 \]
-has become equal to unity or to a proper fraction. Thus if one determines the smallest integer $\mu$ satisfying the condition $\mu(\mu+1)\geqq n$, the stated property will hold at the latest from the $\mu$th term inclusive. Since, however, for our purpose it is quite immaterial whether one term more or one term fewer is drawn into the intended transformation, we shall, for greater simplicity, choose for $\mu$ the integer that is either equal to the root $\sqrt{n}$ or, in case it is irrational, lies immediately above it. One therefore has:
+is one or a proper fraction. Thus if we find the smallest integer $\mu$ satisfying $\mu(\mu+1)\geqq n$, the stated property will hold from the $\mu^{\text{th}}$ term inclusive at the latest. But since it makes no difference for our purpose whether the proposed transformation takes in one more term or one less, for simplicity we choose for $\mu$ the integer that is either equal to the root $\sqrt{n}$ or, if that root is irrational, immediately above it. Thus
 \[
-  \mu^2 \geqq n
+  \mu^2 \geqq n,
 \]
-and consequently $\mu(\mu+1) > n$. If one now sets:
+and consequently $\mu(\mu+1) > n$. If we now put
 \[
   \floor{\frac{n}{\mu}} = \nu,
 \]
-\DWPage{II}{54}where, as is easy to see, $\nu$ can differ from $\mu$ by at most 2 units, and denotes by $t$ any one of the numbers $\nu, \nu-1, \ldots, 2, 1$, then it is easy to determine the index $s$ of the term $\floor{\frac{n}{s}}$ farthest from the beginning to which the value $t$ belongs, and which is therefore followed by a term with the value $t-1$. The desired index is given by the double condition:
+\DWPage{II}{54}where, as is easy to see, $\nu$ can differ from $\mu$ by at most 2, and let $t$ be any one of the numbers $\nu, \nu-1, \ldots, 2, 1$, we can easily find the index $s$ of the last term $\floor{\frac{n}{s}}$ with value $t$, which is therefore followed by a term with value $t-1$. The index we want is given by the two conditions
 \[
   \frac{n}{s} \geqq t, \qquad \frac{n}{s+1} < t,
 \]
-from which it follows at once that:
+from which it follows at once that
 \[
   s \leqq \frac{n}{t}, \qquad s+1 > \frac{n}{t}, \qquad \text{i.e.,}\quad s = \floor{\frac{n}{t}}.
 \]
 
-Now consider the sum:
+Consider now the sum
 \[
   \floor{\frac{n}{1}}\varphi(1) + \floor{\frac{n}{2}}\varphi(2) + \cdots + \floor{\frac{n}{p}}\varphi(p),
 \]
-where $p$, as goes without saying, is assumed to be greater than $\mu$ and not greater than $n$, or rather consider only that part of the sum which extends from the $\mu$th term onward:
+where of course $p$ is taken to be greater than $\mu$ and no greater than $n$, or rather only the part of the sum that starts at the $\mu^{\text{th}}$ term:
 \[
-  \floor{\frac{n}{\mu}}\varphi(\mu) + \cdots + \floor{\frac{n}{s}}\varphi(s) + \cdots + \floor{\frac{n}{p}}\varphi(p);
+  \floor{\frac{n}{\mu}}\varphi(\mu) + \cdots + \floor{\frac{n}{s}}\varphi(s) + \cdots + \floor{\frac{n}{p}}\varphi(p).
 \]
-then we can transform this part by combining into partial sums those terms for which $\floor{\frac{n}{s}}$ has the same value, and then adding all the partial sums.
+We can transform this part by bringing together in partial sums the terms for which $\floor{\frac{n}{s}}$ has the same value and then adding all the partial sums.
 
-For the sake of greater uniformity, let us omit from the first partial sum the term corresponding to $s=\mu$, join it to the $\mu-1$ first terms already separated off, and set:
+For greater uniformity, let us leave the term corresponding to $s=\mu$ out of the first partial sum, put it with the first $\mu-1$ terms already set apart, and set
 \[
   \floor{\frac{n}{p}} = q.
 \]
-According to the above, the partial sums then extend respectively from
-{\small\setlength{\arraycolsep}{2.5pt}
+Then, as we have just seen, the successive partial sums extend as follows: 
 \[
-\begin{array}{lcclcccccccll}
+\hbox{\small\setlength{\arraycolsep}{2.5pt}$\begin{array}{lcclcccccccll}
   s=\mu & \text{excl.} & \text{to} & s=\floor{\frac{n}{\nu}} & \text{incl.,} & \text{and} & \text{the} & \text{corresponding} & \text{value} & \text{of} & \floor{\frac{n}{s}} & \text{is} & \nu,\\[0.5em]
   s=\floor{\frac{n}{\nu}} & \text{''} & \text{''} & s=\floor{\frac{n}{\nu-1}} & \text{''} & \text{''} & \text{''} & \text{''} & \text{''} & \text{''} & \floor{\frac{n}{s}} & \text{''} & \nu-1,\\[0.5em]
   s=\floor{\frac{n}{\nu-1}} & \text{''} & \text{''} & s=\floor{\frac{n}{\nu-2}} & \text{''} & \text{''} & \text{''} & \text{''} & \text{''} & \text{''} & \floor{\frac{n}{s}} & \text{''} & \nu-2,\\[0.3em]
   \multicolumn{13}{c}{\dotfill}\\[0.3em]
   s=\floor{\frac{n}{q+1}} & \text{''} & \text{''} & s=p & \text{''} & \text{''} & \text{''} & \text{''} & \text{''} & \text{''} & \floor{\frac{n}{s}} & \text{''} & q.
-\end{array}
-\]}
-\noindent\DWPage{II}{55}Now if $\psi(s)$ denotes the summatory term of the function $\varphi(s)$, so that:
+\end{array}$}
+\] \noindent\DWPage{II}{55}If $\psi(s)$ denotes the summatory term of the function $\varphi(s)$, so that
 \[
   \psi(s) = \sum_{h=1}^{h=s}\varphi(h),
 \]
-then the values of the partial sums are:
+the values of the partial sums are
 \begin{gather*}
   \nu\left(\psi\floor{\frac{n}{\nu}} - \psi(\mu)\right),\qquad
   (\nu-1)\left(\psi\floor{\frac{n}{\nu-1}} - \psi\floor{\frac{n}{\nu}}\right),\\[0.3em]
@@ -101,11 +99,11 @@ then the values of the partial sums are:
   \ldots,\quad
   q\left(\psi(p) - \psi\floor{\frac{n}{q+1}}\right),
 \end{gather*}
-whose combination yields the expression:
+which together give the expression
 \[
   -\nu\psi(\mu) + \psi\floor{\frac{n}{\nu}} + \psi\floor{\frac{n}{\nu-1}} + \cdots + \psi\floor{\frac{n}{q+1}} + q\psi(p).
 \]
-We thus obtain the general transformation equation:
+We thus arrive at the general transformation formula
 \begin{equation}
   \Dsum_{1}^{p}\floor{\frac{n}{s}}\varphi(s)
   = q\psi(p) - \nu\psi(\mu) + \Dsum_{1}^{\mu}\floor{\frac{n}{s}}\varphi(s)
@@ -113,333 +111,333 @@ We thus obtain the general transformation equation:
   \tag{$a$}
 \end{equation}
 
-The case that occurs most frequently in applying this equation is that in which $p=n$ and consequently $q=1$. Under this assumption one obtains:
+The case that comes up most often when we use this equation is $p=n$ and hence $q=1$. On this assumption we have
 \begin{equation}
   \Dsum_{1}^{n}\floor{\frac{n}{s}}\varphi(s)
   = -\nu\psi(\mu) + \Dsum_{1}^{\mu}\floor{\frac{n}{s}}\varphi(s)
   + \Dsum_{1}^{\nu}\psi\floor{\frac{n}{s}}.
   \tag{$b$}
 \end{equation}
-As one sees, the advantage of this transformation consists in the fact that by it a series whose number of terms is $n$, and which contains in every term an expression of the form $\floor{\frac{n}{s}}$, is reduced to two other series in which the number of terms likewise containing $\floor{\frac{n}{s}}$ is lowered to the order $\sqrt{n}$. A similar transformation remains feasible when, in place of the denominator $s$ in the expression $\floor{\frac{n}{s}}$, there appears a function of $s$ increasing with $s$. Since, however, such generality is superfluous for our present purpose, we restrict ourselves to the more special form of series just considered.
+As we can see, the advantage of this transformation is that it reduces a series with $n$ terms, each containing an expression of the form $\floor{\frac{n}{s}}$, to two others in which the number of terms also containing $\floor{\frac{n}{s}}$ is brought down to the order of $\sqrt{n}$. A similar transformation is still possible if we replace the denominator $s$ in the expression $\floor{\frac{n}{s}}$ by an increasing function of $s$. But as we have no need of that degree of generality for our present purpose, we will confine ourselves to the more special form of series just considered.
 
 \par\Needspace{7\baselineskip}%
 \DWSection{3.}
 
-If we now take up again the problem treated in Art.~1, we obtain, upon setting $\varphi(s)=1$ and consequently $\psi(s)=s$ in equation $(b)$:
+If we now return to the problem treated in Art.~1, we find, on putting $\varphi(s)=1$ and hence $\psi(s)=s$ in equation $(b)$, that
 \[
   F(n) = \Dsum_{1}^{n}\floor{\frac{n}{s}}
   = -\mu\nu + \Dsum_{1}^{\mu}\floor{\frac{n}{s}} + \Dsum_{1}^{\nu}\floor{\frac{n}{s}}.
 \]
-\DWPage{II}{56}If in the two sums one substitutes $\frac{n}{s}$ for $\floor{\frac{n}{s}}$, the error is only of order $\sqrt{n}$; and since likewise:
+\DWPage{II}{56}If we put $\frac{n}{s}$ in place of $\floor{\frac{n}{s}}$ in the two sums, the error is only of order $\sqrt{n}$, and since to the same accuracy we also have
 \[
   n\Dsum_{1}^{\mu}\frac{1}{s} = n\Dsum_{1}^{\nu}\frac{1}{s} = \tfrac{1}{2}n\log n + Cn,\qquad \mu\nu = n,
 \]
-it follows, exactly up to an error of order $\sqrt{n}$, that:
+it follows, up to an error of order $\sqrt{n}$, that
 \[
   F(n) = n\log n + (2C-1)n.
 \]
 
-From the asymptotic expression just found for the function $F(n)$ one can now easily derive an expression for the mean value of the number of divisors. If, for greater clarity, one writes the equation in the form:
+From the asymptotic expression we have just found for the function $F(n)$ it is easy to derive an expression for the mean value of the number of divisors. For greater clarity, write the equation in the form
 \[
   F(n) = n\log n + (2C-1)n + \zeta\sqrt{n},
 \]
-where $\zeta$, though unknown, will remain numerically below a definite bound, which could easily be specified, for however large an $n$, replaces $n$ by $n+s$, whereby $\zeta$ passes into $\zeta'$, and divides the difference of the two equations by $s$, then one obtains for the arithmetic mean of the numbers of factors corresponding to the $s$ numbers $n+1, n+2, \ldots, n+s$:
+where $\zeta$, though unknown, remains in absolute value below a fixed bound, which could easily be given, however large $n$ may be. Replace $n$ by $n+s$, so that $\zeta$ becomes $\zeta'$, and divide the difference of the two equations by $s$. For the arithmetic mean of the numbers of factors corresponding to the $s$ numbers $n+1, n+2, \ldots, n+s$ we get
 \[
   \log(n+s) + 2C - 1 + \frac{n}{s}\log\left(1+\frac{s}{n}\right)
   + \frac{\zeta'\sqrt{n+s}-\zeta\sqrt{n}}{s}.
 \]
-If one now conceives of $\frac{s}{\sqrt{n}}$ as growing beyond every bound, the last term approaches zero; that is, the difference between the aforementioned arithmetic mean and the expression formed from the remaining terms becomes smaller than any assignable magnitude. If to the assumption already made one adds the further one that $\frac{n}{s}$ also exceeds every bound, then for the mean corresponding to this double assumption one obtains the extremely simple asymptotic value:
+Now let $\frac{s}{\sqrt{n}}$ grow beyond all bounds. The last term then approaches zero: that is, the difference between the arithmetic mean just mentioned and the expression made up of the other terms becomes smaller than any assignable quantity. If we add the assumption that $\frac{n}{s}$ too grows beyond all bounds, we get for the mean under these two assumptions the very simple asymptotic value
 \[
-  \log n + 2C,
+  \log n + 2C.
 \]
-which, as is easy to see, still holds even when $n$, instead of denoting the number immediately preceding the sequence of $s$ numbers with respect to which the mean is taken, coincides with one of these numbers itself. For if $m$ is one of them, one has $n+t=m$, where $t\leqq s$, and the difference $\log m - \log n$ approaches zero in consequence of the above assumption.
+As is easy to see, this still holds if $n$, instead of denoting the number immediately preceding the sequence of $s$ numbers over which the mean is taken, coincides with one of those numbers. For if $m$ is one of them, we have $n+t=m$, with $t\leqq s$, and under the preceding assumption the difference $\log m - \log n$ approaches zero.
 
 \par\Needspace{7\baselineskip}%
 \DWSection{4.}
 
-\DWPage{II}{57}The equation obtained above:
+\leavevmode \DWPage{II}{57}The equation found above,
 \[
   \Dsum_{1}^{n}\floor{\frac{n}{s}} = n\log n + (2C-1)n,
 \]
-in which the error is of order $\sqrt{n}$, gives occasion for a remark on which we shall pause for a moment. Since, on the other hand:
+in which the error is of order $\sqrt{n}$, suggests a point that we will pause over for a moment. Since on the other hand
 \[
   \Dsum_{1}^{n}\frac{n}{s} = n\log n + Cn,
 \]
-where for every $n$ the error does not exceed a fixed bound, one has, with an error of order $\sqrt{n}$:
+with an error that never exceeds a fixed bound for any $n$, we have, up to an error of order $\sqrt{n}$,
 \[
   \Dsum_{1}^{n}\left(\frac{n}{s} - \floor{\frac{n}{s}}\right) = (1-C)n.
 \]
-Since, accordingly, the arithmetic mean of the values of the difference:
+The arithmetic mean of the values of the difference
 \[
-  \frac{n}{s} - \floor{\frac{n}{s}},
+  \frac{n}{s} - \floor{\frac{n}{s}}
 \]
-corresponding to $s = 1, 2, \ldots, n$, is equal to $1-C$ and thus smaller than $\tfrac{1}{2}$, it may be conjectured that when $n$ is divided successively by the numbers just named, the case in which the remainder lies below half the divisor will occur more frequently than the opposite case, in which it is equal to or exceeds half the divisor. We shall seek to test the correctness of this conjecture and to determine the ratio in which the numbers $1, 2, \ldots, n$ divide into two groups in this respect.
+corresponding to $s = 1, 2, \ldots, n$ is therefore $1-C$, which is less than $\tfrac{1}{2}$. This suggests that if we divide $n$ in turn by these numbers, the remainder will more often be less than half the divisor than equal to it or greater than it. Let us try to verify this conjecture and determine the ratio in which the numbers $1, 2, \ldots, n$ fall into the two groups.
 
-The number $s$ will present the first or the second case according as:
+The number $s$ gives the first or the second case according as
 \[
   \frac{n}{s} - \floor{\frac{n}{s}} < \tfrac{1}{2} \qquad \text{or} \qquad \geqq \tfrac{1}{2}.
 \]
-Since, accordingly, one has respectively:
+Thus we have
 \[
-  \floor{\frac{2n}{s}} - 2\floor{\frac{n}{s}} = 0 \qquad \text{or} \qquad \floor{\frac{2n}{s}} - 2\floor{\frac{n}{s}} = 1,
+  \floor{\frac{2n}{s}} - 2\floor{\frac{n}{s}} = 0 \qquad \text{or} \qquad \floor{\frac{2n}{s}} - 2\floor{\frac{n}{s}} = 1
 \]
-the number of integers contained in the second group is given by the expression:
+in the first and second cases, respectively, so the number of integers in the second group is given by the expression
 \[
   \Dsum_{1}^{n}\floor{\frac{2n}{s}} - 2\Dsum_{1}^{n}\floor{\frac{n}{s}},
 \]
-whose second term has already been determined above. For the \DWPage{II}{58}determination of the first, one uses equation $(a)$, in which $n$ is to be replaced by $2n$ and $p=n$, $q=2$, $\varphi(s)=1$, $\psi(s)=s$ are to be set. One thus obtains:
+whose second term has already been determined above. To \DWPage{II}{58}find the first, we use equation $(a)$, replacing $n$ by $2n$ and setting $p=n$, $q=2$, $\varphi(s)=1$, $\psi(s)=s$. This gives
 \[
   \Dsum_{1}^{n}\floor{\frac{2n}{s}}
   = 2n - \mu\nu + \Dsum_{1}^{\mu}\floor{\frac{2n}{s}} + \Dsum_{3}^{\nu}\floor{\frac{2n}{s}}.
 \]
 
-Since $\mu$ is the integer lying immediately above $\sqrt{2n}$ and $\nu = \floor{\frac{2n}{\mu}}$, $\mu\nu$ differs from $2n$ only by a quantity of order $\sqrt{n}$, and the first two terms cancel. The value of the first sum is given, always neglecting terms of order $\sqrt{n}$, by the equation:
+Since $\mu$ is the integer immediately above $\sqrt{2n}$ and $\nu = \floor{\frac{2n}{\mu}}$, $\mu\nu$ differs from $2n$ only by a quantity of order $\sqrt{n}$, and the first two terms cancel. The value of the first sum, still neglecting quantities of order $\sqrt{n}$, is given by the equation
 \[
   \Dsum_{1}^{\mu}\floor{\frac{2n}{s}} = 2n\Dsum_{1}^{\mu}\frac{1}{s} = 2n(\log\mu + C) = n\log 2n + 2Cn.
 \]
-The same value would also hold for the second sum if the two terms corresponding to $s=1$ and $s=2$ were not missing from it. Thus, in order to obtain $\Dsum_{1}^{n}\floor{\frac{2n}{s}}$, one must double the expression just found and subtract $\floor{\frac{2n}{1}} + \floor{\frac{2n}{2}} = 3n$. One thus finds for the numbers of the second group the count:
+The same value would hold for the second sum if it were not missing the two terms corresponding to $s=1$ and $s=2$. So to find $\Dsum_{1}^{n}\floor{\frac{2n}{s}}$, we double the expression just found and subtract $\floor{\frac{2n}{1}} + \floor{\frac{2n}{2}} = 3n$. We thus find for the number of integers in the second group
 \[
-  (\log 4 - 1)n
+  (\log 4 - 1)n,
 \]
-and hence for the numbers of the first group:
+and hence for the number in the first group
 \[
   (2 - \log 4)n.
 \]
-For a large $n$, therefore, the number of divisors to which the first property corresponds stands to the number of those to which the second belongs as $2-\log 4$ to $\log 4-1$.
+For large $n$, then, the number of divisors with the first property is to the number with the second as $2-\log 4$ is to $\log 4-1$.
 
 \par\Needspace{7\baselineskip}%
 \DWSection{5.}
 
-Let us now consider the function $f(n)$ which expresses the sum of the divisors of $n$, or rather first again, as in No.~1, the sum formed from it:
+Let us now consider the function $f(n)$ that gives the sum of the divisors of $n$, or rather, to begin with, the sum formed from it, just as in No.~1:
 \[
   F(n) = f(1) + f(2) + \cdots + f(n).
 \]
-By considerations quite similar to those we made there, one obtains:
+By reasoning much as we did there, we find
 \[
   F(n) = \Dsum_{1}^{n} s\floor{\frac{n}{s}}.
 \]
-Applying equation $(b)$ yields from this:
+Equation $(b)$ then gives
 \[
   F(n) = -\tfrac{1}{2}(\mu^2+\mu)\nu + \Dsum_{1}^{\mu} s\floor{\frac{n}{s}}
   + \tfrac{1}{2}\Dsum_{1}^{\nu}\left(\floor{\frac{n}{s}}^2 + \floor{\frac{n}{s}}\right).
 \]
 
-\DWPage{II}{59}To see of what order the quantities are that must be neglected as not completely determinable, consider first the first part of the last sum. Setting:
+\leavevmode \DWPage{II}{59}To see the order of the quantities that we must leave out because they cannot be determined fully, consider first the first part of the last sum. If we put
 \[
   \floor{\frac{n}{s}} = \frac{n}{s} - \varepsilon,
 \]
-where $\varepsilon$ is a positive proper fraction depending on $n$ and $s$, one obtains:
+where $\varepsilon$ is a positive proper fraction depending on $n$ and $s$, we have
 \[
   \Dsum_{1}^{\nu}\floor{\frac{n}{s}}^2
-  = \Dsum_{1}^{\nu}\frac{n^2}{s^2} - 2\Dsum_{1}^{\nu}\frac{n}{s}\varepsilon + \Dsum_{1}^{\nu}\varepsilon^2,
+  = \Dsum_{1}^{\nu}\frac{n^2}{s^2} - 2\Dsum_{1}^{\nu}\frac{n}{s}\varepsilon + \Dsum_{1}^{\nu}\varepsilon^2.
 \]
-where the second and third terms, which cannot exceed the orders $n\log n$ and $\sqrt{n}$ respectively, must be omitted because of the analytically inexpressible fraction $\varepsilon$ occurring in them. Consequently the second part of the sum, namely $\Dsum_{1}^{\nu}\floor{\frac{n}{s}}$, which we already determined above and which is of order $n\log n$, is also not to be taken into account, although this part can be specified exactly down to and including the first order. Furthermore, neglecting the first order:
+The second and third terms, which cannot exceed orders $n\log n$ and $\sqrt{n}$, respectively, have to be left out because they contain the fraction $\varepsilon$, which cannot be expressed analytically. Hence the second part of the sum, namely $\Dsum_{1}^{\nu}\floor{\frac{n}{s}}$, which we determined above and which is of order $n\log n$, is also to be left out, although it can be given exactly down to and including the first order. Further, neglecting the first order, we have
 \[
-  (\mu^2+\mu)\nu = n^{\frac{3}{2}},\qquad \Dsum_{1}^{\mu} s\floor{\frac{n}{s}} = n^{\frac{3}{2}};
+  (\mu^2+\mu)\nu = n^{\frac{3}{2}},\qquad \Dsum_{1}^{\mu} s\floor{\frac{n}{s}} = n^{\frac{3}{2}}.
 \]
-there follows, therefore, exactly up to an error of order $n\log n$:
+Thus, up to an error of order $n\log n$,
 \[
   F(n) = \tfrac{1}{2}n^{\frac{3}{2}} + \tfrac{1}{2}n^2\Dsum_{1}^{\nu}\frac{1}{s^2}.
 \]
-Since, on the other hand, by a known formula:
+Now on the other hand, by a known formula,
 \[
   \Dsum_{1}^{\nu}\frac{1}{s^2} = \frac{\pi^2}{6} - \frac{1}{\nu} + \frac{1}{2\nu^2} - \cdots,
 \]
-and hence down to the first order exclusive:
+and so, with terms of the first order excluded,
 \[
-  \tfrac{1}{2}n^2\Dsum_{1}^{\nu}\frac{1}{s^2} = \frac{\pi^2}{12}n^2 - \tfrac{1}{2}n^{\frac{3}{2}},
+  \tfrac{1}{2}n^2\Dsum_{1}^{\nu}\frac{1}{s^2} = \frac{\pi^2}{12}n^2 - \tfrac{1}{2}n^{\frac{3}{2}}.
 \]
-one finally obtains the equation:
+We finally arrive at the equation
 \[
   F(n) = \frac{\pi^2}{12}n^2,
 \]
-in which the error does not exceed the order $n\log n$.
+in which the error does not exceed the order of $n\log n$.
 
-If one determines the mean value of $f(n)$ with the help of the expression just found, one obtains for this mean value, namely for:
+If we use the expression just found to determine the mean value of $f(n)$, we find for this mean value, namely for
 \[
   \frac{1}{s}\bigl(f(n+1) + \cdots + f(n+s)\bigr),
 \]
-\DWPage{II}{60}the asymptotic expression:
+\DWPage{II}{60}the asymptotic expression
 \[
   \frac{\pi^2}{6}n,
 \]
-provided that one conceives of the simultaneous growth of $s$ and $n$ in such a way that therein:
+provided that $s$ and $n$ grow together in such a way that
 \[
   \frac{n}{s} \qquad \text{and} \qquad \frac{s}{\log n}
 \]
-exceed every finite bound. This result, however, has, as is easy to see, an essentially different meaning from that found at the end of No.~3. Whereas there the difference between the true mean value and its asymptotic expression became smaller than any given magnitude, here this holds only of the ratio of this difference to the true or approximate mean value.
+both grow beyond every finite bound. This result, however, as is easy to see, means something quite different from the one found at the end of No.~3. There the difference between the true mean value and its asymptotic expression became smaller than any given quantity. Here this holds only for the ratio of that difference to the true or approximate mean value.
 
 \par\Needspace{7\baselineskip}%
 \DWSection{6.}
 
-In the problems treated thus far, to which it seems superfluous to add others solvable in an entirely similar way, the function to be determined approximately had directly the form of the series $(a)$. In other cases this function is given by an equation containing such a series in whose general term the function to be determined occurs, so that one knows only a recurrence relation between successive values of the function. The simplest example of this kind is afforded by the function $\varphi(n)$, which expresses the number of integers in the sequence $1, 2, \ldots, n$ relatively prime to $n$, and which plays so great a role in the theory of numbers. As is well known, the expression for this function is:
+In the problems treated so far, to which there seems no point in adding others that can be solved in much the same way, the function to be determined approximately was already in the form of the series $(a)$. In other cases the function is given by an equation containing such a series, with the function we want to determine appearing in its general term, so that all we know is a recurrent relation between successive values of the function. The simplest example of this kind is the function $\varphi(n)$, which counts how many of the numbers $1, 2, \ldots, n$ are relatively prime to $n$ and plays so large a part in the theory of numbers. As is well known, the expression for this function is
 \[
   \varphi(n) = n\left(1-\frac{1}{a}\right)\left(1-\frac{1}{b}\right)\left(1-\frac{1}{c}\right)\cdots,
 \]
-where $a, b, c, \ldots$ denote the distinct prime numbers dividing $n$. This formula, however, is not suited to our investigation, and we must choose a different starting point for it. We proceed from the known equation:
+where $a, b, c, \ldots$ are the distinct primes dividing $n$. But this formula does not suit our investigation, and we must take another starting point. We start from the familiar equation
 \[
   \Dsum \varphi(\delta) = n,
 \]
-in which the summation sign extends over all divisors $\delta$ of $n$. If one adds this equation and the similar ones valid for $n-1, n-2, \ldots, 1$, then on the left-hand side the term $\varphi(s)$, in which $s\leqq n$, \DWPage{II}{61}will occur as many times as there are multiples of $s$ in the sequence $1, 2, \ldots, n$, that is, $\floor{\frac{n}{s}}$ times. One thus obtains:
+where the sum runs over all the divisors $\delta$ of $n$. If we add this equation and the corresponding ones for $n-1, n-2, \ldots, 1$, the term $\varphi(s)$, with $s\leqq n$, will occur on the left \DWPage{II}{61}as often as the sequence $1, 2, \ldots, n$ contains a multiple of $s$, that is, $\floor{\frac{n}{s}}$ times. Thus
 \[
   \Dsum_{1}^{n}\floor{\frac{n}{s}}\varphi(s) = \tfrac{1}{2}n^2 + \tfrac{1}{2}n.
 \]
 
-Before going further, let us return for a moment to formula $(b)$ and remark that for some problems, among which belongs also the one treated in No.~5, it affords an abbreviation when the transformation embraces the entire series, although thereby the advantage, indispensable in other cases, of bringing the number of terms down to a lower order is lost. To obtain the formula thus modified, consider that, if $t$ denotes quite generally one of the numbers $1, 2, 3, \ldots, n$, the value $t$ will indeed not always be found among the terms:
+Before we go on, let us return for a moment to formula $(b)$ and note that for some problems, including the one treated in No.~5, it saves work if the transformation takes in the whole series, although we then lose the advantage, indispensable in other cases, of bringing the number of terms down to a lower order. To get the formula modified in this way, consider that the value $t$, when $t$ can be any of the numbers $1, 2, 3, \ldots, n$, will not always occur among the terms
 \[
   \floor{\frac{n}{1}},\quad \floor{\frac{n}{2}},\quad \ldots,\quad \floor{\frac{n}{s}},\quad \ldots,\quad \floor{\frac{n}{n}},
 \]
-since these terms decrease very rapidly at the beginning of the series, but there will always be one and only one term which is not greater than $t$ and is followed by another whose value is smaller than $t$. The index $s$ of this term must, as above, satisfy the inequalities:
+because these terms decrease very rapidly at the beginning of the series. But there will always be one and only one term that is no less\Sic{9} than $t$ and is followed by another whose value is less than $t$. The index $s$ of this term must, as above, satisfy the inequalities
 \[
   \frac{n}{s} \geqq t, \qquad \frac{n}{s+1} < t,
 \]
-from which it follows that:
+from which it follows that
 \[
   s = \floor{\frac{n}{t}}.
 \]
-Accordingly, in general $\floor{\frac{n}{s}} = t$ from $s = \floor{\frac{n}{t+1}}$ excl.\ to $s = \floor{\frac{n}{t}}$ incl., and the sum of all terms in which $\floor{\frac{n}{s}}$ has the value $t$ is equal to:
+Thus in general $\floor{\frac{n}{s}} = t$ from $s = \floor{\frac{n}{t+1}}$ exclusive to $s = \floor{\frac{n}{t}}$ inclusive, and the sum of all terms in which $\floor{\frac{n}{s}}$ has the value $t$ is
 \[
-  \left(\psi\floor{\frac{n}{t}} - \psi\floor{\frac{n}{t+1}}\right)t,
+  \left(\psi\floor{\frac{n}{t}} - \psi\floor{\frac{n}{t+1}}\right)t.
 \]
-which expression vanishes and remains correct when no such terms exist, that is, when $\floor{\frac{n}{t}} = \floor{\frac{n}{t+1}}$. Combining the values of the expression for $t = 1, 2, \ldots, n$ and noting that for $t=n$ the term $\psi\floor{\frac{n}{t+1}}$ is plainly to be reduced to zero, one obtains:
+This expression vanishes, and still holds, when no such terms exist, that is, when $\floor{\frac{n}{t}} = \floor{\frac{n}{t+1}}$. Adding the values of the expression for $t = 1, 2, \ldots, n$ and noting that for $t=n$ the term $\psi\floor{\frac{n}{t+1}}$ must obviously be set equal to zero, we get
 \begin{equation}
   \Dsum_{1}^{n}\floor{\frac{n}{s}}\varphi(s) = \Dsum_{1}^{n}\psi\floor{\frac{n}{s}},
   \tag{$c$}
 \end{equation}
-\DWPage{II}{62}and it is this transformation of which we shall now make use in our problem. With its help our equation above becomes:
+\DWPage{II}{62}and this is the transformation we will now use for our problem. With it, our equation above becomes
 \[
   \Dsum_{1}^{n}\psi\floor{\frac{n}{s}} = \tfrac{1}{2}n^2 + \tfrac{1}{2}n.
 \]
-One soon sees that the asymptotic expression for $\psi(n)$ will have the form $\alpha n^2$, where $\alpha$ is a constant. One could at first leave this constant undetermined in the following proof, in which case the value $\alpha = \frac{3}{\pi^2}$ would emerge in the course of the development. Since, however, this value is likewise easy to foresee, we shall for brevity immediately consider the expression $\frac{3}{\pi^2}n^2$. Whatever the still unknown function $\psi(n)$ may be, we can set in general:
+It is soon clear that the asymptotic expression for $\psi(n)$ will have the form $\alpha n^2$, where $\alpha$ is a constant. We could initially leave this constant undetermined in the proof that follows, and the value $\alpha = \frac{3}{\pi^2}$ would then emerge as we go. But since this value too is easy to foresee, for brevity we will consider the expression $\frac{3}{\pi^2}n^2$ right away. Whatever the still unknown function $\psi(n)$ may be, we can always put
 \[
   \psi(n) = \frac{3}{\pi^2}n^2 + \zeta\chi(n),
 \]
-where $\zeta$ also depends on $n$, and the function $\chi(n)$ is to be chosen arbitrarily with the sole restriction that it always remain positive, increase with its argument, and not vanish for the value $n=1$ of that argument. If one imagines $\chi(n)$ chosen in the indicated manner and then substitutes for $n$ in our equation all values from $n=1$ to $n=N$, the corresponding values of $\zeta$ will all be finite. Let $A$ be the greatest of the numerical values thus obtained for $\zeta$. This presupposed, we put our equation into the form:
+where $\zeta$ also depends on $n$, and the function $\chi(n)$ is to be chosen arbitrarily subject only to remaining positive throughout, increasing with its argument, and not vanishing at the argument value $n=1$. Suppose we choose $\chi(n)$ in the stated way and then substitute in our equation for $n$ all values from $n=1$ to $n=N$. The corresponding values of $\zeta$ will all be finite. Let $A$ be the greatest of the absolute values so found for $\zeta$. With this understood, we put our equation in the form
 \[
   \psi(n) = -\Dsum_{2}^{n}\psi\floor{\frac{n}{s}} + \tfrac{1}{2}n^2 + \tfrac{1}{2}n
 \]
-and now consider the values of $n$ lying between $n=N+1$ and $n=2N$. Since $\floor{\frac{n}{s}}$ in the sum does not exceed the bound $N$, one sees that the part of our sum arising from substituting the second term of the expression assumed above for $\psi(n)$ is numerically smaller than:
+and consider the values of $n$ between $n=N+1$ and $n=2N$. Since $\floor{\frac{n}{s}}$ in the sum does not exceed $N$, we see that the part of our sum arising from substituting the second term of the expression assumed above for $\psi(n)$ is less in absolute value than
 \[
   A\Dsum_{2}^{n}\chi\left(\frac{n}{s}\right).
 \]
-The part arising from the first term, namely:
+The part coming from the first term, namely
 \[
   \frac{3}{\pi^2}\Dsum_{2}^{n}\floor{\frac{n}{s}}^2,
 \]
-\DWPage{II}{63}passes, when one again sets $\floor{\frac{n}{s}} = \frac{n}{s} - \varepsilon$, into:
+\DWPage{II}{63}becomes, if we again put $\floor{\frac{n}{s}} = \frac{n}{s} - \varepsilon$,
 \[
   \frac{3n^2}{\pi^2}\Dsum_{2}^{n}\frac{1}{s^2}
   - \frac{6n}{\pi^2}\Dsum_{2}^{n}\frac{\varepsilon}{s}
   + \frac{3}{\pi^2}\Dsum_{2}^{n}\varepsilon^2.
 \]
-Now since:
+Now
 \[
   \Dsum_{2}^{n}\frac{1}{s^2} = \frac{\pi^2}{6} - 1 + \tau,
 \]
-where $\tau$ is of order $\frac{1}{n}$, and the two other sums cannot exceed the orders $\log n$ and $n$ respectively, one obtains an equation:
+where $\tau$ is of order $\frac{1}{n}$. Since the other two sums cannot exceed orders $\log n$ and $n$, respectively, we get an equation
 \[
-  \psi(n) = \frac{3}{\pi^2}n^2 + \xi,
+  \psi(n) = \frac{3}{\pi^2}n^2 + \xi
 \]
-in which $\xi$ is numerically smaller than:
+in which $\xi$ is less in absolute value than
 \[
   Pn\log n + A\Dsum_{2}^{n}\chi\left(\frac{n}{s}\right),
 \]
-where $P$ is a sufficiently large constant independent of $N$. Comparing this result, valid from $n=N+1$ to $n=2N$, with the expression assumed above for $\psi(n)$:
+where $P$ is a sufficiently large constant independent of $N$. Comparing this result, which holds from $n=N+1$ to $n=2N$, with the expression assumed above for $\psi(n)$,
 \[
   \frac{3}{\pi^2}n^2 + \zeta\chi(n),
 \]
-it follows that for this new interval the greatest numerical value of $\zeta$ does not exceed the maximum of the values attained in the named interval by the expression:
+we find that on this new interval the greatest absolute value of $\zeta$ does not exceed the maximum over that interval of the expression
 \[
   \frac{Pn\log n}{\chi(n)} + \frac{A}{\chi(n)}\Dsum_{2}^{n}\chi\left(\frac{n}{s}\right).
 \]
-If one now gives the hitherto undetermined function $\chi(n)$ the form of a positive power $n^{\delta}$, one obtains for the expression multiplied by $A$:
+If we now give the function $\chi(n)$, left undetermined so far, the form of a positive power $n^{\delta}$, the expression multiplying $A$ becomes
 \[
   \Dsum_{2}^{n}\frac{1}{s^{\delta}} < \Dsum_{2}^{\infty}\frac{1}{s^{\delta}} = q,
 \]
-and $\delta$ can be chosen between $1$ and $2$ in such a way that the constant $q$ becomes a proper fraction. On the other hand, one can choose $N$ so large that for $n\geqq N$:
+and $\delta$ can be chosen between $1$ and $2$ so that the constant $q$ is a proper fraction. On the other hand, we can choose $N$ large enough that for $n\geqq N$ we have
 \[
   \frac{Pn\log n}{n^{\delta}} < k,
 \]
-where the constant $k$ is arbitrarily small. If one denotes by $A'$ the greatest numerical value of $\zeta$ occurring between $n=N+1$ and $n=2N$, then one has:
+where the constant $k$ can be taken arbitrarily small. If $A'$ denotes the greatest absolute value of $\zeta$ that occurs between $n=N+1$ and $n=2N$, then
 \[
   A' < Aq + k.
 \]
-\DWPage{II}{64}Now since $k$ can become arbitrarily small as $N$ grows, while $A$ does not decrease and $q$ remains constant, for a sufficiently large $N$ one has:
+\DWPage{II}{64}Now as $N$ grows, $k$ can become arbitrarily small, $A$ does not decrease, and $q$ remains constant, so for sufficiently large $N$ we have
 \[
-  A' < A,
+  A' < A.
 \]
-that is, the maximum $A$ originally valid up to $n=N$ also holds up to $2N$, and for the same reason also up to $4N, 8N, \ldots$, or quite generally.
+That is, the maximum that originally held up to $n=N$, namely $A$, still holds up to $2N$, and for the same reason up to $4N, 8N, \ldots$, and hence in general.
 
-Therefore:
+Thus
 \[
-  \psi(n) = \frac{3}{\pi^2}n^2
+  \psi(n) = \frac{3}{\pi^2}n^2,
 \]
-with an error that cannot exceed the order $n^{\delta}$, where the constant $\delta$ exceeds, however slightly, the value $\gamma$ given by the equation:
+with an error that cannot exceed the order of $n^{\delta}$, where the constant $\delta$ exceeds, by however little, the value $\gamma$ given by the equation
 \[
   \Dsum_{2}^{\infty}\frac{1}{s^{\gamma}} = 1.
 \]
-For the mean value of $\varphi(n)$ there accordingly follows the expression:
+For the mean value of $\varphi(n)$ we accordingly get the expression
 \[
   \frac{6}{\pi^2}n,
 \]
-whose meaning is clear from the above.
+whose meaning is clear from what precedes.
 
 \par\Needspace{7\baselineskip}%
 \DWSection{7.}
 
-As a final example we choose the function $\varphi(n)$, which denotes the number of all possible decompositions of $n$ into two factors without a common divisor, and which, as is well known, has the power $2^{\varrho}$ for its expression if by $\varrho$ one understands the number of distinct prime numbers dividing $n$. Setting again:
+For our last example we choose the function $\varphi(n)$ that counts all possible decompositions of $n$ into two factors with no common divisor and that, as is well known, is given by the power $2^{\varrho}$, where $\varrho$ is the number of distinct primes dividing $n$. If we put once more
 \[
   \Dsum_{1}^{n}\varphi(s) = \psi(n),
 \]
-$\psi(n)$ will stand in a simple relation to the function $F(n)$ treated in Arts.~1 and 3. For $F(n)$ plainly expresses the number of pairs of integers $x, y$ satisfying the condition $xy\leqq n$, whereas $\psi(n)$ denotes the number of pairs of relatively prime integers $\xi, \eta$ for which likewise $\xi\eta\leqq n$. If one now divides the pairs $x, y$ into groups, the $s$th of which contains those pairs $x, y$ for which $s$ is the greatest common divisor---so that, setting $x=\xi s$, $y=\eta s$, $\xi$ and $\eta$ are relatively prime---and divides the inequality by $s^2$, one obtains:
+then $\psi(n)$ is simply related to the function $F(n)$ treated in Arts.~1 and 3. For $F(n)$ clearly gives the number of pairs of numbers $x, y$ satisfying the condition $xy\leqq n$, while $\psi(n)$ gives the number of pairs of relatively prime numbers $\xi, \eta$ for which $\xi\eta\leqq n$ also holds. Now divide the pairs $x, y$ into groups, the $s^{\text{th}}$ containing the pairs $x, y$ whose greatest common divisor is $s$, so that if we put $x=\xi s$, $y=\eta s$, the numbers $\xi$ and $\eta$ are relatively prime. Dividing the inequality by $s^2$, we get
 \[
   \xi\eta \leqq \frac{n}{s^2} \qquad \text{or} \qquad \xi\eta \leqq \floor{\frac{n}{s^2}}.
 \]
-\DWPage{II}{65}Since, conversely, any two relatively prime integers $\xi, \eta$ satisfying this condition yield, upon multiplication by $s$, two integers $x, y$ with greatest common divisor $s$ for which $xy\leqq n$, it follows that the number of pairs contained in the $s$th group is expressed by $\psi\floor{\frac{n}{s^2}}$. One thus obtains the equation:
+\DWPage{II}{65}Conversely, any two relatively prime numbers $\xi, \eta$ that meet this condition give, on multiplication by $s$, two numbers $x, y$ with greatest common divisor $s$ for which $xy\leqq n$. It follows that the number of pairs in the $s^{\text{th}}$ group is given by $\psi\floor{\frac{n}{s^2}}$. We thus arrive at the equation
 \[
   \Dsum \psi\floor{\frac{n}{s^2}} = F(n) = n\log n + (2C-1)n,
 \]
-where the sum extends from $s=1$ to $s=\floor{\sqrt{n}}$, and by the above the neglected term does not exceed the order $\sqrt{n}$. It is consequently easy to see that the asymptotic expression for $\psi(n)$ will have the form:
+where the sum runs from $s=1$ to $s=\floor{\sqrt{n}}$, and, as we saw above, the term left out does not exceed the order of $\sqrt{n}$. We can now easily see that the asymptotic expression for $\psi(n)$ will take the form
 \[
   \alpha n\log n + \beta n,
 \]
-where $\alpha$ and $\beta$ denote two constants still to be determined. For if, as in the preceding article, one sets in our equation:
+where $\alpha$ and $\beta$ are two constants yet to be determined. For if, as in the preceding article, we put in our equation
 \[
   \psi(n) = \alpha n\log n + \beta n + \zeta n^{\delta},
 \]
-and chooses $\alpha$ and $\beta$ so that the terms of orders $n\log n$ and $n$ cancel, namely:
+and choose $\alpha$ and $\beta$ so that the terms of order $n\log n$ and $n$ cancel, namely
 \[
   \alpha = \frac{6}{\pi^2},\qquad
   \beta = \frac{6}{\pi^2}\left(\frac{12C'}{\pi^2} + 2C - 1\right),
 \]
-where $C$ has its former meaning and $C' = \Dsum_{2}^{\infty}\frac{\log s}{s^2}$, one finds, by arguments entirely analogous to those developed in the preceding article, that $\zeta$ remains below a fixed bound for arbitrarily large $n$, provided only that $\delta > \tfrac{1}{2}\gamma$, with $\gamma$ taken in the above meaning. From the expression thus found for $\psi(n)$:
+where $C$ has its earlier meaning and $C' = \Dsum_{2}^{\infty}\frac{\log s}{s^2}$, then by reasoning entirely analogous to that developed in the preceding article we find that $\zeta$ remains within a fixed bound however large $n$ may be, provided only that $\delta > \tfrac{1}{2}\gamma$, with $\gamma$ taken in the sense defined above. The expression thus found for $\psi(n)$,
 \[
-  \alpha n\log n + \beta n
+  \alpha n\log n + \beta n,
 \]
-there then follows for $\varphi(n)$, in a sense determined by what has just been said, the mean value:
+then gives for $\varphi(n)$, in the sense specified by what we have just said, the mean value
 \[
   \frac{6}{\pi^2}\left(\log n + \frac{12C'}{\pi^2} + 2C\right).
 \]
 
-Connected with the question just treated is the mean value given in Art.~301 of the \emph{Disquisitiones arithmeticae} for the number of \emph{genera} corresponding to a negative determinant $-n$. According to known theorems, the expression for the number of \emph{genera}, corresponding to the 5 linear forms:
+The question we have just treated is related to the mean value given in Art.~301 of the \emph{Disquisitiones arithmeticae} for the number of \emph{genera} corresponding to a negative determinant $-n$. By known theorems, the expressions for the number of \emph{genera} corresponding to the 5 linear forms
 \[
   n = 8h,\qquad n = 8h+4,\qquad n = 4h+2,\qquad n = 4h+1,\qquad n = 4h+3
 \]
-\DWPage{II}{66}is respectively:
+\DWPage{II}{66}are, respectively,
 \[
   \varphi(n),\qquad \tfrac{1}{2}\varphi(n),\qquad \tfrac{1}{2}\varphi(n),\qquad
   \varphi(n),\qquad \tfrac{1}{2}\varphi(n).
 \]
 
-On the other hand, by obvious modifications to be applied to the considerations made above, whose execution we leave to the reader, one can determine the approximate value of $\psi(n)$ when $n$ has a prescribed linear form and the sum $\Dsum \varphi(s) = \psi(n)$ is no longer extended over all the numbers $1, 2, \ldots, n$, but only over the numbers of this form contained in that sequence, and then derive from it the mean value of $\varphi(n)$. One thus finds for the linear forms stated above:
+On the other hand, by making some straightforward changes in the preceding arguments, which we leave to the reader to carry out, we can find the approximate value of $\psi(n)$ when $n$ has a prescribed linear form and the sum $\Dsum \varphi(s) = \psi(n)$ runs no longer over all the numbers $1, 2, \ldots, n$, but only over those in this sequence that have that form. From this we can then deduce the mean value of $\varphi(n)$. In this way we find for the linear forms given above,
 \[
-  n = 8h,\qquad n = 8h+4,\qquad n = 4h+2,\qquad n = 4h+1,\qquad n = 4h+3
+  n = 8h,\qquad n = 8h+4,\qquad n = 4h+2,\qquad n = 4h+1,\qquad n = 4h+3,
 \]
-as the mean value of $\varphi(n)$, if for abbreviation one sets:
+the following mean values of $\varphi(n)$, if for brevity we put
 \[
-  \log n + \frac{12C'}{\pi^2} + 2C = \varDelta,
+  \log n + \frac{12C'}{\pi^2} + 2C = \varDelta:
 \]
-the expressions:
+
 \begin{gather*}
   \frac{8}{\pi^2}\left(\varDelta - \tfrac{8}{3}\log 2\right),\qquad
   \frac{8}{\pi^2}\left(\varDelta - \tfrac{2}{3}\log 2\right),\qquad
@@ -447,14 +445,13 @@ the expressions:
   \frac{4}{\pi^2}\left(\varDelta + \tfrac{4}{3}\log 2\right),\qquad
   \frac{4}{\pi^2}\left(\varDelta + \tfrac{4}{3}\log 2\right).
 \end{gather*}
-By the above, these expressions, multiplied respectively by $1, \tfrac{1}{2}, \tfrac{1}{2}, 1, \tfrac{1}{2}$, give the mean numbers of the \emph{genera} of the determinant $-n$ for the linear forms enumerated above; and since among every 8 consecutive numbers, $1, 1, 2, 2, 2$ respectively are contained in these forms, the sum of our expressions multiplied in order by:
+By what we said above, multiplying these expressions in order by $1, \tfrac{1}{2}, \tfrac{1}{2}, 1, \tfrac{1}{2}$ gives the mean numbers of \emph{genera} of determinant $-n$ for the linear forms just listed. And since out of every 8 consecutive numbers, $1, 1, 2, 2, 2$ have these forms in order, the sum of our expressions after multiplication in turn by
 \[
   1\cdot\tfrac{1}{8},\qquad \tfrac{1}{2}\cdot\tfrac{1}{8},\qquad \tfrac{1}{2}\cdot\tfrac{2}{8},\qquad
   1\cdot\tfrac{2}{8},\qquad \tfrac{1}{2}\cdot\tfrac{2}{8},
 \]
-that is:
+that is,
 \[
   \frac{4}{\pi^2}\left(\varDelta - \tfrac{1}{6}\log 2\right),
 \]
-is the desired mean number of \emph{genera} corresponding to the determinant $-n$ when this determinant is regarded generally, that is, no longer restricted to a particular linear form, which agrees with the result given at the place cited. That, moreover, the same expression also holds for the positive determinant $n$ follows easily from the fact that the mean values of $\varphi(n)$ corresponding to the linear forms $4h+1$ and $4h+3$ coincide, and that, on the other hand, the exceptions occurring for square determinants are plainly without influence on the final result.
-\DWRule
+is the mean number of \emph{genera} we were looking for, for determinant $-n$ taken in general, that is, no longer restricted to any particular linear form. This agrees with the result given at the place cited. That the same expression also holds for the positive determinant $n$ follows easily, incidentally, from the fact that the mean values of $\varphi(n)$ corresponding to the linear forms $4h+1, 4h+3$ coincide, while the exceptions that occur for square determinants clearly have no effect on the final result. \DWRule

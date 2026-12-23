@@ -1,67 +1,71 @@
-\DWItemTitle{31_bernoulli}{XXXI}{354}{Proof of Bernoulli's Theorem.\footnotemark}{}{Proof of Bernoulli's Theorem}%
-\footnotetext{The above note contains a faithful reproduction of a manuscript which is evidently not written in a form ready for print.\hfill F.}%
-Let $l$ denote the sum of the terms in the expansion of $(p+q)^n$ (where $p+q=1$) from the one containing $q^h$ up to the one containing $q^{h'}$; it is easy to see that we have
+\DWItemTitle{31_bernoulli}{XXXI}{354}{Proof of Bernoulli's theorem.\footnotemark}{}{Proof of Bernoulli's theorem}%
+\footnotetext{The note above gives a faithful transcription of a manuscript that clearly was not written in a form ready for print.\Sig{F.}}%
+Let $l$ denote the sum of the terms in the expansion of $(p+q)^n$ (where $p+q=1$) from the one containing $q^h$ to the one containing $q^{h'}$. It is easy to see that
 \begin{equation}
   l = \frac{1}{2\pi}\int_{-\pi}^{+\pi}[p+qe^{z\sqrt{-1}}]^n e^{-(h+h')\frac{z}{2}\sqrt{-1}}\frac{\sin(h'-h+1)\frac{z}{2}}{\sin\frac{z}{2}}\,dz.
   \tag{1}
 \end{equation}
-This expression can be put into this other form by setting $h=b-c$, $h'=b+c$:
+This expression can be put in the following form by setting $h=b-c$, $h'=b+c$:
 \begin{equation}
-  l = \frac{1}{\pi}\int_0^\pi [p^2+q^2+2pq\cos z]^{\frac{n}{2}}\cos(n\psi-bz)\frac{\sin(c+\frac{1}{2})z}{\sin\frac{z}{2}}\,dz
+  l = \frac{1}{\pi}\int_0^\pi [p^2+q^2+2pq\cos z]^{\frac{n}{2}}\cos(n\psi-bz)\frac{\sin(c+\frac{1}{2})z}{\sin\frac{z}{2}}\,dz,
   \tag{2}
 \end{equation}
 where
 \[
-  \psi = \arctg\frac{q\sin z}{p+q\cos z},
+  \psi = \arctg\frac{q\sin z}{p+q\cos z}.
 \]
-from which one obtains
+From this we get
 \begin{equation}
-  \psi = qz - Qz^3 + \text{etc.},
+  \psi = qz - Qz^3 + \text{etc.}
   \tag{3}
 \end{equation}
-setting for brevity
+if for brevity we write
 \[
-  Q = \tfrac{1}{3}q^3 - \tfrac{1}{2}q^2 + \tfrac{1}{6}q,
+  Q = \tfrac{1}{3}q^3 - \tfrac{1}{2}q^2 + \tfrac{1}{6}q.
 \]
+
 \begin{equation}
 \left\{\begin{aligned}
   \log(p^2+q^2+2pq\cos z)^{\frac{n}{2}}
     &= -\frac{n}{2}pqz^2 + n\left(\frac{pq}{24}-\frac{p^2q^2}{4}\right)z^4 + \cdots\\
   (p^2+q^2+2pq\cos z)^{\frac{n}{2}}
-    &= e^{-\frac{n}{2}pqz^2}\left(1 + n\left(\frac{pq}{24}-\frac{p^2q^2}{4}\right)z^4 + \cdots\right),
+    &= e^{-\frac{n}{2}pqz^2}\left(1 + n\left(\frac{pq}{24}-\frac{p^2q^2}{4}\right)z^4 + \cdots\right).
 \end{aligned}\right.
 \tag{4}
 \end{equation}
+
 \begin{equation}
-  \frac{1}{\sin\frac{z}{2}} = \frac{2}{z}\left(1+\frac{z^2}{24}+\cdots\right),
+  \frac{1}{\sin\frac{z}{2}} = \frac{2}{z}\left(1+\frac{z^2}{24}+\cdots\right).
   \tag{5}
 \end{equation}
+
 \begin{multline}
   l = \frac{2}{\pi}\int dz\,e^{-\frac{n}{2}pqz^2}\frac{\sin(c+\frac{1}{2})z}{z}\left(1+\frac{z^2}{24}+nkz^4+\cdots\right)\\
   \cos((nq-b)z-nQz^3+\cdots).
   \tag{6}
 \end{multline}
 
-\DWPage{II}{355}Let\footnote{From here on the manuscript is in the German language.\hfill F.} $nq=b$ and $c+\frac{1}{2}=\gamma\sqrt{n}$, $z=\frac{\varphi}{\sqrt{n}}$; then we obtain
+\leavevmode \DWPage{II}{355}Let\footnote{From this point on, the manuscript is in German.\Sig{F.}} $nq=b$ and $c+\frac{1}{2}=\gamma\sqrt{n}$, $z=\frac{\varphi}{\sqrt{n}}$. Then we have
 \begin{multline}
   l = \frac{2}{\pi}\int d\varphi\,e^{-\frac{pq}{2}\varphi^2}\frac{\sin\gamma\varphi}{\varphi}\left(1+\frac{\varphi^2}{24n}+\frac{k\varphi^4}{n}+\cdots\right)\\
-  \left(1-n^2\frac{Q\varphi^6}{n^3}+\cdots\right),
+  \left(1-n^2\frac{Q\varphi^6}{n^3}+\cdots\right)
   \tag{7}
 \end{multline}
+and
 \begin{equation}
   l = \frac{2}{\pi}\int_0^\infty d\varphi\,e^{-\frac{pq}{2}\varphi^2}\frac{\sin\gamma\varphi}{\varphi}
     = \frac{2}{\sqrt{\pi}}\int_0^{\frac{\gamma}{\sqrt{2pq}}} e^{-u^2}\,du.
   \tag{8}
 \end{equation}
-The probability that, in one [consisting] of $n$ simple events .\,.\,.\,.\,. $B$ (whose probability is $q$) lies between
+The probability that, in a . . . . . made up of $n$ simple events, $B$ (whose probability is $q$) lies between
 \[
   qn \pm \gamma\sqrt{n}
 \]
 is therefore
 \[
-  \frac{2}{\sqrt{\pi}}\int_0^{\frac{\gamma}{\sqrt{2pq}}} e^{-u^2}\,du,
+  \frac{2}{\sqrt{\pi}}\int_0^{\frac{\gamma}{\sqrt{2pq}}} e^{-u^2}\,du.
 \]
-or, setting $\frac{\gamma}{\sqrt{2pq}}=\beta$,
+Or, setting $\frac{\gamma}{\sqrt{2pq}}=\beta$,
 \[
   \frac{2}{\sqrt{\pi}}\int_0^\beta e^{-u^2}\,du
 \]
@@ -71,17 +75,17 @@ is the probability that $\frac{Q}{n}$ lies between
 \]
 
 \par\Needspace{7\baselineskip}%
-\DWSection{Remarks on the Preceding Memoir.}
+\DWSection{REMARKS ON THE PRECEDING PAPER.}
 
 1) Formula (1) can be verified as follows:
 \[
   l = \frac{1}{2\pi}\int_{-\pi}^{+\pi}[p+qe^{zi}]^n e^{-(h+h')\frac{zi}{2}}\frac{\sin(h'-h+1)\frac{z}{2}}{\sin\frac{z}{2}}\,dz.
 \]
-We transform the value of
+To put the value given by
 \[
   l = \sum_{\alpha=0}^{n}\frac{n_\alpha}{2\pi}p^{n-\alpha}q^\alpha\int_{-\pi}^{+\pi}e^{zi\alpha}e^{-(h+h')\frac{zi}{2}}\frac{\sin(h'-h+1)\frac{z}{2}}{\sin\frac{z}{2}}\,dz
 \]
-by setting
+in another form, we set
 \[
   J_\alpha = \frac{1}{2\pi}\int_{-\pi}^{+\pi}e^{zi\alpha-(h+h')\frac{zi}{2}}\frac{\sin(h'-h+1)\frac{z}{2}}{\sin\frac{z}{2}}\,dz
 \]
@@ -89,17 +93,17 @@ by setting
 \[
   J_\alpha = \frac{1}{2\pi}\int_{-\pi}^{+\pi}e^{zi\alpha-(h+h')\frac{zi}{2}}\frac{e^{(h'-h+1)\frac{zi}{2}}-e^{-(h'-h+1)\frac{zi}{2}}}{e^{\frac{zi}{2}}-e^{-\frac{zi}{2}}}\,dz.
 \]
-Substitute
+Make the substitution
 \[
-  e^{zi} = u,
+  e^{zi} = u;
 \]
-so that
+then
 \[
   J_\alpha = \frac{1}{2\pi i}\int u^{\alpha-1-h'}(1+u+u^2+\cdots+u^{h'-h})\,du,
 \]
-where the integration extends over the circumference of the unit circle surrounding $u=0$.
+where we integrate around the circumference of the unit circle enclosing $u=0$.
 
-From this one sees that
+We see from this that
 \[
   J_\alpha = 0,\quad \text{if }\alpha < h\text{ or }\alpha > h'
 \]
@@ -107,24 +111,24 @@ and
 \[
   J_\alpha = 1,\quad \text{if }h \leqq \alpha \leqq h'.
 \]
-Thus indeed
+So we do indeed have
 \[
   l = n_h p^{n-h} q^h + n_{h+1} p^{n-h-1} q^{h+1} + \cdots + n_{h'} p^{n-h'} q^{h'}.
 \]
 
-2) If one puts in (1)
+2) Setting
 \[
-  h = b - c,\qquad h' = b + c,
+  h = b - c,\qquad h' = b + c
 \]
-one obtains
+in (1) gives
 \[
   l = \frac{1}{2\pi}\int_{-\pi}^{+\pi}(p+qe^{iz})^n e^{-bzi}\frac{\sin(c+\frac{1}{2})z}{\sin\frac{z}{2}}\,dz.
 \]
-Denoting the modulus of $p+qe^{zi}$ by $P$ and its argument by $\psi$, one obtains
+Denoting the modulus of $p+qe^{zi}$ by $P$ and its argument by $\psi$, we find
 \[
   l = \frac{1}{2\pi}\int_{-\pi}^{+\pi}(P^2)^{\frac{n}{2}}e^{n\psi i - bzi}\frac{\sin(c+\frac{1}{2})z}{\sin\frac{z}{2}}\,dz,
 \]
-and hence (2) follows:
+so (2) follows:
 \[
   l = \frac{1}{\pi}\int_0^\pi [p^2+q^2+2pq\cos z]^{\frac{n}{2}}\cos(n\psi-bz)\frac{\sin(c+\frac{1}{2})z}{\sin\frac{z}{2}}\,dz.
 \]
@@ -135,55 +139,54 @@ and hence (2) follows:
       \left[1+n\left(\frac{pq}{24}-\frac{p^2q^2}{4}\right)z^4+\cdots\right]\\
       \times\left[1+\frac{z^2}{24}+\frac{7z^4}{5760}+\cdots\right]\cdot\cos((nq-b)z-nQz^3+\cdots),
 \end{multline*}
-consequently
+and hence
 \begin{multline*}
   l = \frac{2}{\pi}\int_0^\pi dz\,e^{-\frac{n}{2}pqz^2}\frac{\sin(c+\frac{1}{2})z}{z}
       \left[1+\frac{z^2}{24}+n\left(\frac{pq}{24}-\frac{p^2q^2}{4}\right)z^4+\frac{7z^4}{5760}+\cdots\right]\\
       \cdot\cos((nq-b)z-nQz^3+\cdots);
 \end{multline*}
-thus, in order to obtain the formula stated in the text, one must set
+thus, to get the formula given in the text, we must set
 \[
   nk = n\left(\frac{pq}{24}-\frac{p^2q^2}{4}\right) + \frac{7}{5760}.
 \]
 
-\DWPage{II}{357}4) In (7), $\frac{Q^2}{2}$ must be put in place of $Q$; thus it must read
+\leavevmode \DWPage{II}{357}4) In (7), $\frac{Q^2}{2}$ must replace $Q$, so the formula must read:
 \begin{multline*}
   l = \frac{2}{\pi}\int_0^{\pi\sqrt{n}} d\varphi\,e^{-\frac{pq}{2}\varphi^2}\frac{\sin\gamma\varphi}{\varphi}
       \left(1+\frac{\varphi^2}{24n}+k\frac{\varphi^4}{n}+\cdots\right)\\
       \left(1-\frac{n^2Q^2\varphi^6}{2n^3}+\cdots\right).
 \end{multline*}
 
-5) In (8) it is first assumed that $n$ is very large. To verify the second part of the equation, start from the known formula
+5) In (8) it is assumed, to begin with, that $n$ is very large. To verify the second part of the equation, start from the familiar formula
 \[
   \int_0^\infty e^{-x^2}\cos 2\alpha x\,dx = \frac{\sqrt{\pi}}{2}e^{-\alpha^2}.
 \]
-From this it follows that
+It follows that
 \[
   \frac{d}{d\alpha}\int_0^\infty e^{-x^2}\frac{\sin 2\alpha x}{x}\,dx = 2\int_0^\infty e^{-x^2}\cos 2\alpha x\,dx = \sqrt{\pi}e^{-\alpha^2}.
 \]
-And since $\int_0^\infty e^{-x^2}\frac{\sin 2\alpha x}{x}\,dx$ vanishes for $\alpha=0$, one obtains
+And since $\int_0^\infty e^{-x^2}\frac{\sin 2\alpha x}{x}\,dx$ vanishes for $\alpha=0$, we get
 \[
   \int_0^\infty e^{-x^2}\frac{\sin 2\alpha x}{x}\,dx = \sqrt{\pi}\int_0^\alpha e^{-u^2}\,du.
 \]
 
-For $x=\varphi\sqrt{\frac{pq}{2}}$, $\alpha=\frac{\gamma}{\sqrt{2pq}}$, equation (8) follows from this.
+With $x=\varphi\sqrt{\frac{pq}{2}}$ and $\alpha=\frac{\gamma}{\sqrt{2pq}}$, this gives (8).
 
-6) In the third-to-last line of the paper on p.~355, the letter $Q$ occurs in a different sense from before on page~354, eqs.~(3), (6), and (7), namely as the occurrence of $B$, i.e., as the number of those among the $n$ trials in which the event $B$ (of probability $q$) occurs; $l$ is the probability that this $Q$ is at most equal to $h'$ and at least equal to $h$, so that
+6) In the third line from the end of the paper, on p.~355, the letter $Q$ is used in a different sense from the one it had earlier on page~354, in eqs.~(3), (6), and (7), namely for the occurrence of $B$, that is, for the number of the $n$ trials in which the event $B$ (whose probability is $q$) occurs; $l$ is the probability that this $Q$ is at most $h'$ and at least $h$, that is, that
 \[
-  h = b - c \leqq Q \leqq b + c = h'
+  h = b - c \leqq Q \leqq b + c = h',
 \]
-or (after $b=qn$, $c+\frac{1}{2}=\gamma\sqrt{n}$ has been chosen), that $Q$ lies between the limits
+or (once we have chosen $b=qn$ and $c+\frac{1}{2}=\gamma\sqrt{n}$) that $Q$ lies between the limits
 \[
   qn \pm (\gamma\sqrt{n}-\tfrac{1}{2})
 \]
-or, rounded off,
+or, with the limits rounded off,
 \[
   qn \pm \gamma\sqrt{n}.
 \]
 
-For this reason, in the penultimate line of the text $\sqrt{n}$ belongs not in the numerator but in the denominator; $l$ is the probability that the ratio $\frac{Q}{n}$ will lie between
+For this reason, in the next-to-last line of the text, $\sqrt{n}$ belongs not in the numerator but in the denominator; $l$ is the probability that the ratio $\frac{Q}{n}$ will lie between
 \[
   q \pm \frac{\gamma}{\sqrt{n}} = q \pm \frac{\beta\sqrt{2pq}}{\sqrt{n}}.
 \]
-\par\noindent\hfill F.\par
-\DWRule
+\par\noindent\hfill F.\par \DWRule

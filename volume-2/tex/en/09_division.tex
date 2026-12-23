@@ -1,91 +1,91 @@
-\DWItemTitle{09_division}{IX}{97}{On a Problem Concerning Division.}{By G.~Lejeune Dirichlet.\\ Report on the Proceedings of the Royal Prussian Academy of Sciences. Year~1851, pp.~20--25.}{On a Problem Concerning Division}
+\DWItemTitle{09_division}{IX}{97}{On a problem concerning division.}{By G.~Lejeune Dirichlet.\\ Bericht über die Verhandlungen der Königl.\ Preuss.\ Akademie der Wissenschaften, 1851, pp.~20--25.}{On a problem concerning division}
 
 \begin{center}
-\DWPage{II}{99}{\small [Communicated in the session of the physical-mathematical class\\
-of the Academy of Sciences on 20~January 1851.\footnotemark]\par}
+\DWPage{II}{99}{\small [Communicated at the meeting of the Physical-Mathematical Class\\
+  of the Academy of Sciences on January~20, 1851.\footnotemark]\par}
 \end{center}
-\footnotetext{In the 1851 volume of the Academy reports the communication is introduced on p.~20 with the words: Herr Lejeune Dirichlet laid before the class the following note \emph{on a problem concerning the theory of division}.\par In the printing on pp.~151 to 154 of volume~47 of Crelle's Journal (1854), Dirichlet altered the title and text somewhat. I have here used this later version almost throughout.\hfill K.}
+\footnotetext{In the reports of the Academy for 1851 the communication is introduced on p.~20 with the words: Mr.\ Lejeune Dirichlet presented the following note \emph{on a problem concerning the theory of division}.\par When it was printed on pages 151 to 154 of volume~47 of Crelle's Journal (1854), Dirichlet changed the title and the text a little. I have used this later version here almost throughout.\Sig{K.}}
 \DWRule[0.18\linewidth]
 
-In a paper\footnote{On the determination of mean values in number theory.\textsuperscript{1)}\par\noindent\textsuperscript{1)} Vol.~II, p.~49 of this edition of G.~Lejeune Dirichlet's Works. The cited remark is found on p.~57.\hfill K.} belonging to those of the year 1849, it was incidentally observed that, in dividing an integer $n$ by all integers not larger than it, the case in which the remainder lies below half the divisor occurs more often than the opposite case, in which the remainder exceeds or equals half the divisor, and it was shown there at the same time that the ratio of the number of divisors for which the first case occurs to their total number $n$ approaches the limit $2-\log 4=0.61370\ldots$ as $n$ increases. It seems to offer some interest to generalize the investigation and to determine the number $h$ of those among the divisors $1,2,\ldots,p$, where $p\leqq n$, to which corresponds a remainder whose ratio to the divisor lies below a given proper fraction $\alpha$. If square brackets are used to denote the greatest integer contained in the enclosed value, so that $x-[x]$ is always zero or a positive proper fraction, then it is easy to see that the divisor $s$ will or will not have the required property according as the difference $\floor{\frac{n}{s}}-\floor{\frac{n}{s}-\alpha}$ is equal to the \DWPage{II}{100}positive unit or to zero. Thus one has
+In a paper\footnote{Über die Bestimmung der mittleren Werthe in der Zahlentheorie.\textsuperscript{1)}\par\noindent\textsuperscript{1)} Vol.~II, p.~49 of this edition of G.~Lejeune Dirichlet's works. The remark cited is on p.~57.\Sig{K.}} among those of 1849, it was remarked in passing that when an integer $n$ is divided by all the integers no greater than it, the remainder is less than half the divisor more often than the reverse case occurs, in which it exceeds or equals half the divisor. It was also shown there that, as $n$ increases, the ratio of the number of divisors for which the first case occurs to their total number $n$ approaches the limit $2-\log 4=0.61370\ldots$. It seems of some interest to generalize the question and to determine the number $h$ of those among the divisors $1,2,\ldots,p$, where $p\leqq n$, for which the ratio of the remainder to the divisor is less than a given proper fraction $\alpha$. Let square brackets denote the greatest integer contained in the bracketed value, so that $x-[x]$ is always zero or a positive proper fraction. It is then easy to see that the divisor $s$ does or does not have the desired property according as the difference $\floor{\frac{n}{s}}-\floor{\frac{n}{s}-\alpha}$ is equal to \DWPage{II}{100}positive one or to zero. Thus we have
 \[
   h=\sum_{1}^{p}\left(\floor{\frac{n}{s}}-\floor{\frac{n}{s}-\alpha}\right)
-   =\sum_{1}^{p}\floor{\frac{n}{s}}-\sum_{1}^{p}\floor{\frac{n}{s}-\alpha},
+   =\sum_{1}^{p}\floor{\frac{n}{s}}-\sum_{1}^{p}\floor{\frac{n}{s}-\alpha}
 \]
-where the summation sign refers to $s$, as everywhere in what follows. In this form the expression for $h$ is neither suited to numerical computation, nor does it show how $h$ changes for increasing values of $n$ and $p$. A form corresponding to this double purpose is obtained by the following transformation, which is also applicable in many other cases.
+where the summation sign, as everywhere in what follows, refers to $s$. In this form the expression for $h$ is not suited to numerical calculation, nor does it show how $h$ changes as $n$ and $p$ increase. The following transformation, which can be used in many other cases as well, gives it a form suited to both purposes.
 
-Let $y=f(x)$ be a function which continually decreases as the variable $x$ increases from $x=\mu$ to $x=p$. The inverse function $x=F(y)$ will plainly have the same character and will likewise continually decrease, while the variable $y$ increases from $y=f(p)$ to $y=f(\mu)$. Taking the constants $\mu$ and $p$ to be integers, setting for abbreviation
+Let $y=f(x)$ be a function that decreases throughout as the variable $x$ increases from $x=\mu$ to $x=p$. The inverse function $x=F(y)$ will plainly have the same character and will likewise keep decreasing as the variable $y$ increases from $y=f(p)$ to $y=f(\mu)$. Let the constants $\mu$ and $p$ be integers, put for short
 \[
-  [f(\mu)]=\nu,\qquad [f(p)]=q,
+  [f(\mu)]=\nu,\qquad [f(p)]=q
 \]
-and forming the sequence
+and form the sequence
 \[
-  [f(\mu)],\quad [f(\mu+1)],\quad \ldots,\quad [f(s)],\quad \ldots,\quad [f(p)],
+  [f(\mu)],\quad [f(\mu+1)],\quad \ldots,\quad [f(s)],\quad \ldots,\quad [f(p)]
 \]
-in which each term is equal to or exceeds the following one, we shall now determine which terms of this sequence are equal to an arbitrary integer $t$ lying between $q$ and $\nu$.
+in which each term equals or exceeds the next. We now want to find which terms of this sequence are equal to an arbitrary integer $t$ between $q$ and $\nu$.
 
-For this purpose one first seeks the completely determined index $s$ of the term whose value is $\geqq t$, while the following term is $<t$. Thus one has
+To do this, first find the uniquely determined index $s$ of the term whose value is $\geqq t$, while the next is $<t$. We therefore have
 \[
-  [f(s)]\geqq t,\qquad [f(s+1)]<t,
+  [f(s)]\geqq t,\qquad [f(s+1)]<t
 \]
-or, what is the same thing,
+or, what amounts to the same thing,
 \[
-  f(s)\geqq t,\qquad f(s+1)<t,
+  f(s)\geqq t,\qquad f(s+1)<t.
 \]
-and from this it follows, by the assumption made on the function $f(x)$, that
+From our assumption about the function $f(x)$ it follows that
 \[
-  s\leqq F(t),\qquad s+1>F(t),
+  s\leqq F(t),\qquad s+1>F(t)
 \]
-hence
+and so
 \[
   s=[F(t)].
 \]
-Applying this result to $t$ and $t+1$, one sees that the value $t$ \DWPage{II}{101}belongs only to those terms whose index $s$ satisfies the double condition
+Applying this result to $t$ and $t+1$, we see that the value $t$ \DWPage{II}{101}belongs only to the terms whose index $s$ meets both conditions
 \[
   s>[F(t+1)],\qquad s\leqq [F(t)].
 \]
-Because of the prescribed beginning and end of the sequence, this result undergoes the modification that for $t=\nu$ the first condition becomes $s\geqq\mu$, and for $t=q$ one must put $s\leqq p$ in place of the second.
+Because the sequence has a given beginning and end, this result needs a modification: for $t=\nu$ the first condition becomes $s\geqq\mu$, and for $t=q$ the second must be replaced by $s\leqq p$.
 
-Taking this result into account, it is now easy to transform the sum
+Taking this result into account, we can now easily transform the sum
 \[
-  \sum_{\mu+1}^{p}[f(s)]\varphi(s),
+  \sum_{\mu+1}^{p}[f(s)]\varphi(s)
 \]
-in which $\varphi(s)$ denotes an entirely arbitrary function, by first combining all terms in which $[f(s)]$ has one and the same value, and then adding all the partial sums so obtained. Putting
+in which $\varphi(s)$ denotes an entirely arbitrary function. First group all the terms in which $[f(s)]$ has one and the same value, and then add all the partial sums so formed. If we put
 \[
-  \sum_{1}^{s}\varphi(s)=\Psi(s),
+  \sum_{1}^{s}\varphi(s)=\Psi(s)
 \]
-one obtains for the partial sum in which $[f(s)]$ has the value $t$:
+we get, for the partial sum in which $[f(s)]$ has the value $t$,
 \[
 \begin{array}{ll}
   t\bigl(\Psi[F(t)]-\Psi[F(t+1)]\bigr), & \text{if } q<t<\nu,\\[0.3em]
   \nu\bigl(\Psi[F(\nu)]-\Psi(\mu)\bigr), & \text{if } t=\nu,\\[0.3em]
-  q\bigl(\Psi(p)-\Psi[F(q+1)]\bigr), & \text{if } t=q,
+  q\bigl(\Psi(p)-\Psi[F(q+1)]\bigr), & \text{if } t=q
 \end{array}
 \]
-and therefore
+and hence
 \[
   \sum_{\mu+1}^{p}[f(s)]\varphi(s)
   =q\Psi(p)-\nu\Psi(\mu)+\sum_{q+1}^{\nu}\Psi[F(s)].
 \]
 
-If one now separates, in each of the two sums contained in the expression for $h$ given above, the first $\mu$ terms and applies the formula just found to the remaining terms, there results
+Now set aside the first $\mu$ terms of each of the two sums in the expression given above for $h$, and apply the formula we have just found to the remaining terms. We get
 \[
-  \sum_{\mu+1}^{p}\floor{\frac{n}{s}}=\sum_{q+1}^{\nu}\floor{\frac{n}{s}}+pq-\mu\nu,
+  \sum_{\mu+1}^{p}\floor{\frac{n}{s}}=\sum_{q+1}^{\nu}\floor{\frac{n}{s}}+pq-\mu\nu
 \]
 where $\floor{\frac{n}{\mu}}=\nu$ and $\floor{\frac{n}{p}}=q$, and
 \[
-  \sum_{\mu+1}^{p}\floor{\frac{n}{s}-\alpha}=\sum_{q'+1}^{\nu'}\floor{\frac{n}{s+\alpha}}+pq'-\mu\nu',
+  \sum_{\mu+1}^{p}\floor{\frac{n}{s}-\alpha}=\sum_{q'+1}^{\nu'}\floor{\frac{n}{s+\alpha}}+pq'-\mu\nu'
 \]
-where $\floor{\frac{n}{\mu}-\alpha}=\nu'$, $\floor{\frac{n}{p}-\alpha}=q'$ is set.
+where we have put $\floor{\frac{n}{\mu}-\alpha}=\nu'$, $\floor{\frac{n}{p}-\alpha}=q'$.
 
-\DWPage{II}{102}If for abbreviation one denotes $\nu-\nu'$ by $\delta$ and $q-q'$ by $\varepsilon$, so that $\delta$ and $\varepsilon$ can have only the values $0$ or $1$, puts the last sum in the form
+\leavevmode \DWPage{II}{102}Denote $\nu-\nu'$ by $\delta$ and $q-q'$ by $\varepsilon$ for short, so that $\delta$ and $\varepsilon$ can take only the values $0$ or $1$. Put the last sum in the form
 \[
   \sum_{q'+1}^{\nu'}\floor{\frac{n}{s+\alpha}}
   =\sum_{q+1}^{\nu}\floor{\frac{n}{s+\alpha}}
   +\varepsilon\floor{\frac{n}{q+\alpha}}
   -\delta\floor{\frac{n}{\nu+\alpha}}
 \]
-and substitutes, one obtains
+and substitute. This gives
 \[
 \begin{aligned}
   h={}&\sum_{1}^{\mu}\left(\floor{\frac{n}{s}}-\floor{\frac{n}{s}-\alpha}\right)
@@ -95,47 +95,46 @@ and substitutes, one obtains
 \end{aligned}
 \]
 
-The transformation just effected, although valid for all values of $p$, is advantageous only in the case where $p$ is greater than $\sqrt{n}$, and under this assumption is most advantageous when, as will be done below, one chooses for the hitherto arbitrary number $\mu$ one of the integers adjacent to $\sqrt{n}$. As is easy to see, the number of divisions required for the exact determination of $h$ is then approximately
+The transformation we have just made, though valid for all values of $p$, offers an advantage only when $p$ is greater than $\sqrt{n}$, and in that case it offers the greatest advantage if, as we shall do below, we choose for the number $\mu$, left arbitrary until now, one of the integers next to $\sqrt{n}$. As is easy to see, the number of divisions then needed to determine $h$ exactly is about
 \[
-  2\sqrt{n}-\frac{n}{p},
+  2\sqrt{n}-\frac{n}{p}
 \]
 whereas the original expression required $p$ divisions.
 
-We shall now, under the assumption that $p$ is of higher order than $\sqrt{n}$, that is, that $\frac{p}{\sqrt{n}}$ grows beyond every bound with $n$, seek to determine the limiting value of the ratio $\frac{h}{p}$ of the number of divisors possessing the required property to their total number $p$. In this investigation one may neglect, in the expression for $h$, all terms whose order is lower than that of $p$. Omitting the first, whose order cannot exceed $\sqrt{n}$, as well as the fourth, which can contain only a bounded number of units, one obtains
+Let us now assume that $p$ is of a higher order than $\sqrt{n}$, that is, that $\frac{p}{\sqrt{n}}$ grows without bound with $n$, and try to find the limiting value of the ratio $\frac{h}{p}$ of the number of divisors with the desired property to their total number $p$. For this purpose we can neglect all terms in the expression for $h$ that are of lower order than $p$. Omitting the first, which is of order at most $\sqrt{n}$, and the fourth, which can contain only a bounded number of units, we get
 \[
   h=\sum_{q+1}^{\nu}\left(\floor{\frac{n}{s}}-\floor{\frac{n}{s+\alpha}}\right)
-  +\left(p-\floor{\frac{n}{q+\alpha}}\right)\varepsilon,
+  +\left(p-\floor{\frac{n}{q+\alpha}}\right)\varepsilon
 \]
-or also, omitting the square brackets, which plainly causes only a change whose order does not exceed $\sqrt{n}$,
+or, on dropping the square brackets, which plainly produces a change of order at most $\sqrt{n}$,
 \[
   h=n\sum_{q+1}^{\nu}\left(\frac{1}{s}-\frac{1}{s+\alpha}\right)+\left(p-\frac{n}{q+\alpha}\right)\varepsilon.
 \]
 
-\DWPage{II}{103}If the upper limit $\nu$ is changed to $\infty$, the sum receives the increment
+\leavevmode \DWPage{II}{103}If we change the upper limit $\nu$ to $\infty$, the sum increases by
 \[
   \frac{1}{\nu+1}-\frac{1}{\nu+1+\alpha}
-  +\frac{1}{\nu+2}-\frac{1}{\nu+2+\alpha}+\cdots<\frac{1}{\nu+1},
+  +\frac{1}{\nu+2}-\frac{1}{\nu+2+\alpha}+\cdots<\frac{1}{\nu+1}
 \]
-whose value, multiplied by $n$, likewise does not exceed the order $\sqrt{n}$. One thus obtains
+which, when multiplied by $n$, is again of order at most $\sqrt{n}$. Thus we get
 \[
   \lim\frac{h}{p}=\frac{n}{p}\sum_{q+1}^{\infty}\left(\frac{1}{s}-\frac{1}{s+\alpha}\right)
   +\left(p-\frac{n}{q+\alpha}\right)\frac{\varepsilon}{p}.
 \]
 
-One must now distinguish the case where the quotient $\frac{n}{p}$, which by assumption is $\geqq 1$, grows beyond every bound, from the case where this quotient remains finite.
+We must now distinguish the case in which the quotient $\frac{n}{p}$, which by assumption is $\geqq 1$, grows without bound from the case in which it remains bounded.
 
-In the first case the second term approaches zero, while the ratio of the sum contained in the first term to $\frac{\alpha}{q}$ has unity as its limit, so that the limit of $\frac{h}{p}$ coincides with that of $\frac{n}{pq}\alpha$, that is, with $\alpha$.
+In the first case the second term approaches zero, while the ratio of the sum in the first term to $\frac{\alpha}{q}$ approaches one. So the limit of $\frac{h}{p}$ is the same as that of $\frac{n}{pq}\alpha$, namely $\alpha$.
 
-In the second case, where $\frac{n}{p}$ and hence also $q=\floor{\frac{n}{p}}$ remains finite, it is expedient to put the limiting value of $\frac{h}{p}$ given directly by the last equation into another form, by introducing in place of the sum the difference of two others, taken from $s=1$ to $s=\infty$ and $s=q$ respectively, and then expressing the first by an integral. Our equation thus becomes
+In the second case, where $\frac{n}{p}$ and hence also $q=\floor{\frac{n}{p}}$ remain bounded, it is convenient to put the limiting value of $\frac{h}{p}$ given directly by the last equation into a different form. In place of the sum we write the difference of two other sums, the first taken from $s=1$ to $s=\infty$ and the second to $s=q$, and then express the first by an integral. Our equation thus becomes
 \[
   \lim\frac{h}{p}=\frac{n}{p}\int_{0}^{1}\frac{1-\varphi^{\alpha}}{1-\varphi}\,d\varphi
   -\frac{n}{p}\sum_{1}^{q}\left(\frac{1}{s}-\frac{1}{s+\alpha}\right)
-  +\left(1-\frac{n}{p}\,\frac{1}{q+\alpha}\right)\varepsilon,
+  +\left(1-\frac{n}{p}\,\frac{1}{q+\alpha}\right)\varepsilon
 \]
-where the integral, which for every rational value of $\alpha$ can be represented by logarithms and circular functions, is a known, much-investigated transcendental function. Setting in particular $p=n$, one obtains $q=1$, $q'=0$, $\varepsilon=1$, and the limiting expression passes into
+where the integral, which can be expressed in terms of logarithms and circular functions for any rational value of $\alpha$, is a familiar and much-studied transcendental function. If in particular we put $p=n$, then $q=1$, $q'=0$, $\varepsilon=1$, and the limiting expression becomes
 \[
   \lim\frac{h}{n}=\int_{0}^{1}\frac{1-\varphi^{\alpha}}{1-\varphi}\,d\varphi.
 \]
 
-\DWPage{II}{104}With the aid of the table of this transcendental function given by \scn{Gauss} in the memoir \emph{Disquisitiones generales circa seriem infinitam}\ldots\footnote{Gauss' Works, Vol.~III, p.~161.\hfill K.}, one can easily determine the value of $\alpha$ corresponding to a given value of the integral, and one finds, for example, that if for half the number of divisors $1,2,\ldots,n$ the ratio of the remainder to the divisor is to lie below $\alpha$, then $\alpha=0.384686\ldots$ must hold.
-\DWRule
+\leavevmode \DWPage{II}{104}The table of this transcendental function in \scn{Gauss}'s paper \emph{Disquisitiones generales circa seriem infinitam}\ldots{} [General investigations of an infinite series]\footnote{Gauss' Werke, vol.~III, p.~161.\Sig{K.}} makes it easy to determine the value of $\alpha$ that corresponds to a given value of the integral. We find, for example, that if the ratio of the remainder to the divisor is to be less than $\alpha$ for half the divisors $1,2,\ldots,n$, we must have $\alpha=0.384686\ldots$. \DWRule

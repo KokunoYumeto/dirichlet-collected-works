@@ -1,59 +1,59 @@
 \par\Needspace{25\baselineskip}%
-\DWItemTitle{26_abel}{XXVI}{303}{Proof of a Theorem of Abel.}{By G.~Lejeune Dirichlet.\\ Liouville, Journal de Mathématiques pures et appliquées, Series~II, Vol.~VII, 1863, pp.~253--255.}{Proof of a Theorem of Abel}
+\DWItemTitle{26_abel}{XXVI}{303}{Proof of a theorem of Abel.}{By G.~Lejeune Dirichlet.\\ Liouville, Journal de Mathématiques pures et appliquées, series~II, vol.~VII, 1862\Sic{32}, pp.~253--255.}{Proof of a theorem of Abel}
 
 \begin{center}
-\DWPage{II}{305}{\small [Note by M.~\scn{Lejeune Dirichlet} communicated by M.~\scn{Liouville}.]\par}
+\DWPage{II}{305}{\small [Note by Mr.~\scn{Lejeune Dirichlet}, communicated by Mr.~\scn{Liouville}.]\par}
 \end{center}
 \DWRule[0.18\linewidth]
 
-The point is to prove that if the series
+We are to prove that if the series
 \[
   a_0 + a_1 + a_2 + \cdots + a_n + \cdots
 \]
-is convergent and has sum $A$, then the sum of the series
+converges and has sum $A$, the sum of the series
 \[
   a_0 + a_1\varrho + a_2\varrho^2 + \cdots + a_n\varrho^n + \cdots,
 \]
-which will be convergent \emph{a fortiori} on taking the variable $\varrho$ positive and less than unity, will tend to the limit $A$ when $\varrho$ is made to tend indefinitely to unity. Conversing one day with my excellent and much-lamented friend \scn{Lejeune Dirichlet}, I told him that I found it rather difficult to set out (and even to understand) the proof which \scn{Abel} gave of this important theorem; \scn{Dirichlet} immediately set about writing before my eyes, with the sole aim of coming to my aid, the following Note, which has been of great help to me and which the public will be grateful to me for publishing. The method of proof found there admits numerous applications and has often been useful to me in my lectures at the Collège de France.
+which will converge à fortiori when we take the variable $\varrho$ to be positive and less than one, will tend to the limit $A$ as we let $\varrho$ tend indefinitely to one. Chatting one day with my excellent friend \scn{Lejeune Dirichlet}, whom we miss so much, I told him that I found the proof \scn{Abel} gave of this important theorem rather hard to explain (and even to understand). \scn{Dirichlet} began writing the Note below then and there, before my eyes, for no other reason than to help me. It was a great help to me, and readers will thank me for making it public. The way of proving the theorem that it presents has many applications and has often been useful to me in my lectures at the Collège de France.
 
-I transcribe \scn{Dirichlet}'s Note textually, without adding anything to it and, of course, without changing anything in it.
+I transcribe \scn{Dirichlet}'s Note word for word, adding nothing, and of course changing nothing.
 
-``It follows from the assumed convergence of the series
+``Since the series
 \[
-  A = a_0 + a_1 + a_2 + \cdots + a_n + \text{etc.},
+  A = a_0 + a_1 + a_2 + \cdots + a_n + \text{etc.}
 \]
-that the sum
+is assumed to converge, the sum
 \[
   s_n = a_0 + a_1 + \cdots + a_n
 \]
-always remains numerically less than a certain constant $k$ and converges to the limit $A$ when $n$ increases indefinitely. Now let us consider the series
+is always less than a certain constant $k$ in absolute value and tends to the limit $A$ as $n$ increases indefinitely. Now consider the series
 \[
   S = a_0 + a_1\varrho + a_2\varrho^2 + \cdots + a_n\varrho^n + \text{etc.},
 \]
-the quantity $\varrho$ being supposed positive and less than unity; replacing \DWPage{II}{306}$a_0, a_1, a_2$, etc.\ in it by $s_0, s_1 - s_0, s_2 - s_1$, etc., it will take the form
+with $\varrho$ assumed positive and less than one. If we replace \DWPage{II}{306}$a_0, a_1, a_2$, and so on, by $s_0, s_1 - s_0, s_2 - s_1$, and so on, it takes the form
 \[
-  S = s_0 + (s_1 - s_0)\varrho + (s_2 - s_1)\varrho^2 + \cdots + (s_n - s_{n-1})\varrho^n + \text{etc.}
+  S = s_0 + (s_1 - s_0)\varrho + (s_2 - s_1)\varrho^2 + \cdots + (s_n - s_{n-1})\varrho^n + \text{etc.},
 \]
-and then this one, by ordering otherwise,
+and then, on rearranging, this one:
 \[
-  S = (1 - \varrho)(s_0 + s_1\varrho + s_2\varrho^2 + \cdots + s_n\varrho^n + \cdots),
+  S = (1 - \varrho)(s_0 + s_1\varrho + s_2\varrho^2 + \cdots + s_n\varrho^n + \cdots).
 \]
-a transposition which suffers no difficulty, since it reduces to adding to the sum of the first $n+1$ terms the term $-s_n\varrho^{n+1}$, which vanishes for $n = \infty$.
+There is no difficulty with this rearrangement, since all it comes down to is adding to the sum of the first $n+1$ terms the term $-s_n\varrho^{n+1}$, which vanishes for $n = \infty$.''
 
-``Let us now see toward what limit $S$ converges when the positive variable $\varepsilon = 1 - \varrho$ becomes infinitely small. For this purpose let us decompose $S$ into two parts, one comprising the first $n$ terms and the other all the following terms, and let us make $n$ increase as $\varepsilon$ decreases, but slowly enough for the limit of $n\varepsilon$ to be zero. The first part
+``Let us now see what limit $S$ converges to when the positive variable $\varepsilon = 1 - \varrho$ becomes infinitely small. To do so, split $S$ into two parts, one comprising the first $n$ terms and the other all the following terms, and let $n$ increase as $\varepsilon$ decreases, but slowly enough that the limit of $n\varepsilon$ is zero. The first part
 \[
-  (1 - \varrho)(s_0 + s_1\varrho + \cdots + s_{n-1}\varrho^{n-1}),
+  (1 - \varrho)(s_0 + s_1\varrho + \cdots + s_{n-1}\varrho^{n-1})
 \]
-being numerically smaller than $n\varepsilon k$, converges to zero. As for the second
+is less than $n\varepsilon k$ in absolute value and converges to zero. As for the second,
 \[
-  (1 - \varrho)(s_n\varrho^n + s_{n+1}\varrho^{n+1} + \cdots)
+  (1 - \varrho)(s_n\varrho^n + s_{n+1}\varrho^{n+1} + \cdots),
 \]
-one can give it the form
+we can put it in the form
 \[
   P(1 - \varrho)(\varrho^n + \varrho^{n+1} + \cdots) = P\varrho^n = P(1 - \varepsilon)^n,
 \]
-$P$ denoting a value lying between the greatest and the smallest of the quantities $s_n, s_{n+1}, \ldots$. Now since the latter all converge to the limit $A$, it will be the same for $P$; and as, on the other hand, the factor $(1 - \varepsilon)^n$, by virtue of the hypothesis made above, evidently converges to unity, it is proved that the limit of $S$, when the positive variable $\varrho < 1$ approaches unity indefinitely, is the very sum $A$ of the series considered in the first place.''
+where $P$ denotes a value between the largest and the smallest of the quantities $s_n, s_{n+1}, \ldots$. Now since these all converge to the limit $A$, so does $P$. On the other hand, by the assumption made above, the factor $(1 - \varepsilon)^n$ obviously converges to one. This proves that the limit of $S$, as the positive variable $\varrho < 1$ approaches one indefinitely, is the very sum $A$ of the series we considered at the outset.''
 
-I do not think that anyone can henceforth think of asking for further explanations.
+I do not think that anyone can dream of asking for further explanations now.
 
 \DWRule
