@@ -1,0 +1,340 @@
+number	original	English	page of the print	works in English, remarks
+1	Nachlass	papers	Front, V	[1]
+2	veniam docendi	permission to teach	Front, VII	[2]
+3	équations indéterminées	indeterminate equations	I, 3	[3]
+4	fonctions entières	polynomial functions	I, 3	[4]
+5	nombre déterminé	fixed number	I, 4	[5]
+6	parties rationnelles	rational parts	I, 4	[6]
+7	premiers entre eux	relatively prime	I, 4	[7]
+8	facteur trinome	trinomial factor	I, 8	[4]
+9	addition au mémoire précédent	addition to the preceding memoir	I, 13	[8]
+10	fonctions entières	polynomial functions	II, 23	[4]
+11	nombre déterminé	fixed number	II, 24	[5]
+12	congruences	congruences	II, 25	[7]
+13	parties rationnelles	rational parts	II, 25	[6]
+14	premiers entre eux	relatively prime	II, 25	[7]
+15	facteur trinôme	trinomial factor	II, 34	[4]
+16	addition au mémoire précédent	addition to the preceding memoir	II, 38	[8]
+17	divisores primi	prime divisors	III, 47	[7]
+18	formis linearibus	linear forms	III, 47	[3]
+19	formularum graduum superiorum	formulae of higher degrees	III, 47	[9]
+20	veniam docendi	permission to teach	III, 47	[2]
+21	residuis quadraticis	quadratic residues	III, 49	[10]
+22	divisores primi	prime divisors	III, 50	[7]
+23	non-residuum quadraticum	quadratic non-residue	III, 52	[10]
+24	analysi Diophantaeae	Diophantine analysis	III, 53	[5]
+25	quadrinomium	quadrinomial	III, 55	[11]
+26	divisionis circuli	division of the circle	III, 57	[12]
+27	functiones rationales integrae	rational integral functions	III, 57	[4]; Here polynomials.
+28	functio par / functio impar	even function / odd function	III, 57	[13]; Here polynomials with exponents all even or all odd, respectively.
+29	analyse indéterminée	indeterminate analysis	IV, 65	[5]
+30	diviseurs premiers	prime divisors	IV, 65	[7]
+31	non-résidu biquadratique	biquadratic non-residue	IV, 66	[14]
+32	résidu biquadratique	biquadratic residue	IV, 66	[14]
+33	résidu quadratique	quadratic residue	IV, 66	[10]
+34	loi de réciprocité	law of reciprocity	IV, 67	[15]
+35	signe	sign	IV, 67	[16]; The Legendre symbol.
+36	facteurs simples	prime factors	IV, 68	[7]
+37	plus grand diviseur commun	greatest common divisor	IV, 70	[7]
+38	facteur simple	prime factor	IV, 75	[7]
+39	diviseur quadratique	quadratic divisor	IV, 78	[17]; A quadratic form representing divisors of the given form.
+40	proposition subsidiaire	subsidiary proposition	IV, 85	[18]
+41	premiers entre eux, comparés deux à deux	pairwise relatively prime	IV, 86	[7]
+42	impairement pair	even with an odd half	IV, 87	[19]; The number is an odd multiple of 2.
+43	facteur binôme	binomial factor	IV, 88	[4]
+44	prise au hasard / les signes sont à volonté	chosen arbitrarily / may choose either sign	IV, 89	[20]
+45	indéterminées	indeterminates	IV, 94	[4]
+46	démonstrations nouvelles de quelques théorèmes relatifs aux nombres	new proofs of some theorems in number theory	V, 99	[21]
+47	congruence	congruence	V, 101	[7]
+48	nombres correspondants (numeri socii)	corresponding numbers (numeri socii)	V, 101	[21]; Dirichlet generalizes pairing by a product congruent to a fixed nonzero residue.
+49	reste	remainder	V, 101	[7]
+50	résidu quadratique par rapport à / de	quadratic residue modulo	V, 102	[10]
+51	double signe	double sign	V, 103	[22]
+52	premier membre	left-hand side	V, 103	[7]
+53	signe supérieur ou inférieur	upper or lower sign	V, 103	[20]
+54	analyse indéterminée	indeterminate analysis	VI, 105	[5]
+55	corollaires	corollaries	VI, 107	[21]
+56	nombre premier impair	odd prime	VI, 107	[21]
+57	résidu quadratique de	quadratic residue modulo	VI, 108	[10]; The modulus here is the rational prime p.
+58	signe convenable	appropriate sign	VI, 108	[20]
+59	intégrales définies	definite integrals	VII, 111	[23]
+60	intégrales doubles	double integrals	VII, 111	[24]
+61	partie réelle	real part	VII, 111	[25]
+62	deux membres	both sides	VII, 113	[23]
+63	J’accentue maintenant les lettres	I now put primes on the letters	VII, 114	[26]
+64	séries de sinus et de cosinus	series of sines and cosines	VIII, 119	[27]
+65	terme général	general term	VIII, 120	[28]
+66	valeur numérique	absolute value	VIII, 122	[29]
+67	abstraction faite du signe	in absolute value	VIII, 125	[29]
+68	solution de continuité	discontinuity	VIII, 128	[30]
+69	infiniment petit	infinitely small	VIII, 130	[30]
+70	valeurs extrêmes	endpoints	VIII, 131	[31]
+71	ganz gesetzlos	follow no law at all	IX, 135	[27]; An arbitrary function.
+72	stetige oder continuirliche Function	continuous or uninterrupted function	IX, 135	[30]
+73	Abscissenachse	abscissa axis	IX, 136	[29]
+74	Flächenraum	area	IX, 136	[23]
+75	Grenzwerth	limiting value	IX, 136	[32]
+76	Infinitesimalrechnung	infinitesimal calculus	IX, 136	[23]
+77	Uebergang vom Endlichen zum Unendlichen	passage from the finite to the infinite	IX, 139	[32]
+78	nie zunimmt	never increases	IX, 149	[30]; Non-increasing, allowing constant intervals.
+79	einwerthig	has just one value	IX, 159	[30]; A single-valued function. The prose specifies one value for each x.
+80	Unterbrechung der Stetigkeit	discontinuity	IX, 159	[30]
+81	équation aux différences partielles	partial differential equation	X, 164	[33]
+82	état initial	initial state	X, 164	[34]
+83	rayonnement latéral	lateral radiation	X, 164	[33]
+84	constantes arbitraires	arbitrary constants	X, 166	[35]
+85	intégrales complètes	complete solutions	X, 166	[35]
+86	variable auxiliaire	auxiliary variable	X, 167	[34]
+87	différentielles secondes	second derivatives	X, 170	[35]
+88	Intégrant ensuite deux fois par parties	Then integrate … by parts twice	X, 170	[23]
+89	loi de réciprocité	law of reciprocity	XI, 173	[15]
+90	analyse indéterminée	indeterminate analysis	XI, 175	[5]
+91	nombre entier complexe	complex integer	XI, 176	[36]; A Gaussian integer.
+92	nombre premier réel	real prime	XI, 176	[36]; A rational prime.
+93	nombre premier complexe	complex prime	XI, 177	[36]; A Gaussian prime.
+94	résidu quadratique de	quadratic residue of	XI, 178	[15]; The passage describes two Gaussian integers as residues of one another.
+95	module	modulus	XI, 179	[7]
+96	nombre premier de première espèce	prime of the first kind	XI, 179	[36]; A rational prime of the form 4n+3, up to unit factors.
+97	non-résidu	non-residue	XI, 180	[15]
+98	nombres premiers de seconde espèce	primes of the second kind	XI, 182	[36]; Gaussian primes arising from rational primes expressible as a sum of two squares, including the prime above 2.
+99	facteurs simples	prime factors	XI, 185	[36]
+100	14ièmes puissances	14th powers	XII, 189	[37]
+101	premiers entre eux	relatively prime	XII, 191	[7]
+102	pris deux à deux	taken in pairs	XII, 193	[7]
+103	Formen des ersten und des zweiten Grades	forms of the first and second degrees	XIII, 197	[9]
+104	dreigliedrigen Form	trinomial form	XIII, 198	[17]
+105	einfachen Divisoren	prime divisors	XIII, 198	[7]
+106	Linearform	linear form	XIII, 198	[3]
+107	quadratischen Divisoren	quadratic divisors	XIII, 199	[17]; Quadratic forms representing divisors of another form.
+108	reducirten quadratischen Formen	reduced quadratic forms	XIII, 199	[38]
+109	quadratischer Rest oder Nichtrest	quadratic residue or non-residue	XIII, 202	[39]
+110	Reciprocitätsgesetz	law of reciprocity	XIII, 202	[39]
+111	biquadratischer Rest oder Nichtrest	biquadratic residue or non-residue	XIII, 207	[40]
+112	biquadratische Nichtreciprocität	biquadratic non-reciprocity	XIII, 208	[41]; Dirichlet’s term here for opposite statuses.
+113	biquadratische Reciprocität	biquadratic reciprocity	XIII, 208	[41]; Here the two biquadratic residue statuses of the primes relative to one another agree.
+114	Klasse	class	XIII, 208	[38]; In this passage the two classes distinguish the biquadratic relationships with the fixed prime.
+115	conjugirte Divisoren	conjugate divisors	XIII, 210	[42]; The term denotes the particular pairing of quadratic divisors defined on this page.
+116	sich selbst conjugirte Divisor	self-conjugate divisor	XIII, 216	[42]; The divisor is fixed by the pairing defined on p. 210.
+117	unbestimmte Gleichungen	indeterminate equations	XIV, 219	[38]
+118	Kettenbruch	continued fraction	XIV, 221	[43]
+119	Rationalzahlen	rational values	XIV, 221	[38]
+120	Auflösung / Lösbarkeit	solution / solvability	XIV, 222	[38]; Auflösung also appears as solving where it denotes the procedure.
+121	Fermat’schen Gleichung	Fermat’s equation	XIV, 222	[44]; Usually called Pell’s equation in current literature.
+122	grössten gemeinschaftlichen Theiler	greatest common divisors	XIV, 223	[45]
+123	relative Primzahlen	relatively prime	XIV, 223	[45]
+124	Ausschliessungsmethode	method of exclusion	XIV, 224	[46]
+125	Doppelgleichung	double equation	XIV, 226	[47]; A pair of equations written together with the two signs $\pm$.
+126	bestimmter Integrale	definite integrals	XV, 239	[48]
+127	Kreistheilung	division of the circle	XV, 239	[49]; Gauss’s geometrical division problem. Compare cyclotomy on p. 507.
+128	reinen quadratischen Gleichung	pure quadratic equation	XV, 239	[50]; A quadratic equation lacking the term of first degree.
+129	zweigliedrigen Gleichungen	binomial equations	XV, 239	[49]
+130	Product von Sinus	product of sines	XV, 240	[51]
+131	unaufhörlichem Wachsen	increases without bound	XV, 241	[52]
+132	Summationsformel	summation formula	XV, 245	[47]
+133	quadratischer Rest oder Nichtrest	quadratic residue or non-residue	XV, 253	[39]
+134	Reciprocitätsgesetz	law of reciprocity	XV, 256	[39]
+135	arcs équidifférents	arcs in arithmetic progression	XVI, 259	[51]
+136	Extrait	Extract	XVI, 259	[53]
+137	signe supérieur	upper sign	XVI, 259	[49]
+138	sommation des séries finies ou infinies	summation of finite or infinite series	XVI, 259	[47]
+139	croissante / décroissante	increasing / decreasing	XVI, 261	[48]
+140	logarithmes népériens	natural logarithms	XVI, 268	[54]
+141	intégrales Eulériennes de première et de seconde espèce	Eulerian integrals of the first and second kinds	XVII, 273	[55]; The beta and gamma integrals, respectively.
+142	transcendantes	transcendental functions	XVII, 273	[55]
+143	développements infinis	infinite expansions	XVII, 274	[56]
+144	quantité assignable	assignable quantity	XVII, 277	[52]
+145	singulières	singular	XVII, 277	[57]; Cauchy’s historical terminology in the discussion of the second integral in (15).
+146	différentiée logarithmiquement	differentiate logarithmically	XVII, 278	[58]
+147	Methode der kleinsten Quadrate	method of least squares	XVIII, 279	[59]
+148	arithmetischen Mittel	arithmetic mean	XVIII, 281	[59]
+149	Bedingungsgleichungen	equations of condition	XVIII, 281	[59]
+150	Factorensysteme	systems of factors	XVIII, 281	[60]
+151	Fehlergrenzen	error bounds	XVIII, 281	[59]
+152	Beobachtungsfehler	errors of observation	XVIII, 282	[59]
+153	terme général	general term	XIX, 283	[47]
+154	expression rationnelle et entière	rational integral expression	XIX, 285	[61]; A polynomial in the indicated quantities.
+155	équation aux différences partielles	partial differential equation	XIX, 286	[58]
+156	coefficient différentiel	derivative	XIX, 288	[58]
+157	intégration aux différences finies	finite-difference integration	XIX, 289	[62]
+158	valeur numérique	absolute value	XIX, 290	[52]
+159	coordonnées rectangulaires	rectangular coordinates	XIX, 296	[63]
+160	coordonnées polaires sphériques	spherical polar coordinates	XIX, 301	[63]
+161	petit cercle	small circle	XIX, 301	[64]
+162	cercle infiniment petit	infinitely small circle	XIX, 302	[64]
+163	quatre droits	four right angles	XIX, 303	[64]
+164	Differenz der Progression	common difference of the progression	XX, 309	[47]
+165	höhere Arithmetik	higher arithmetic	XX, 309	[65]
+166	Linearformen der einfachen Divisoren	linear forms of the prime divisors	XX, 309	[66]; The arithmetic progressions containing primes represented by the respective quadratic forms.
+167	Index	index	XX, 310	[67]
+168	primitive Wurzel	primitive root	XX, 310	[67]
+169	Summe der reciproken Primzahlen	sum of the reciprocals of the primes	XX, 312	[68]
+170	gemeinschaftlichen Factor	common factor	XXI, 315	[45]
+171	unbegrenzte arithmetische Reihe	infinite arithmetic progression	XXI, 315	[68]
+172	primitive Wurzel	primitive root	XXI, 316	[67]
+173	Index	index	XXI, 317	[67]
+174	Nichtquadratrest	quadratic non-residue	XXI, 317	[39]
+175	Quadratrest	quadratic residue	XXI, 317	[39]
+176	unendlich kleines	infinitely small	XXI, 321	[52]
+177	Kreistheilung	division of the circle	XXI, 325	[49]
+178	Potenzreste	power residues	XXI, 333	[42]
+179	System der Indices	system of indices	XXI, 335	[67]
+180	positiven oder negativen Determinante	positive or negative determinant	XXI, 342	[38]; For the Gaussian form $ax^2 + 2bxy + cy^2$ the determinant is $b^2 - ac$, one quarter of the modern discriminant.
+181	équations binômes	binomial equations	XXII, 345	[49]
+182	fonctions circulaires	trigonometric functions	XXII, 345	[49]
+183	fraction continue périodique	periodic continued fraction	XXII, 345	[43]
+184	extrêmes	extremal terms	XXII, 348	[47]; Here the outermost terms in the polynomial, of highest and lowest degree.
+185	fonction entière	polynomial	XXII, 350	[61]
+186	asymptotische Gesetz	asymptotic law	XXIII, 353	[69]; Here introduced by the ratio of the two functions tending to unity.
+187	Anzahl der Divisoren	number of divisors	XXIII, 354	[69]
+188	mittleren Werth	mean value	XXIII, 354	[69]
+189	echter Bruch	proper fraction	XXIII, 355	[47]
+190	loi de réciprocité	law of reciprocity	XXIV, 359	[39]
+191	Analyse infinitésimale	infinitesimal analysis	XXIV, 360	[70]
+192	Arithmétique transcendante	transcendental arithmetic	XXIV, 360	[70]; Historical term for higher arithmetic, the theory of numbers.
+193	équivalence impropre	improper equivalence	XXIV, 361	[38]
+194	équivalence propre	proper equivalence	XXIV, 361	[38]
+195	coefficient moyen	middle coefficient	XXIV, 365	[38]
+196	forme ambiguë	ambiguous form	XXIV, 365	[38]
+197	genres	genera	XXIV, 367	[38]
+198	expression-limite	limiting expression	XXIV, 372	[69]
+199	ellipsoïdes homogènes	homogeneous ellipsoids	XXV, 377	[71]
+200	étendue des intégrations	range of integration	XXV, 377	[72]
+201	quadratures	quadratures	XXV, 377	[72]
+202	composante de l’attraction	component of attraction	XXV, 378	[71]
+203	moments d’inertie	moments of inertia	XXV, 380	[72]
+204	points correspondants	corresponding points	XXV, 380	[71]
+205	Bestimmung vielfacher Integrale	evaluating multiple integrals	XXVI, 381	[72]
+206	discontinuirliche Functionen	discontinuous functions	XXVI, 383	[73]
+207	discontinuirlichen Factor	discontinuous factor	XXVI, 384	[73]; The factor used on p. 384 is unity in the interior of the ellipsoid and zero outside.
+208	halben Hauptaxen	principal semiaxes	XXVI, 384	[71]
+209	Dichtigkeit	density	XXVI, 385	[63]
+210	rationale ganze Function	polynomial	XXVI, 385	[61]
+211	Differentialquotienten	derivative	XXVI, 386	[58]
+212	körperlichen Inhaltes / Schwerpunktes / Trägheitsmomentes	volume / centre of gravity / moment of inertia	XXVI, 389	[72]
+213	Quadraturen	quadratures	XXVI, 389	[72]
+214	numerischen oder absoluten Werth	numerical or absolute value	XXVII, 395	[52]
+215	völlig bestimmten	completely determinate	XXVII, 395	[48]
+216	Integrale der ersten Gattung / der zweiten	integrals of the first kind / of the second	XXVII, 398	[55]; Euler’s beta and gamma integrals, respectively.
+217	vieldeutig	multivalued	XXVII, 398	[54]
+218	ächter Bruch	proper fraction	XXVII, 403	[47]
+219	partiellen Differentialquotienten	partial derivative	XXVII, 404	[58]
+220	Elementarwirkung	action between elements	XXVII, 409	[74]
+221	Hülfsintegralen	auxiliary integrals	XXVII, 409	[74]
+222	conjugirten Durchmessern	conjugate diameters	XXVII, 410	[75]
+223	schiefwinkliger Coordinaten	oblique coordinates	XXVII, 410	[75]
+224	analyse infinitésimale	infinitesimal analysis	XXVIII, 413	[76]
+225	formes quadratiques	quadratic forms	XXVIII, 413	[77]
+226	formes du second degré	quadratic forms (forms of the second degree)	XXVIII, 414	[77]
+227	progression arithmétique indéfinie	infinite arithmetic progression	XXVIII, 413	[78]
+228	résidu quadratique	quadratic residue	XXVIII, 421	[79]
+229	non-résidu quadratique	quadratic non-residue	XXVIII, 422	[79]
+230	ordre proprement primitif; ordre improprement primitif	properly primitive order; improperly primitive order	XXVIII, 423	[77]
+231	diviseurs quadratiques	quadratic divisors	XXVIII, 424	[80]
+232	équivalence propre; impropre	proper equivalence; improper equivalence	XXVIII, 424	[77]
+233	système complet des formes différentes	complete system of distinct forms	XXVIII, 424	[77]
+234	caractère particulier; caractère complet	particular character; complete character	XXVIII, 425	[77]
+235	genres	genera	XXVIII, 428	[77]
+236	diviseurs premiers inégaux	distinct prime divisors	XXVIII, 430	[81]
+237	facteurs simples inégaux	distinct prime factors	XXVIII, 431	[81]
+238	formes contiguës	adjacent forms	XXVIII, 433	[77]; Successive reduced forms in the period of a class.
+239	groupes partiels	parts	XXVIII, 434	[82]
+240	groupe partiel	part of the group	XXVIII, 435	[82]
+241	impairement paire	oddly even	XXVIII, 437	[77]; Even with odd half.
+242	facteur général; terme général	general factor; general term	XXVIII, 446	[83]
+243	somme partielle	partial sum	XXVIII, 450	[83]; Here the sum over one system of simultaneous residue classes.
+244	secteur hyperbolique	hyperbolic sector	XXVIII, 454	[84]
+245	ordre improprement primitif	improperly primitive order	XXVIII, 456	[77]
+246	genre	genus	XXVIII, 458	[77]
+247	ordre proprement primitif	properly primitive order	XXVIII, 458	[77]
+248	caractère complet	complete character	XXVIII, 459	[77]
+249	progression arithmétique	arithmetic progression	XXVIII, 460	[78]
+250	formes de première et de seconde espèce	forms of the first and second kinds	XXVIII, 462	[77]; Dirichlet’s names for the properly and improperly primitive forms of XXVIII.
+251	diviseurs simples	prime divisors	XXVIII, 463	[81]
+252	coefficients moyens	middle coefficients	XXVIII, 467	[77]
+253	séries de première espèce	series of the first kind	XXVIII, 467	[83]; Absolutely convergent series, in Dirichlet’s classification.
+254	fractions rationnelles	rational fractions	XXVIII, 473	[84]
+255	résidus et les non-résidus quadratiques	quadratic residues and non-residues	XXVIII, 478	[79]
+256	équation binôme	binomial equation	XXVIII, 494	[85]
+257	racines non-primitives	non-primitive roots	XXVIII, 494	[85]
+258	regelmässig (determinans regularis)	regular determinant	XXIX, 499	[77]
+259	entgegengesetzte Formen	opposite forms	XXIX, 500	[77]
+260	Hauptform	principal form	XXIX, 500	[77]
+261	Zusammensetzung der Formen	composition of forms	XXIX, 500	[77]
+262	stetig veränderlicher Grössen	continuously varying quantities	XXX, 505	[84]
+263	biquadratischen Reste	biquadratic residues	XXX, 507	[86]
+264	Kreistheilung	cyclotomy	XXX, 507	[85]; The theory of the auxiliary equations for the division of the circle.
+265	Theilung der Lemniscate	division of the lemniscate	XXX, 508	[87]
+266	complexe ganze Zahl	complex integer	XXXI, 512	[86]; Gaussian integer in modern terminology.
+267	incongruenter Zahlen	incongruent numbers	XXXI, 512	[88]
+268	zusammengehörig	associated	XXXI, 512	[86]; Related by multiplication by a unit.
+269	Potenzreste	power residues	XXXI, 514	[89]
+270	primär	primary	XXXI, 514	[86]; In XXXI, the odd associate congruent to 1 modulo 2+2i.
+271	zum Exponenten gehören	belongs to the exponent	XXXI, 514	[90]; The exponent is the multiplicative order modulo the specified modulus.
+272	primitive Wurzel	primitive root	XXXI, 515	[90]
+273	zweigliedrige Primzahl	binomial prime	XXXI, 515	[86]; Binomial primes have both components nonzero.
+274	eingliedrige Primzahl	monomial prime	XXXI, 516	[86]; Monomial primes have one component zero.
+275	Indices / System der Indices	indices / system of indices	XXXI, 523	[90]
+276	Partialreihe	partial series	XXXI, 526	[78]; A subseries over a fixed residue class.
+277	Neper’sche Logarithmen	Neper’s logarithms	XXXI, 528	[91]; Natural logarithms in this context.
+278	Anzahl der Classen	number of classes	XXXI, 531	[92]
+279	formes quadratiques	quadratic forms	XXXII, 535	[77]
+280	cas-limite	limiting case	XXXII, 536	[84]
+281	suites infinies doubles	infinite double series	XXXII, 536	[83]
+282	fonction elliptique complète de première espèce	complete elliptic function of the first kind	XXXII, 538	[93]; The historical terminology refers to the complete elliptic integral of the first kind.
+283	associés	associated	XXXII, 539	[86]
+284	conjugués	conjugates	XXXII, 540	[86]
+285	monôme / binôme	monomial / binomial	XXXII, 539	[94]; Dirichlet’s terms for a complex number with one component zero or both components nonzero, respectively.
+286	nombre complexe	complex number	XXXII, 539	[87]
+287	norme	norm	XXXII, 539	[86]; For $a + bi$, the norm is $a^2 + b^2$.
+288	entier complexe	complex integer	XXXII, 540	[86]; Gaussian integer in modern terminology.
+289	plus grand diviseur commun	greatest common divisor	XXXII, 541	[86]
+290	facteurs simples	prime factors	XXXII, 542	[86]
+291	nombre premier absolu	prime in the absolute sense	XXXII, 542	[86]; The prime element property for divisibility of a product.
+292	impair / semi-pair / pair	odd / semi-even / even	XXXII, 545	[86]; The three cases are determined by the exponent of 1+i dividing the Gaussian integer, zero, one, or at least two.
+293	nombre primaire	primary number	XXXII, 545	[86]; The convention in XXXII chooses the associate with real component congruent to 1 modulo 4 and even imaginary component, for odd integers.
+294	système de résidus	system of residues	XXXII, 546	[81]
+295	résidu ou non-résidu quadratique	quadratic residue or non-residue	XXXII, 550	[86]
+296	loi de réciprocité	law of reciprocity	XXXII, 557	[86]
+297	déterminant	determinant	XXXII, 565	[77]; Dirichlet’s determinant of $ax^2 + 2bxy + cy^2$ is $b^2 - ac$.
+298	forme quadratique binaire	binary quadratic form	XXXII, 565	[92]
+299	contenue sous	contained in	XXXII, 566	[77]
+300	substitution propre / impropre	proper / improper substitution	XXXII, 567	[77]
+301	équivalence propre / impropre	proper / improper equivalence	XXXII, 568	[77]
+302	première, seconde, troisième espèce	first, second, third kind	XXXII, 569	[92]; The kinds are distinguished by the greatest common divisor of a, 2b and c, with that of a, b and c taken to be 1.
+303	substitution composée	composite substitution	XXXII, 569	[81]
+304	représenté par la forme donnée	represented by the given form	XXXII, 575	[92]
+305	appartient à la valeur	belongs to the value	XXXII, 576	[92]; Here a representation is attached to a root of a determinant congruence.
+306	groupe fondamental	fundamental group	XXXII, 584	[92]; The fundamental group is a group of solutions of the associated indeterminate equation.
+307	solutions fondamentales	fundamental solution	XXXII, 585	[92]
+308	formes quadratiques qui appartiennent à la première espèce	quadratic forms of the first kind	XXXII, 589	[92]
+309	norme	norm	XXXII, 589	[86]
+310	groupe de représentations	group of representations	XXXII, 590	[92]
+311	système de résidus	system of residues	XXXII, 592	[81]
+312	forme réduite	reduced form	XXXII, 594	[92]
+313	système complet de formes non-équivalentes	complete system of inequivalent forms	XXXII, 596	[92]
+314	diviseurs simples / facteurs simples	prime divisors / prime factors	XXXII, 598	[86]
+315	nombres associés	associated numbers	XXXII, 599	[86]
+316	facteurs simples primaires	primary prime factors	XXXII, 600	[86]
+317	plus grand diviseur commun primaire	primary greatest common divisor	XXXII, 602	[86]; The greatest common divisor is normalized by a specified choice of associate.
+318	suite infinie double	double infinite series	XXXII, 603	[83]
+319	fonction discontinue	discontinuous function	XXXII, 604	[84]
+320	raison commune	common difference	XXXII, 604	[95]
+321	entiers réels / entier complexe	real integers / complex integer	XXXII, 612	[86]; Ordinary integer and Gaussian integer in current terminology.
+322	fonction elliptique de première espèce	elliptic function of the first kind	XXXII, 612	[93]; Elliptic integral of the first kind in modern terminology.
+323	solutions réelles	solutions in real integers	XXXII, 618	[92]
+324	division de la lemniscate	division of the lemniscate	XXXIII, 621	[87]
+325	propriétés perspectives	perspective properties	XXXIII, 621	[96]
+326	section du cercle	division of the circle	XXXIII, 621	[87]
+327	fonctions entières et à coefficients entiers	polynomials with integer coefficients	XXXIII, 623	[94]
+328	homogenen Functionen	homogeneous functions	XXXIV, 627	[97]
+329	rechtwinklige Coordinaten	rectangular coordinates	XXXIV, 629	[75]
+330	Hauptform	principal form	XXXIV, 630	[77]
+331	Fundamental-Auflösung	fundamental solution	XXXIV, 631	[97]
+332	Grundauflösungen	fundamental solutions	XXXIV, 632	[97]
+333	ächte Brüche	proper fractions	XXXV, 636	[98]; Here the fractional part of a real number, in [0,1).
+334	numerischer Werth / Zahlenwerth	absolute value	XXXV, 636	[99]
+335	simultane Ausdrücke	simultaneous expressions	XXXV, 637	[99]
+336	imaginäre Wurzeln	nonreal roots	XXXV, 638	[87]
+337	complexen Einheiten	complex units	XXXVI, 641	[100]
+338	Wurzeln der Einheit	roots of unity	XXXVI, 641	[100]
+339	von einander unabhängigen Auflösungen	independent solutions	XXXVI, 642	[100]; Independence is multiplicative, with integer exponents.

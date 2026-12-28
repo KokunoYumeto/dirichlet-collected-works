@@ -9,7 +9,7 @@ AI models transcribed the French, German and Latin texts from the scans and tran
 | II (1897): Papers I–XXXXI, the letters and the errata to volume I | [PDF](volume-2/Dirichlet_Works_Volume_II_Original_and_English.pdf) (487 pages) | [source](volume-2/tex/) | [2612.05007](https://hexagonmath.org/2612.05007) |
 
 The original stands first and the English after it. The contents lead to both languages, and a page number of the print in the margin opens the same place in the other language.
-An appendix gives a glossary with references and a guide to the notation.
+An appendix gives a glossary with references and a guide to the notation. The glossaries are also here as tables: [volume 1](volume-1/glossary.tsv), [volume 2](volume-2/glossary.tsv).
 
 **Volume II, 23 December 2026.** The first English version was accurate, but often stiff, and everyone in it sounded alike. The running text, the letters and the notes are now unstiffened and revoiced: they were translated again from the German, French and Latin, so that Dirichlet, Gauss, Jacobi, Kummer, Kronecker, Dedekind and Humboldt are heard with their own voices. [Fourteen passages before and after](volume-2/Dirichlet_Works_Volume_II_Before_and_After.pdf) stand side by side with the originals.
 The misprints of the print that we noticed, 43 of them, are marked with a small circle and listed with the reasons. The glossary is new.

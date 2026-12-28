@@ -1,0 +1,261 @@
+number	original	English	page of the print	works in English, remarks	group
+1	höhere Arithmetik	higher arithmetic	91	Smith, Chrystal	Numbers and forms
+2	arithmétique transcendante	transcendental arithmetic	161	Dickson III. Number theory. The first is his and Gauss’s name for it, the second stands in the French papers.	Numbers and forms
+3	Zahlentheorie	theory of numbers	49	Smith, Mathews	Numbers and forms
+4	binäre Form	binary form	26	Smith, Dickson I	Numbers and forms
+5	ternäre Form	ternary form	23	Smith, Dickson II	Numbers and forms
+6	positive Form	positive form	23	Smith, Mathews	Numbers and forms
+7	unbestimmte Form	indefinite form	343	Smith, Mathews	Numbers and forms
+8	forme du second degré	form of the second degree	175		Numbers and forms
+9	Determinante	determinant	23	Smith, Mathews	Numbers and forms
+10	déterminant	determinant	161	Of the form $(a,b,c)$ it is $b^2-ac$.	Numbers and forms
+11	erster Coefficient	first coefficient	148	Smith, Mathews	Numbers and forms
+12	mittlerer Coefficient	middle coefficient	148	Smith, Mathews	Numbers and forms
+13	dritter Coefficient	third coefficient	149	Mathews, Dickson II	Numbers and forms
+14	äussere Coefficienten	outer coefficients	145	Dickson II, Dickson III	Numbers and forms
+15	coefficients extrêmes	outer coefficients	165		Numbers and forms
+16	équivalence propre	properly equivalent	166	Smith, Mathews	Numbers and forms
+17	aequivalentes proprie	properly equivalent	110		Numbers and forms
+18	proprie primitiva	properly primitive	407	Smith, Mathews. In the middle of Kronecker’s German the Latin stays, with our English in brackets.	Numbers and forms
+19	Classe	class	23	Smith, Mathews	Numbers and forms
+20	classe	class	194		Numbers and forms
+21	Anzahl der Classen	number of classes	186	Smith, Mathews	Numbers and forms
+22	Classenanzahl	class number	187	Mathews, Dickson II	Numbers and forms
+23	genus	genus	187	Smith, Mathews	Numbers and forms
+24	genres	genera	194	Smith, Mathews	Numbers and forms
+25	reducirte Form	reduced form	26	Smith, Mathews	Numbers and forms
+26	forme réduite	reduced form	170		Numbers and forms
+27	benachbarte Form	neighboring form	148	Dickson III	Numbers and forms
+28	forme contiguë	neighboring form	168	Two forms that follow one another, the last coefficient of the one being the first of the other.	Numbers and forms
+29	erste Wurzel	first root	146	Smith, Dickson III	Numbers and forms
+30	zweite Wurzel	second root	149	Smith, Mathews	Numbers and forms
+31	gleichnamige Wurzeln	corresponding roots	151	Smith, Mathews	Numbers and forms
+32	ungleichnamige Wurzel	noncorresponding root	148		Numbers and forms
+33	racines correspondantes	corresponding roots	167	Smith, Mathews. First with first and second with second, or first with second.	Numbers and forms
+34	Substitutionscoefficienten	coefficients of the substitution	33	Mathews, Dickson III	Numbers and forms
+35	Kettenbruch	continued fraction	142	Smith, Mathews	Numbers and forms
+36	fraction continue	continued fraction	162		Numbers and forms
+37	normale Kettenbruch-Entwickelung	normal continued fraction expansion	142		Numbers and forms
+38	développement normal	normal continued fraction expansion	162	All its terms are positive integers, the last one greater than 1.	Numbers and forms
+39	rein periodisch	purely periodic	152	Dickson I	Numbers and forms
+40	périodique	purely periodic	172		Numbers and forms
+41	Näherungswerth	convergent	156	Smith, Mathews	Numbers and forms
+42	réduite	convergent	164		Numbers and forms
+43	vollständiger Quotient	complete quotient	142	Smith, Dickson I	Numbers and forms
+44	quotient complet	complete quotient	162		Numbers and forms
+45	echter Bruch	proper fraction	99	Mathews, Dickson I	Numbers and forms
+46	irreductibel	in lowest terms	144	Smith, Mathews	Numbers and forms
+47	irréductible	in lowest terms	164	Of a fraction. Of an equation: irreducible.	Numbers and forms
+48	relative Primzahlen	relatively prime	60	Smith, Mathews	Numbers and forms
+49	premiers entre eux	relatively prime	352		Numbers and forms
+50	Primfactor	prime factor	125	Smith, Mathews	Numbers and forms
+51	facteur premier	prime factor	193		Numbers and forms
+52	Divisor	divisor	52	Smith, Mathews	Numbers and forms
+53	Theiler	divisor	64		Numbers and forms
+54	diviseur	divisor	169		Numbers and forms
+55	kleinstes gemeinschaftliches Vielfache	least common multiple	186	Smith, Mathews	Numbers and forms
+56	plus petit multiple commun	least common multiple	193		Numbers and forms
+57	Rest	remainder	57	Smith, Mathews. Of a division; in the theory of residues: residue.	Numbers and forms
+58	quadratischer Rest	quadratic residue	93	Smith, Mathews	Numbers and forms
+59	Nichtrest	nonresidue	124	Mathews, Dickson I	Numbers and forms
+60	cubischer Rest	cubic residue	241	Smith, Mathews	Numbers and forms
+61	biquadratischer Rest	biquadratic residue	241	Smith, Mathews	Numbers and forms
+62	biquadratischer Charakter	biquadratic character	259	Smith, Dickson III	Numbers and forms
+63	Reciprocitätsgesetz	law of reciprocity	93	Smith, Mathews	Numbers and forms
+64	Fundamentaltheorem	fundamental theorem	123	Smith, Dickson I. The second is Gauss’s name for the same law.	Numbers and forms
+65	Hülfsprimzahl	auxiliary prime	133		Numbers and forms
+66	gleichartig	of the same parity	128	Smith, Dickson I	Numbers and forms
+67	ungleichartig	of opposite parity	136		Numbers and forms
+68	unbestimmte Gleichung	indeterminate equation	156	Smith, Mathews	Numbers and forms
+69	équation indéterminée	indeterminate equation	176		Numbers and forms
+70	unbestimmte Analysis	indeterminate analysis	373	Smith, Dickson I	Numbers and forms
+71	analyse indéterminée	indeterminate analysis	352		Numbers and forms
+72	Fundamentalauflösung	fundamental solution	329	Smith, Mathews	Numbers and forms
+73	Darstellung	representation	82	Smith, Mathews	Numbers and forms
+74	Zerlegung	decomposition	91	Smith, Mathews	Numbers and forms
+75	Zerfällung	decomposition	64		Numbers and forms
+76	décomposition	decomposition	203		Numbers and forms
+77	quadratischer Factor	square factor	186	Smith, Mathews	Numbers and forms
+78	diviseur carré	square divisor	193	Smith, Mathews	Numbers and forms
+79	arithmetische Reihe	arithmetic progression	94	Smith, Dickson I	Numbers and forms
+80	Polygonalzahlen	polygonal numbers	91	Mathews, Dickson I	Numbers and forms
+81	numeri idonei	numeri idonei	194	Euler’s “suitable numbers”. The Latin stays.	Numbers and forms
+82	theoria numerorum complexorum	theory of complex numbers	107	Smith. Numbers $a+bi$ with whole $a$ and $b$.	Numbers and forms
+83	complexe ganze Zahlen	complex integers	241	Smith, Dickson I	Numbers and forms
+84	complexe Einheit	complex unit	254	Smith, Dickson II	Numbers and forms
+85	Fundamentaleinheiten	fundamental units	254	Smith, Dickson II	Numbers and forms
+86	unabhängige Einheiten	independent units	395	Smith	Numbers and forms
+87	Wurzel der Einheit	root of unity	254	Smith, Dickson I	Numbers and forms
+88	Kreistheilung	cyclotomy	223	Mathews, Dickson II. The theory. Where the geometry is meant: division of the circle (p. 235).	Numbers and forms
+89	cyklometrisch	cyclotomic	396	Mathews, Dickson I. Kronecker’s word.	Numbers and forms
+90	ideale Zahlen	ideal numbers	398	Smith, Dickson II	Numbers and forms
+91	Normform	norm form	394		Numbers and forms
+92	zerlegbare Form	decomposable form	400	Dickson II, Dickson III	Numbers and forms
+93	Composition der Formen	composition of forms	405	Smith, Mathews	Numbers and forms
+94	composita	composed	108	Smith, Mathews	Numbers and forms
+95	concordantes	concordant	108	Smith, Dickson II	Numbers and forms
+96	Irregularitäts-Exponent	exponent of irregularity	399	Smith, Mathews	Numbers and forms
+97	derivirte Formen	derived forms	400	Smith, Mathews	Numbers and forms
+98	parallelepipedisch geordnete Punkte	points arranged in parallelepipeds	24	What is called a lattice today.	Points in space
+99	parallelogrammatisches System	parallelogram system	24		Points in space
+100	Elementarparallelepipedon	elementary parallelepiped	24		Points in space
+101	Grundparallelepipedon	fundamental parallelepiped	25	Dickson III	Points in space
+102	Grundparallelogramm	fundamental parallelogram	35	Dickson III	Points in space
+103	System erster Ordnung	system of the first order	34		Points in space
+104	dritter Ordnung	third order	34	Smith, Dickson I. Points on a line, in a plane, in space.	Points in space
+105	Verschiebung	translation	34	Smith, Mathews	Points in space
+106	Verschiebbarkeit	translation property	34	The system falls on itself when it is moved without being turned.	Points in space
+107	dreikantige Ecke	trihedral angle	31	Dickson II, Kellogg	Points in space
+108	Scheitel	vertex	31	Smith, Mathews	Points in space
+109	Kante	edge	42	Smith, Dickson I	Points in space
+110	Seitenflächen	faces	42	Smith, Dickson II	Points in space
+111	Inhalt	area or volume	36	Smith, Mathews	Points in space
+112	successive Minima	successive minima	29		Points in space
+113	Nebenbedingungen	side conditions	26		Points in space
+114	secundäre Bedingungen	secondary conditions	47		Points in space
+115	Gegenpunkt	opposite point	32	Smith	Points in space
+116	mittlerer Werth	mean value	56	Whittaker–Watson, Chrystal	Mean values and series
+117	asymptotischer Ausdruck	asymptotic expression	52	Mathews, Dickson I	Mean values and series
+118	asymptotische Gesetze	asymptotic laws	331	Smith	Mean values and series
+119	summatorisches Glied	summatory term	52	The sum $f(1)+\cdots+f(n)$, called the summatory function today.	Mean values and series
+120	Reihenumformung	transformation of a series	52	Whittaker–Watson, Chrystal	Mean values and series
+121	Transformationsgleichung	transformation formula	55	Dickson III	Mean values and series
+122	Zeiger	index	54	Whittaker–Watson, Chrystal	Mean values and series
+123	Accent	prime	87	Smith, Mathews. The stroke at a letter.	Mean values and series
+124	Partialsummen	partial sums	54	Kellogg, Smith	Mean values and series
+125	Partialreihen	partial series	72		Mean values and series
+126	eckige Klammern	square brackets	52	Smith, Dickson I. $[x]$ is the greatest integer contained in $x$.	Mean values and series
+127	recurrirend	recurrent	60	Mathews, Dickson I	Mean values and series
+128	Facultäten	factorials	83	Whittaker–Watson, Chrystal	Mean values and series
+129	Combinationsanzahl	number of combinations	134	Chrystal, Dickson I	Mean values and series
+130	Versetzungen	permutations	369	Whittaker–Watson, Chrystal	Mean values and series
+131	absoluter Werth	absolute value	48	Whittaker–Watson, Chrystal	Mean values and series
+132	numerischer Werth	absolute value	47		Mean values and series
+133	Stetigkeit	continuity	7	Whittaker–Watson, Chrystal	Analysis
+134	Unterbrechung der Stetigkeit	break in continuity	19		Analysis
+135	unendlich klein	infinitely small	19	Chrystal, Lamb	Analysis
+136	infiniment petit	infinitely small	12		Analysis
+137	Differentialquotient	derivative	19	Whittaker–Watson, Kellogg	Analysis
+138	Derivirte	derivative	73		Analysis
+139	coefficient différentiel	derivative	11		Analysis
+140	dérivée	derivative	14		Analysis
+141	partielle Differentialgleichung	partial differential equation	76	Whittaker–Watson, Chrystal	Analysis
+142	vollständiges Differential	total differential	5	Whittaker, Routh	Analysis
+143	vollständiges Differential	exact differential	269	Lamb, Whittaker. The first of a function that has to vanish, the second of an expression $u\,dx+v\,dy+w\,dz$.	Analysis
+144	theilweise Integration	integration by parts	72	Whittaker–Watson, Kellogg	Analysis
+145	intégration par parties	integration by parts	13		Analysis
+146	particuläres Integral	particular integral	76	Whittaker–Watson, Chrystal	Analysis
+147	Integralgleichungen	first integrals	266	Whittaker–Watson, Kellogg. Not the integral equations of today.	Analysis
+148	Quadratur	quadrature	84	Whittaker–Watson, Chrystal. To carry out an integration.	Analysis
+149	Grenze	limit	53	Whittaker–Watson, Chrystal	Analysis
+150	Grenzwerth	limiting value	75	Whittaker–Watson, Chrystal	Analysis
+151	limite	limit	13	Whittaker–Watson, Chrystal	Analysis
+152	convergiren	converge	73	Whittaker–Watson, Chrystal	Analysis
+153	Convergenz	convergence	74	Whittaker–Watson, Chrystal	Analysis
+154	Transcendente	transcendental function	103	Whittaker–Watson, Chrystal	Analysis
+155	Kreisfunctionen	circular functions	103	Whittaker–Watson, Chrystal	Analysis
+156	elliptisches Integral der ersten Gattung	elliptic integral of the first kind	232	Whittaker–Watson, Kellogg	Analysis
+157	zweiten Gattung	second kind	242	Whittaker–Watson, Chrystal	Analysis
+158	dritten Gattung	third kind	87	Whittaker–Watson, Chrystal	Analysis
+159	elliptische Functionen	elliptic functions	232	Whittaker–Watson, Kellogg	Analysis
+160	Modul	modulus	232	Whittaker–Watson, Chrystal	Analysis
+161	Vervielfältigung	multiplication	235	Whittaker–Watson, Chrystal	Analysis
+162	Theilung	division	235	Whittaker–Watson, Chrystal	Analysis
+163	Transformation	transformation	236	Whittaker–Watson, Chrystal. Of elliptic integrals and functions.	Analysis
+164	Theilung der Lemniscate	division of the lemniscate	235	Dickson II	Analysis
+165	Lemniscatenfunctionen	lemniscatic functions	330		Analysis
+166	umgekehrte Functionen	inverse functions	239	Chrystal, Kellogg	Analysis
+167	einwerthig	single-valued	240	Whittaker–Watson, Chrystal	Analysis
+168	doppelte Periode	double period	235		Analysis
+169	Abel’sche Transcendenten	Abelian integrals	359		Analysis
+170	Abel’sches Theorem	Abel’s theorem	239	Whittaker–Watson, Chrystal	Analysis
+171	Modulargleichung	modular equation	400	Smith, Dickson II	Analysis
+172	complexe Multiplication	complex multiplication	398	Smith, Dickson III	Analysis
+173	Partikularisirung des Moduls	specializing the modulus	402		Analysis
+174	Functional-Determinanten	functional determinants	245	Kellogg	Analysis
+175	Princip des letzten Multiplicators	principle of the last multiplier	245	Whittaker	Analysis
+176	kürzeste Linie	shortest line	244	Thomson–Tait	Analysis
+177	geodätische Linie	geodesic line	244	Smith	Analysis
+178	Variationsrechnung	calculus of variations	245	Lamb, Whittaker	Analysis
+179	Potential	potential	8	Kellogg, Routh	Potential
+180	potentiel	potential	11		Potential
+181	attraction	attraction	11	Kellogg, Routh	Potential
+182	composantes	components	11	Kellogg, Routh	Potential
+183	Dichtigkeit	density	19	Kellogg, Routh	Potential
+184	densité	density	11		Potential
+185	Massenvertheilung	distribution of mass	20	Kellogg, Thomson–Tait	Potential
+186	Massenschicht	layer of mass	69		Potential
+187	Kugelschale	spherical shell	69	Kellogg, Routh	Potential
+188	Kugelfunctionen	spherical harmonics	69	Kellogg, Routh	Potential
+189	Flächenwinkel	dihedral angle	69	Smith, Dickson II	Potential
+190	sphärische Polarcoordinaten	spherical polar coordinates	71	Lamb	Potential
+191	Radiusvector	radius vector	75	Routh, Thomson–Tait	Potential
+192	permanenter Wärmezustand	steady state of temperature	20	Kellogg	Potential
+193	auf sich selbst bezogenes Potential	potential of the fluid mass on itself	287		Potential
+194	discontinuirlicher Factor	discontinuous factor	273	Whittaker–Watson. His own device: a factor that is 1 inside a region and 0 outside.	Potential
+195	materielle Punkte	material points	5	Thomson–Tait	Mechanics and fluids
+196	Wirkung und Gegenwirkung	action and reaction	5	Whittaker	Mechanics and fluids
+197	Bedingungsgleichungen	constraints	5	Lamb, Whittaker	Mechanics and fluids
+198	Bedingungsgleichungen	equations of condition	348	Merriman. The first ties coordinates together, the second is given by an observation.	Mechanics and fluids
+199	lebendige Kraft	vis viva	5	Lamb, Whittaker. Twice the kinetic energy.	Mechanics and fluids
+200	Kräftefunction	force function	334	Kellogg	Mechanics and fluids
+201	Princip der Flächen	principle of areas	285		Mechanics and fluids
+202	Gleichgewichtslage	position of equilibrium	6	Whittaker, Thomson–Tait	Mechanics and fluids
+203	stabil	stable	8	Lamb, Whittaker	Mechanics and fluids
+204	unstabil	unstable	8	Lamb, Whittaker	Mechanics and fluids
+205	kleine Schwingungen	small oscillations	6	Lamb, Whittaker	Mechanics and fluids
+206	isochron	isochronous	218	Lamb, Thomson–Tait	Mechanics and fluids
+207	beschleunigende Kraft	accelerating force	117		Mechanics and fluids
+208	Kräftepaar	couple	118	Lamb, Whittaker	Mechanics and fluids
+209	Schwerpunkt	center of gravity	119	Lamb, Whittaker	Mechanics and fluids
+210	Axe der augenblicklichen Rotation	instantaneous axis of rotation	285	Lamb, Whittaker	Mechanics and fluids
+211	Winkelgeschwindigkeit	angular velocity	243	Lamb, Whittaker	Mechanics and fluids
+212	fortschreitende Bewegung	motion of translation	117	Lamb, Whittaker	Mechanics and fluids
+213	Theilbewegung	component motion	218		Mechanics and fluids
+214	incompressibel	incompressible	115	Lamb, Whittaker	Mechanics and fluids
+215	flüssiges Medium	fluid medium	115		Mechanics and fluids
+216	widerstehendes Mittel	resisting medium	120	Whittaker	Mechanics and fluids
+217	flüssige Masse	fluid mass	243	Lamb, Thomson–Tait	Mechanics and fluids
+218	Druck	pressure	117	Lamb, Whittaker	Mechanics and fluids
+219	Oberfläche	surface	118	Lamb, Whittaker	Mechanics and fluids
+220	Incompressibilität	incompressibility	269	Lamb, Thomson–Tait	Mechanics and fluids
+221	Continuitätsbedingung	condition of continuity	272	Lamb	Mechanics and fluids
+222	Rotationsellipsoid	ellipsoid of revolution	243	Lamb, Whittaker	Mechanics and fluids
+223	abgeplattet	oblate	218	Lamb, Thomson–Tait	Mechanics and fluids
+224	verlängert	prolate	218	Lamb, Whittaker	Mechanics and fluids
+225	dreiaxiges Ellipsoid	triaxial ellipsoid	299		Mechanics and fluids
+226	ungleichaxiges Ellipsoid	ellipsoid with unequal axes	242		Mechanics and fluids
+227	Hauptaxen	principal axes	271	Lamb, Whittaker	Mechanics and fluids
+228	conjugirte Durchmesser	conjugate diameters	300	Whittaker, Routh	Mechanics and fluids
+229	partielle Determinanten	minors	272	Smith, Dickson I	Mechanics and fluids
+230	adjungirte	adjoint form	280	Dickson III	Mechanics and fluids
+231	Wahrscheinlichkeit	probability	348	Merriman, Chrystal	Observations and probability
+232	zusammengesetzte Wahrscheinlichkeit	compound probability	369		Observations and probability
+233	einfaches Ereigniss	simple event	355	Merriman	Observations and probability
+234	Beobachtungsfehler	errors of observation	347	Merriman, Chrystal	Observations and probability
+235	mittlerer Fehler	mean error	348	Merriman, Thomson–Tait	Observations and probability
+236	wahrscheinlicher Fehler	probable error	368	Merriman, Thomson–Tait	Observations and probability
+237	Fehlergrenzen	limits of error	351	Merriman	Observations and probability
+238	Methode der kleinsten Quadrate	method of least squares	348	Merriman, Thomson–Tait	Observations and probability
+239	arithmetisches Mittel	arithmetic mean	347	Chrystal, Whittaker–Watson	Observations and probability
+240	Potenzensummen	sums of powers	368	Dickson I	Observations and probability
+241	Quadratur des Kreises	squaring the circle	362	Chrystal, Whittaker–Watson	Observations and probability
+242	Rectification	rectification	362	Klein, Chrystal	Observations and probability
+243	dem Kreise eingeschriebenes Viereck	quadrilateral inscribed in a circle	346		Observations and probability
+244	auflösbar	solvable	390	Dickson III, Klein	Kronecker’s algebra
+245	Primzahlgrad	prime degree	390		Kronecker’s algebra
+246	Abel’sche Gleichungen	Abelian equations	392	Smith, Mathews	Kronecker’s algebra
+247	Rationalitäts-Bereich	domain of rationality	391	Dickson III, Klein. Kronecker’s word for what others call a field.	Kronecker’s algebra
+248	Affecte	affects	392	Jacobi’s word for what is special about an equation.	Kronecker’s algebra
+249	Abhandlung	paper	5		The Academy and the university
+250	Mémoire	memoir	165	“Memoir” in the papers written in French.	The Academy and the university
+251	Monatsbericht	Monthly Report	29	Of the Academy. In a citation the title stays in German.	The Academy and the university
+252	Nachlass	the papers he left	345		The Academy and the university
+253	Vorlesung	lecture	185		The Academy and the university
+254	Vortrag	talk	69	In a letter or an address also “delivery” (p. 342).	The Academy and the university
+255	Privatdocent	Privatdozent	230		The Academy and the university
+256	Habilitationsschrift	habilitation thesis	323		The Academy and the university
+257	ausserordentlicher Professor	extraordinary professor	323		The Academy and the university
+258	Preisfrage	prize question	358		The Academy and the university
+259	bon à tirer	the final order to print	180		The Academy and the university
+260	Hochgeehrter Gönner	Dear Sir	381	The forms of address of the time are given respectfully and no more stiffly than a letter of today.	The Academy and the university
