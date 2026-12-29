@@ -3,6 +3,8 @@
 Dirichlet's *Werke*, both volumes of the edition of the Berlin Academy: volume I (1889, edited by Leopold Kronecker) and volume II (1897, planned by Kronecker and completed by Lazarus Fuchs).
 AI models transcribed the French, German and Latin texts from the scans and translated them into English.
 
+**For the phone:** *Works, Volume I*: [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Dirichlet_Works_I_original_and_English.epub) (EPUB, 3.7 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Dirichlet_Works_I_English_to_listen_to.epub); *Works, Volume II*: [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Dirichlet_Works_II_original_and_English.epub) (EPUB, 1.0 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Dirichlet_Works_II_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 | Volume | Reader | LaTeX | Also on Hexagon |
 | --- | --- | --- | --- |
 | I (1889): the opening pages and Papers I–XXXVI, with Kronecker's notes | [PDF](volume-1/Dirichlet_Works_Volume_I_Original_and_English.pdf) (817 pages) | [source](volume-1/tex/) | [2612.05002](https://hexagonmath.org/2612.05002) |
