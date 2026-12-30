@@ -7,11 +7,13 @@ AI models transcribed the French, German and Latin texts from the scans and tran
 
 | Volume | Reader | LaTeX | Also on Hexagon |
 | --- | --- | --- | --- |
-| I (1889): the opening pages and Papers I–XXXVI, with Kronecker's notes | [PDF](volume-1/Dirichlet_Works_Volume_I_Original_and_English.pdf) (817 pages) | [source](volume-1/tex/) | [2612.05002](https://hexagonmath.org/2612.05002) |
+| I (1889): the opening pages and Papers I–XXXVI, with Kronecker's notes | [PDF](volume-1/Dirichlet_Works_Volume_I_Original_and_English.pdf) (819 pages) | [source](volume-1/tex/) | [2612.05002](https://hexagonmath.org/2612.05002) |
 | II (1897): Papers I–XXXXI, the letters and the errata to volume I | [PDF](volume-2/Dirichlet_Works_Volume_II_Original_and_English.pdf) (487 pages) | [source](volume-2/tex/) | [2612.05007](https://hexagonmath.org/2612.05007) |
 
 The original stands first and the English after it. The contents lead to both languages, and a page number of the print in the margin opens the same place in the other language.
 An appendix gives a glossary with references and a guide to the notation. The glossaries are also here as tables: [volume 1](volume-1/glossary.tsv), [volume 2](volume-2/glossary.tsv).
+
+**Earlier English translations of papers in Volume I:** Papers VIII and XIX by R. Fujisawa (Tokyo, 1880s), Paper XXI by R. Stephan ([arXiv:0808.1408](https://arxiv.org/abs/0808.1408)), and the beginning of Paper XXVI by W. Dittrich ([arXiv:1609.04709](https://arxiv.org/abs/1609.04709)); ours was compared with all four, and the page on the sources in the reader says what came of it.
 
 **The words, side by side.** The glossary of this book is not a list for it alone: the German, French and Latin words of all our books side by side ([German](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/german.md) · [French](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/french.md) · [Latin](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/latin.md)) show where the same word occurs in several of our books, what each has for it, and why, where they differ. Since 29 December 2026 those tables are also the common lists from which our translations start: one English word for one meaning, and the authors' own words kept with a note. Where this book has another English word for the same meaning, its next version takes the common one: 8 words (Fehlergrenzen: limits of error; Grenzwerth: limit; Nachlass: posthumous papers, and others).
 
