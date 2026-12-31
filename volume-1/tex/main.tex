@@ -40,6 +40,10 @@ pdfauthor={G. Lejeune Dirichlet},pdfcreator={pdfLaTeX},pdfdisplaydoctitle=true,p
 \newcommand{\DSub}[1]{\par\addvspace{11pt}\noindent{\sffamily\bfseries\color{Slate}#1\par}\nobreak}
 \newcommand{\Link}[2]{\hyperlink{#1}{\textcolor{Slate}{#2}}}
 \newcommand{\Ext}[2]{\href{#1}{\textcolor{Slate}{#2}}}
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Slate}{#2}}}
+\makeatletter
+\newcommand{\FmKey}[1]{\mathopen{\hbox to0pt{\Hy@raisedlink{\hypertarget{#1}{}}\hss}}}
+\makeatother
 \newcommand{\DReturn}{{\small\sffamily\Link{dirichlet-werke-I-bi-opening}{Title}\quad\Link{dirichlet-werke-I-bi-contents-a}{Papers I--XVIII}\quad\Link{dirichlet-werke-I-bi-contents-b}{Papers XIX--XXXVI}}}
 \renewcommand*{\HyperDestNameFilter}[1]{\ifnum\pdfmatch{^(Doc-Start|table[.])}{#1}>0 \DWDocNS-\fi#1}
 \begin{document}
